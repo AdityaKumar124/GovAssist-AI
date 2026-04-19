@@ -1,0 +1,17 @@
+{
+  "name": "govassist-ai",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx server.ts",
+    "dev": "tsx watch server.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.19",
+    "@types/node": "^20.14.1",
+    "tsx": "^3.12.7"
+  }
+}

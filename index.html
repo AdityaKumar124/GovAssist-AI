@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GovAssist AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-brand">
+        <span class="header-dot"></span>
+        <div>
+          <h1 class="header-title">GovAssist AI</h1>
+          <p class="header-subtitle">Your Indian Government Schemes Guide</p>
+        </div>
+      </div>
+      <button class="btn btn-outline" id="profileBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        Profile
+      </button>
+    </header>
+
+    <!-- Chat Window -->
+    <div class="chat-window" id="chatWindow">
+      <!-- Empty State -->
+      <div class="empty-state" id="emptyState">
+        <div class="empty-state-icon">🏛️</div>
+        <h2 class="empty-state-title">Welcome to GovAssist AI</h2>
+        <p class="empty-state-subtitle">Your smart guide to Indian government schemes</p>
+        <div class="suggested-questions">
+          <p class="suggested-label">Try asking:</p>
+          <button class="suggestion-btn" data-question="What schemes are available for farmers?">🌾 Schemes for farmers</button>
+          <button class="suggestion-btn" data-question="What health benefits am I eligible for?">💊 Health schemes</button>
+          <button class="suggestion-btn" data-question="Tell me about housing schemes">🏠 Housing assistance</button>
+          <button class="suggestion-btn" data-question="What education schemes are available?">📚 Education support</button>
+        </div>
+      </div>
+      <div class="messages" id="messages"></div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <div class="input-area-inner">
+        <div class="topic-chips" id="topicChips"></div>
+        <div class="input-row">
+          <input
+            type="text"
+            class="chat-input"
+            id="chatInput"
+            placeholder="Ask about schemes, eligibility, or benefits..."
+            autocomplete="off"
+          />
+          <button class="btn btn-send" id="sendBtn" aria-label="Send message">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <p class="disclaimer">GovAssist AI can make mistakes. Always verify information on official government websites.</p>
+      </div>
+    </div>
+
+    <!-- Profile Panel (Sidebar) -->
+    <div class="overlay" id="overlay"></div>
+    <div class="profile-panel" id="profilePanel">
+      <div class="profile-header">
+        <h2 class="profile-title">Your Profile</h2>
+        <button class="close-btn" id="closeProfile" aria-label="Close profile panel">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="profile-desc">Providing your details helps GovAssist AI find schemes you're eligible for more accurately.</p>
+      <div class="form-group">
+        <label class="form-label" for="profileName">Full Name</label>
+        <input class="form-input" type="text" id="profileName" placeholder="e.g. Ramesh Kumar" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="profileAge">Age</label>
+        <input class="form-input" type="number" id="profileAge" placeholder="e.g. 35" min="0" max="120" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="profileIncome">Annual Income (&#8377;)</label>
+        <input class="form-input" type="number" id="profileIncome" placeholder="e.g. 150000" min="0" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="profileOccupation">Occupation</label>
+        <select class="form-input" id="profileOccupation">
+          <option value="">Select occupation</option>
+          <option value="farmer">Farmer / Agriculture</option>
+          <option value="laborer">Laborer / Daily Wage</option>
+          <option value="student">Student</option>
+          <option value="salaried">Salaried Employee</option>
+          <option value="business">Self-Employed / Business</option>
+          <option value="unemployed">Unemployed</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <button class="btn btn-primary btn-full" id="saveProfile">Save &amp; Continue</button>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+      <span id="toastMessage"></span>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
