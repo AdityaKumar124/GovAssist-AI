@@ -1,7 +1,7 @@
 import express from "express";
 import path from "path";
-import chatRouter from "./chat.ts";
-import schemesRouter from "./schemes.ts";
+import chatRouter from "./chat.js";
+import schemesRouter from "./schemes.js";
 
 const app = express();
 const port = Number(process.env.PORT) || 3000;

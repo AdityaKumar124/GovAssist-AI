@@ -106,19 +106,49 @@
     "keywords": ["bank", "account", "banking", "jan dhan", "savings", "financial", "insurance", "debit card"]
   },
   {
-    "id": "ujjwala-yojana",
-    "name": "PMUY (Pradhan Mantri Ujjwala Yojana)",
-    "description": "Provides free LPG connections to women from Below Poverty Line (BPL) households. Aims to replace unclean cooking fuels and protect the health of rural women and children by reducing indoor air pollution.",
-    "category": "employment",
+    "id": "karnataka-rythu-bandhu",
+    "name": "Karnataka Rythu Bandhu Scheme",
+    "description": "Provides financial assistance to farmers in Karnataka for crop cultivation. The scheme offers Rs. 10,000 per acre per year to help with farming expenses.",
+    "category": "agriculture",
     "eligibility": {
-      "maxIncome": 100000,
-      "occupations": [],
-      "minAge": 18,
-      "gender": "female"
+      "occupations": ["farmer"],
+      "minAge": 18
     },
-    "benefits": "Free LPG gas connection with first refill subsidy. EMI facility for gas stove and refill costs.",
-    "applicationUrl": "https://pmuy.gov.in/",
-    "documents": ["Aadhaar Card", "BPL ration card", "Bank account details"],
-    "keywords": ["gas", "lpg", "cooking", "ujjwala", "fuel", "women", "kitchen", "BPL", "cylinder"]
+    "benefits": "Rs. 10,000 per acre per year for farming expenses.",
+    "applicationUrl": "https://raitamitra.karnataka.gov.in/",
+    "documents": ["Aadhaar Card", "Land documents", "Bank account details"],
+    "keywords": ["farmer", "karnataka", "rythu", "bandhu", "agriculture", "farming"],
+    "state": "karnataka"
+  },
+  {
+    "id": "maharashtra-agri-loan",
+    "name": "Maharashtra Agriculture Loan Waiver Scheme",
+    "description": "Waives outstanding loans for farmers in Maharashtra who have loans up to Rs. 1 lakh. Helps alleviate debt burden on small and marginal farmers.",
+    "category": "agriculture",
+    "eligibility": {
+      "maxIncome": 200000,
+      "occupations": ["farmer"],
+      "minAge": 18
+    },
+    "benefits": "Waiver of loans up to Rs. 1 lakh for eligible farmers.",
+    "applicationUrl": "https://mahadbtmahait.gov.in/",
+    "documents": ["Aadhaar Card", "Loan documents", "Bank account details"],
+    "keywords": ["farmer", "maharashtra", "loan", "waiver", "agriculture"],
+    "state": "maharashtra"
+  },
+  {
+    "id": "tamil-nadu-health-insurance",
+    "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+    "description": "Provides health insurance coverage to families in Tamil Nadu. Covers hospitalization expenses up to Rs. 4 lakh per family per year.",
+    "category": "health",
+    "eligibility": {
+      "occupations": [],
+      "minAge": 0
+    },
+    "benefits": "Health insurance coverage up to Rs. 4 lakh per family per year.",
+    "applicationUrl": "https://www.cmchistn.com/",
+    "documents": ["Aadhaar Card", "Ration Card", "Bank account details"],
+    "keywords": ["health", "tamil nadu", "insurance", "hospital", "medical"],
+    "state": "tamil nadu"
   }
 ]

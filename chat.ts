@@ -2,6 +2,7 @@ import { Router } from "express";
 import { readFileSync } from "fs";
 import { fileURLToPath } from "url";
 import path from "path";
+import { getRealtimeSchemes, searchRealtimeSchemes } from "./realtime-schemes.js";
 
 const router = Router();
 
@@ -26,6 +27,7 @@ interface Scheme {
   applicationUrl?: string;
   documents: string[];
   keywords: string[];
+  state?: string; // Optional: if present, it's a state scheme; otherwise central
 }
 
 interface UserProfile {
@@ -33,6 +35,7 @@ interface UserProfile {
   age?: number;
   income?: number;
   occupation?: string;
+  state?: string;
 }
 
 function loadSchemes(): Scheme[] {
@@ -75,8 +78,13 @@ function matchSchemes(
   const intent = detectIntent(message);
 
   return schemes.filter((scheme) => {
+    // Check if scheme is applicable based on state
+    const stateMatch = !userProfile?.state || !scheme.state || scheme.state.toLowerCase() === userProfile.state.toLowerCase();
+
     const keywordMatch = scheme.keywords.some((kw) => lower.includes(kw.toLowerCase()));
-    const intentMatch = scheme.category === intent || scheme.keywords.some((kw) => kw.toLowerCase().includes(intent));
+    const intentMatch = intent !== "general" ? 
+      (scheme.category === intent || scheme.keywords.some((kw) => kw.toLowerCase().includes(intent))) : 
+      false;
 
     let profileMatch = true;
     if (userProfile) {
@@ -99,7 +107,7 @@ function matchSchemes(
       }
     }
 
-    return profileMatch && (keywordMatch || intentMatch);
+    return stateMatch && profileMatch && (keywordMatch || intentMatch);
   });
 }
 
@@ -134,7 +142,7 @@ function buildReply(
   return reply;
 }
 
-router.post("/", (req, res) => {
+router.post("/", async (req, res) => {
   const body = req.body as { message?: unknown; userProfile?: unknown };
 
   if (!body.message || typeof body.message !== "string" || body.message.trim().length === 0) {
@@ -152,19 +160,47 @@ router.post("/", (req, res) => {
       age: typeof raw.age === "number" ? raw.age : undefined,
       income: typeof raw.income === "number" ? raw.income : undefined,
       occupation: typeof raw.occupation === "string" ? raw.occupation : undefined,
+      state: typeof raw.state === "string" ? raw.state : undefined,
     };
   }
 
-  const schemes = loadSchemes();
+  const localSchemes = loadSchemes();
+  
+  // Fetch real-time schemes while keeping local as fallback
+  const realtimeSchemes = await getRealtimeSchemes(localSchemes);
+  
   const intent = detectIntent(message);
-  const matched = matchSchemes(schemes, message, userProfile);
+  const matched = matchSchemes(realtimeSchemes, message, userProfile);
   const reply = buildReply(matched, message, intent, userProfile?.name);
 
   res.json({
     reply,
     matchedSchemes: matched,
     intent,
+    dataSource: matched.length > 0 ? realtimeSchemes[0]?.source || "local" : "local",
   });
+});
+
+// Endpoint to search real-time schemes by keyword
+router.get("/search/:keyword", async (req, res) => {
+  try {
+    const keyword = req.params.keyword;
+    if (!keyword || keyword.trim().length === 0) {
+      res.status(400).json({ error: "Keyword is required" });
+      return;
+    }
+
+    const localSchemes = loadSchemes();
+    const results = await searchRealtimeSchemes(keyword, localSchemes);
+
+    res.json({
+      keyword,
+      results,
+      count: results.length,
+    });
+  } catch (error) {
+    res.status(500).json({ error: "Failed to search schemes" });
+  }
 });
 
 export default router;
