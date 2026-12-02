@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:19:57.080260+00:00",
+    "total_quarantined_items": 2
+  },
+  "manual_reviews": [
+    {
+      "review_id": "REV-B2-pmgdisha",
+      "scheme_id": "pmgdisha",
+      "scheme_name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "reason": "Scheme has limitation or income threshold requiring regular dynamic verification: Target of 6 crore rural beneficiaries reached; verification records maintained",
+      "review_priority": "MEDIUM",
+      "action_required": "Periodic re-audit against annual union budget and ministry circular updates"
+    },
+    {
+      "review_id": "REV-B2-post-matric-sc",
+      "scheme_id": "post-matric-sc",
+      "scheme_name": "Post-Matric Scholarship for SC Students",
+      "reason": "Scheme has limitation or income threshold requiring regular dynamic verification: FY 2020-21 to FY 2025-26",
+      "review_priority": "MEDIUM",
+      "action_required": "Periodic re-audit against annual union budget and ministry circular updates"
+    }
+  ]
+}

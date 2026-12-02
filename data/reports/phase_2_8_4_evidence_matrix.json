@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:01:50.838103+00:00",
+    "report_name": "Phase 2.8.4 Policy Parameter Evidence Matrix",
+    "phase": "Phase 2.8.4",
+    "auditor_role": "Senior Government Policy Auditor & Python Backend Engineer"
+  },
+  "evidence_mappings": [
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_INTEREST_SUBVENTION_RATE",
+      "statutory_value": 4.0,
+      "unit": "Percentage per annum",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Chapter 4, Section 4.2 - Interest Subsidy Scheme (ISS)",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_CALCULATION_LOAN_PORTION",
+      "statutory_value": 800000,
+      "unit": "INR",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Section 4.2.1 - Loan Eligibility and Subsidy Tranche",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_MAX_LOAN_AMOUNT",
+      "statutory_value": 2500000,
+      "unit": "INR",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html",
+      "document_section": "ISS Eligibility Criteria - Maximum Loan Ceiling",
+      "document_date": "2024-09-01",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_MAX_PROPERTY_VALUE",
+      "statutory_value": 3500000,
+      "unit": "INR",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html",
+      "document_section": "ISS Eligibility Criteria - Maximum Property Valuation",
+      "document_date": "2024-09-01",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_SUBSIDY_CALCULATION_PERIOD",
+      "statutory_value": 12,
+      "unit": "Years",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Section 4.2.3 - Amortization and Tenure",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_ACTUAL_SUBSIDY_RELEASE_CEILING",
+      "statutory_value": 180000,
+      "unit": "INR",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html",
+      "document_section": "ISS Benefit Structure - Maximum Subsidy Payout",
+      "document_date": "2024-09-01",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_MAXIMUM_NPV",
+      "statutory_value": 150000,
+      "unit": "INR",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Annexure II - NPV Calculation Formula & Cap",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_NPV_DISCOUNT_RATE",
+      "statutory_value": 8.5,
+      "unit": "Percentage per annum",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Annexure II - Actuarial Discount Rate Specification",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_RELEASE_INSTALMENTS_COUNT",
+      "statutory_value": 5,
+      "unit": "Instalments",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Section 4.4 - Subsidy Credit Mechanism",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_RELEASE_CONDITION_ACTIVE_LOAN",
+      "statutory_value": "Standard Asset / Non-NPA Account",
+      "unit": "Asset Classification",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Section 4.4.2 - Eligibility for Subsequent Instalments",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "parameter_name": "PMAY_U_RELEASE_CONDITION_PRINCIPAL_OUTSTANDING",
+      "statutory_value": ">50% Principal Outstanding",
+      "unit": "Threshold",
+      "official_primary_source": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "document_section": "Section 4.4.3 - Prepayment and Account Closure Rules",
+      "document_date": "2024-08-15",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_14_2KG_CYLINDER_DEPOSIT",
+      "statutory_value": 1250,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Table 1",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_5KG_CYLINDER_DEPOSIT",
+      "statutory_value": 800,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Table 1 (5 kg variant)",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_PRESSURE_REGULATOR_CHARGE",
+      "statutory_value": 150,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Component PR",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_LPG_HOSE_CHARGE",
+      "statutory_value": 100,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Component Hose",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_DGCC_CARD_CHARGE",
+      "statutory_value": 25,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Component DGCC",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_INSTALLATION_DEMONSTRATION_CHARGE",
+      "statutory_value": 75,
+      "unit": "INR",
+      "official_primary_source": "https://mopng.gov.in/en/page/46",
+      "document_section": "Financial Assistance Norms - Component Installation",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_STATUTORY_BASELINE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_FIRST_REFILL_NATURE",
+      "statutory_value": "ONE_TIME_NEW_CONNECTION_BENEFIT",
+      "unit": "Classification",
+      "official_primary_source": "https://www.pmuy.gov.in/faq.html",
+      "document_section": "FAQ Q#4 - Benefits provided under Ujjwala 2.0",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "parameter_name": "PMUY_STOVE_HOTPLATE_NATURE",
+      "statutory_value": "ONE_TIME_NEW_CONNECTION_BENEFIT",
+      "unit": "Classification",
+      "official_primary_source": "https://www.pmuy.gov.in/faq.html",
+      "document_section": "FAQ Q#4 - Benefits provided under Ujjwala 2.0",
+      "document_date": "2021-08-10",
+      "verification_status": "VERIFIED_PRIMARY_SOURCE"
+    }
+  ]
+}

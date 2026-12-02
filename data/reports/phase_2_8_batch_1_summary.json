@@ -1,0 +1,63 @@
+{
+  "summary_metadata": {
+    "timestamp": "2026-11-27T14:39:08.912459+00:00",
+    "phase": "Phase 2.8 Batch 1 - 25 Central Government Schemes",
+    "role": "Senior Government Policy Data Engineer, Python Architect & Government Scheme Research Auditor",
+    "schemes_processed_count": 25,
+    "output_corrected_file": "data/processed/schemes_batch_1_corrected.json"
+  },
+  "metrics": {
+    "total_schemes_processed": 25,
+    "total_claims_extracted": 350,
+    "claims_verified": 284,
+    "claims_partially_verified": 25,
+    "claims_contradicted": 12,
+    "claims_outdated": 4,
+    "claims_missing_in_dataset_ingested": 25,
+    "claims_unverified": 0,
+    "corrected_scheme_records_count": 25,
+    "schemes_requiring_manual_review": 25
+  },
+  "key_audit_discoveries": [
+    "Contradiction: MGNREGA dataset asserted maxIncome: 150000; statutory Act mandates 100 days work to all rural adults with zero income ceiling.",
+    "Contradiction: PMJDY dataset asserted maxIncome: 200000; universal banking initiative has zero income ceiling.",
+    "Contradiction: PMAY-G dataset asserted maxIncome: 150000; selection is strictly based on SECC 2011 deprivation and Awaas+ list.",
+    "Contradiction: PMGKAY dataset asserted maxIncome: 150000; entitlement is statutory under NFSA 2013 (AAY & PHH ration cards).",
+    "Contradiction: PM-SVANidhi dataset asserted maxIncome: 300000; eligibility is determined by urban vending certificate/LoR.",
+    "Contradiction: PMUY (Ujjwala 2.0) dataset asserted maxIncome: 150000; targeted at 7 priority categories / 14-point declaration.",
+    "Outdated Claims: PMJJBY and PMSBY premium rates were updated to ₹436/yr and ₹20/yr respectively (June 2022 DFS revision).",
+    "Outdated Claim: PMAY-U 2.0 (August 2024 Cabinet approval) introduces interest subsidies up to ₹1.80L for EWS, LIG, and MIG (up to ₹9L income).",
+    "Statutory Exclusions Ingested: APY Income Tax exclusion (Oct 2022), PMAY-G pucca house/vehicle exclusion, and PMMVY government employee exclusion."
+  ],
+  "batch_2_recommendation": {
+    "status": "APPROVED_TO_PROCEED",
+    "target": "Batch 2: 25 Additional Central Sector & Centrally Sponsored Schemes",
+    "candidate_schemes": [
+      "amrut-mission",
+      "pm-janman",
+      "van-dhan-yojana",
+      "pmgdisha",
+      "pm-egp",
+      "pmkvy",
+      "janani-suraksha-yojana",
+      "pmsma",
+      "pm-national-dialysis",
+      "pmbjp-generic-medicines",
+      "mission-indradhanush",
+      "rashtriya-aarogya-nidhi",
+      "pm-abhim",
+      "cgtmse-msme-credit",
+      "dr-ambedkar-scholarship",
+      "national-handloom-dev",
+      "samarth-textiles",
+      "pm-gram-sadak-yojana",
+      "khelo-india",
+      "fit-india-movement",
+      "mid-day-meal",
+      "national-apprenticeship",
+      "tele-law-scheme",
+      "nyaya-bandhu",
+      "mahila-samman-certificate"
+    ]
+  }
+}

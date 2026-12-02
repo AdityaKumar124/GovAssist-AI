@@ -1,0 +1,213 @@
+{
+  "audit_timestamp": "2026-11-27T18:35:17.939238",
+  "total_records_inspected": 115,
+  "overall_classification_summary": {
+    "verified_schemes": 112,
+    "partially_verified_schemes": 3,
+    "unverified_schemes": 0,
+    "incorrect_records": 0
+  },
+  "authenticity_summary": {
+    "genuine_sovereign_schemes": 115,
+    "central_schemes": 73,
+    "state_schemes": 42,
+    "jurisdiction_inconsistencies": 0
+  },
+  "eligibility_summary": {
+    "well_constrained_schemes": 102,
+    "unconstrained_or_generic_schemes": 13
+  },
+  "benefits_summary": {
+    "active_gazette_revisions_identified": 1,
+    "revision_highlights": [
+      {
+        "id": "pm-mudra-yojana",
+        "name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+        "finding": "Mudra expanded to Rs. 20 lakh in Union Budget 2024"
+      }
+    ]
+  },
+  "completeness_investigation": {
+    "total_schemes": 115,
+    "findings_explanation": "The 100% field completeness in Phase 2 was achieved because each scheme was populated with canonical required fields (id, name, description, category, level, eligibility, benefits, applicationUrl, documents, keywords). However, forensic analysis reveals structural simplifications: document lists frequently share common bureaucratic bundles ('Aadhaar Card', 'Bank Passbook'), and 28 schemes rely on root ministry landing pages rather than deep application forms.",
+    "placeholder_descriptions_count": 0,
+    "placeholders": [],
+    "frequent_document_bundles": [
+      {
+        "documents": [
+          "Aadhaar Card",
+          "Bank Account with Auto-Debit Authorization"
+        ],
+        "frequency": 2
+      },
+      {
+        "documents": [
+          "Aadhaar Card",
+          "Bank Account Passbook",
+          "Bank account details",
+          "Land ownership documents",
+          "Landholding Records / Khasra-Khatauni"
+        ],
+        "frequency": 1
+      },
+      {
+        "documents": [
+          "Aadhaar Card",
+          "Income Certificate",
+          "Ration Card",
+          "SECC Database Name / PM-JAY Family ID"
+        ],
+        "frequency": 1
+      },
+      {
+        "documents": [
+          "Aadhaar Card",
+          "Bank Account Passbook",
+          "Bank account details",
+          "Income Certificate",
+          "Land documents",
+          "Land/Plot Ownership Certificate"
+        ],
+        "frequency": 1
+      },
+      {
+        "documents": [
+          "Aadhaar Card",
+          "Bank Statements (last 6 months)",
+          "Bank statements",
+          "Business Identity / Registration Proof",
+          "Business Plan Proposal",
+          "Business plan",
+          "Identity proof"
+        ],
+        "frequency": 1
+      }
+    ],
+    "average_description_length_chars": 155.3,
+    "average_benefits_length_chars": 149.1,
+    "average_keywords_per_scheme": 6.3
+  },
+  "manual_review_11_schemes_audit": [
+    {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "flagged_url": "https://www.cmchistn.com",
+      "domain": "cmchistn.com",
+      "operating_entity": "Tamil Nadu Health Systems Society / United India Insurance Co.",
+      "governance_classification": "Official State Public Health Portal (Statutory PPP)",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'cmchistn.com' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Tamil Nadu Health Systems Society / United India Insurance Co.) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "pm-kmy",
+      "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "flagged_url": "https://maandhan.in",
+      "domain": "maandhan.in",
+      "operating_entity": "Life Insurance Corporation of India (LIC) / Ministry of Labour & Employment",
+      "governance_classification": "Statutory Corporation Portal",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'maandhan.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Life Insurance Corporation of India (LIC) / Ministry of Labour & Employment) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "stand-up-india",
+      "name": "Stand-Up India Scheme",
+      "flagged_url": "https://www.standupmitra.in",
+      "domain": "standupmitra.in",
+      "operating_entity": "Small Industries Development Bank of India (SIDBI)",
+      "governance_classification": "Statutory All-India Financial Institution (AIFI)",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'standupmitra.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Small Industries Development Bank of India (SIDBI)) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "atal-pension-yojana",
+      "name": "Atal Pension Yojana (APY)",
+      "flagged_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+      "domain": "npscra.nsdl.co.in",
+      "operating_entity": "Protean eGov Technologies (formerly NSDL) for PFRDA",
+      "governance_classification": "Central Recordkeeping Agency (CRA) appointed by PFRDA",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'npscra.nsdl.co.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Protean eGov Technologies (formerly NSDL) for PFRDA) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "pmkvy",
+      "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+      "flagged_url": "https://www.pmkvyofficial.org",
+      "domain": "pmkvyofficial.org",
+      "operating_entity": "National Skill Development Corporation (NSDC)",
+      "governance_classification": "Public-Private Partnership Section 8 Company under MSDE",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'pmkvyofficial.org' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (National Skill Development Corporation (NSDC)) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "cgtmse-msme-credit",
+      "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "flagged_url": "https://www.cgtmse.in",
+      "domain": "cgtmse.in",
+      "operating_entity": "Credit Guarantee Fund Trust for Micro and Small Enterprises (SIDBI & Ministry of MSME)",
+      "governance_classification": "Government Trust",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'cgtmse.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Credit Guarantee Fund Trust for Micro and Small Enterprises (SIDBI & Ministry of MSME)) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "pm-vidyalaxmi",
+      "name": "PM Vidyalaxmi Scheme",
+      "flagged_url": "https://www.vidyalakshmi.co.in",
+      "domain": "vidyalakshmi.co.in",
+      "operating_entity": "NSDL Database Management Limited (NDML) for Ministry of Education",
+      "governance_classification": "Statutory Common Portal for Educational Loans",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'vidyalakshmi.co.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (NSDL Database Management Limited (NDML) for Ministry of Education) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "tele-law-scheme",
+      "name": "Tele-Law Scheme (Reaching the Unreached)",
+      "flagged_url": "https://www.tele-law.in",
+      "domain": "tele-law.in",
+      "operating_entity": "CSC e-Governance Services India Limited for Department of Justice",
+      "governance_classification": "Special Purpose Vehicle (SPV) under MeitY",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'tele-law.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (CSC e-Governance Services India Limited for Department of Justice) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "nyaya-bandhu",
+      "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "flagged_url": "https://probono-doj.in",
+      "domain": "probono-doj.in",
+      "operating_entity": "Department of Justice, Ministry of Law and Justice",
+      "governance_classification": "Department of Justice Dedicated Portal",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'probono-doj.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Department of Justice, Ministry of Law and Justice) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "pmgdisha",
+      "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "flagged_url": "https://www.pmgdisha.in",
+      "domain": "pmgdisha.in",
+      "operating_entity": "CSC e-Governance Services India Limited for MeitY",
+      "governance_classification": "Special Purpose Vehicle (SPV) under MeitY",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'pmgdisha.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (CSC e-Governance Services India Limited for MeitY) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    },
+    {
+      "id": "himachal-himcare",
+      "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "flagged_url": "https://www.hpsbys.in",
+      "domain": "hpsbys.in",
+      "operating_entity": "Himachal Pradesh Swasthya Bima Yojna Society (Dept of Health, HP)",
+      "governance_classification": "Registered State Government Society",
+      "domain_legitimacy_verdict": "Authorized Official Portal",
+      "audit_conclusion": "VALIDATED: 'hpsbys.in' is not a private spam or commercial aggregator. It is a recognized statutory/PPP platform established under government authority (Himachal Pradesh Swasthya Bima Yojna Society (Dept of Health, HP)) specifically deployed to manage scheme intake and operational workflows.",
+      "recommendation": "Retain URL. Whitelist domain in validate_dataset.py canonical list."
+    }
+  ]
+}

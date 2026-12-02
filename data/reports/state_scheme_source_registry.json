@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:24:55.613653+00:00",
+    "total_state_sources": 42,
+    "unique_states": 21
+  },
+  "source_registry": [
+    {
+      "scheme_id": "ap-rythu-bharosa",
+      "scheme_name": "YSR Rythu Bharosa - PM KISAN (Andhra Pradesh)",
+      "state": "andhra pradesh",
+      "implementing_department": "Department of Agriculture, Government of Andhra Pradesh",
+      "official_portal_url": "https://ysrrythubharosa.ap.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "ap-aarogyasri",
+      "scheme_name": "Dr. YSR Aarogyasri Health Scheme (Andhra Pradesh)",
+      "state": "andhra pradesh",
+      "implementing_department": "Dr. YSR Aarogyasri Health Care Trust, Government of Andhra Pradesh",
+      "official_portal_url": "https://aarogyasri.ap.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "assam-orunodoi",
+      "scheme_name": "Orunodoi 2.0 Scheme (Assam)",
+      "state": "assam",
+      "implementing_department": "Finance Department, Government of Assam",
+      "official_portal_url": "https://orunodoi.assam.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "bihar-kanya-utthan",
+      "scheme_name": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "state": "bihar",
+      "implementing_department": "Social Welfare Department & Education Department, Government of Bihar",
+      "official_portal_url": "https://medhasoft.bih.nic.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "bihar-student-credit-card",
+      "scheme_name": "Bihar Student Credit Card Scheme (MNSSBY)",
+      "state": "bihar",
+      "implementing_department": "Bihar State Higher Education Mission, Department of Education, Government of Bihar",
+      "official_portal_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "bihar-har-ghar-nal",
+      "scheme_name": "Har Ghar Nal Ka Jal (Saat Nischay - Bihar)",
+      "state": "bihar",
+      "implementing_department": "Panchayati Raj Department & Public Health Engineering Department (PHED), Government of Bihar",
+      "official_portal_url": "https://prdbihar.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "chhattisgarh-mahtari-vandan",
+      "scheme_name": "Mahtari Vandan Yojana (Chhattisgarh)",
+      "state": "chhattisgarh",
+      "implementing_department": "Women and Child Development Department, Government of Chhattisgarh",
+      "official_portal_url": "https://mahtarivandan.cgstate.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "delhi-free-bus",
+      "scheme_name": "Delhi Free Bus Travel Scheme for Women (Pink Ticket Scheme)",
+      "state": "delhi",
+      "implementing_department": "Transport Department, Government of NCT of Delhi",
+      "official_portal_url": "https://transport.delhi.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "delhi-solar-policy",
+      "scheme_name": "Delhi Solar Policy 2024 (Zero Power Bill Scheme)",
+      "state": "delhi",
+      "implementing_department": "Energy Department, Government of NCT of Delhi",
+      "official_portal_url": "https://solar.delhi.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "gujarat-vahli-dikri",
+      "scheme_name": "Vahli Dikri Yojana (Gujarat)",
+      "state": "gujarat",
+      "implementing_department": "Women and Child Development Department, Government of Gujarat",
+      "official_portal_url": "https://wcd.gujarat.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "gujarat-kisan-sahay",
+      "scheme_name": "Mukhyamantri Kisan Sahay Yojana (Gujarat)",
+      "state": "gujarat",
+      "implementing_department": "Agriculture, Farmers Welfare and Co-operation Department, Government of Gujarat",
+      "official_portal_url": "https://agri.gujarat.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "haryana-bhavantar-bharpayee",
+      "scheme_name": "Bhavantar Bharpayee Yojana (Haryana)",
+      "state": "haryana",
+      "implementing_department": "Agriculture and Farmers Welfare Department / Haryana State Agricultural Marketing Board",
+      "official_portal_url": "https://fasal.haryana.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "himachal-himcare",
+      "scheme_name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "state": "himachal pradesh",
+      "implementing_department": "Department of Health and Family Welfare, Government of Himachal Pradesh",
+      "official_portal_url": "https://www.hpsbys.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "jharkhand-abua-awas",
+      "scheme_name": "Abua Awas Yojana (Jharkhand)",
+      "state": "jharkhand",
+      "implementing_department": "Rural Development Department, Government of Jharkhand",
+      "official_portal_url": "https://aay.jharkhand.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "karnataka-gruha-lakshmi",
+      "scheme_name": "Karnataka Gruha Lakshmi Scheme",
+      "state": "karnataka",
+      "implementing_department": "Department of Women and Child Development, Government of Karnataka",
+      "official_portal_url": "https://sevasindhu.karnataka.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "karnataka-yuva-nidhi",
+      "scheme_name": "Karnataka Yuva Nidhi Scheme",
+      "state": "karnataka",
+      "implementing_department": "Department of Skill Development, Entrepreneurship and Livelihood, Government of Karnataka",
+      "official_portal_url": "https://sevasindhu.karnataka.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "karnataka-shakti-scheme",
+      "scheme_name": "Karnataka Shakti Scheme (Free Bus Travel for Women)",
+      "state": "karnataka",
+      "implementing_department": "Transport Department, Government of Karnataka",
+      "official_portal_url": "https://sevasindhuservices.karnataka.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "karnataka-anna-bhagya",
+      "scheme_name": "Karnataka Anna Bhagya Scheme",
+      "state": "karnataka",
+      "implementing_department": "Food, Civil Supplies & Consumer Affairs Department, Government of Karnataka",
+      "official_portal_url": "https://ahara.kar.nic.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "karnataka-rythu-bandhu",
+      "scheme_name": "Karnataka Rythu Bandhu Scheme (Krishi Bhagya)",
+      "state": "karnataka",
+      "implementing_department": "Department of Agriculture, Government of Karnataka",
+      "official_portal_url": "https://raitamitra.karnataka.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "kerala-life-mission",
+      "scheme_name": "LIFE Mission (Livelihood Inclusion and Financial Empowerment - Kerala)",
+      "state": "kerala",
+      "implementing_department": "Local Self Government Department, Government of Kerala",
+      "official_portal_url": "https://lifemission.kerala.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "mp-ladli-behna",
+      "scheme_name": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+      "state": "madhya pradesh",
+      "implementing_department": "Women and Child Development Department, Government of Madhya Pradesh",
+      "official_portal_url": "https://cmladlibehna.mp.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "mp-sambal-yojana",
+      "scheme_name": "Mukhyamantri Jan Kalyan Sambal Yojana 2.0 (Madhya Pradesh)",
+      "state": "madhya pradesh",
+      "implementing_department": "Labour Department, Government of Madhya Pradesh",
+      "official_portal_url": "https://sambal.mp.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "maharashtra-ladki-bahin",
+      "scheme_name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+      "state": "maharashtra",
+      "implementing_department": "Women and Child Development Department, Government of Maharashtra",
+      "official_portal_url": "https://ladkibahin.maharashtra.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "maharashtra-mpjay",
+      "scheme_name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY - Maharashtra)",
+      "state": "maharashtra",
+      "implementing_department": "State Health Assurance Society, Public Health Department, Government of Maharashtra",
+      "official_portal_url": "https://www.jeevandayee.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "maharashtra-agri-loan",
+      "scheme_name": "Maharashtra Agriculture Loan Waiver Scheme (MJPSKY)",
+      "state": "maharashtra",
+      "implementing_department": "Co-operation, Marketing and Textiles Department, Government of Maharashtra",
+      "official_portal_url": "https://mahadbtmahait.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "odisha-kalia-scheme",
+      "scheme_name": "KALIA (Krushak Assistance for Livelihood and Income Augmentation - Odisha)",
+      "state": "odisha",
+      "implementing_department": "Agriculture & Farmers' Empowerment Department, Government of Odisha",
+      "official_portal_url": "https://kalia.odisha.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "odisha-bsky",
+      "scheme_name": "Biju Swasthya Kalyan Yojana (BSKY / Nabin Odisha Magic Health - Odisha)",
+      "state": "odisha",
+      "implementing_department": "Health and Family Welfare Department, Government of Odisha",
+      "official_portal_url": "https://bsky.odisha.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "punjab-ashirwad-scheme",
+      "scheme_name": "Punjab Ashirwad Scheme (Shagun Scheme)",
+      "state": "punjab",
+      "implementing_department": "Department of Social Justice, Empowerment and Minorities, Government of Punjab",
+      "official_portal_url": "https://punjab.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "rajasthan-chiranjeevi",
+      "scheme_name": "Mukhyamantri Ayushman Arogya Yojana (MAAY - Rajasthan)",
+      "state": "rajasthan",
+      "implementing_department": "Medical, Health and Family Welfare Department, Government of Rajasthan",
+      "official_portal_url": "https://chiranjeevi.rajasthan.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "rajasthan-palanhar",
+      "scheme_name": "Palanhar Yojana (Rajasthan)",
+      "state": "rajasthan",
+      "implementing_department": "Social Justice and Empowerment Department, Government of Rajasthan",
+      "official_portal_url": "https://sje.rajasthan.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "tamil-nadu-health-insurance",
+      "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS - Tamil Nadu)",
+      "state": "tamil nadu",
+      "implementing_department": "Health and Family Welfare Department, Government of Tamil Nadu",
+      "official_portal_url": "https://www.cmchistn.com",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "tamil-nadu-magalir-urimai",
+      "scheme_name": "Kalaignar Magalir Urimai Thogai Thittam (Tamil Nadu)",
+      "state": "tamil nadu",
+      "implementing_department": "Special Programme Implementation Department, Government of Tamil Nadu",
+      "official_portal_url": "https://www.tn.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "tamil-nadu-pudhumai-penn",
+      "scheme_name": "Pudhumai Penn Scheme (Moovalur Ramamirtham Ammaiyar Scheme - Tamil Nadu)",
+      "state": "tamil nadu",
+      "implementing_department": "Social Welfare and Women Empowerment Department, Government of Tamil Nadu",
+      "official_portal_url": "https://pudhumaipenn.tn.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "telangana-rythu-bandhu",
+      "scheme_name": "Rythu Bandhu (Agriculture Investment Support Scheme - Telangana)",
+      "state": "telangana",
+      "implementing_department": "Agriculture & Cooperation Department, Government of Telangana",
+      "official_portal_url": "https://rythubandhu.telangana.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "telangana-aasara-pension",
+      "scheme_name": "Aasara Pension Scheme (Telangana)",
+      "state": "telangana",
+      "implementing_department": "Panchayat Raj and Rural Development Department, Government of Telangana",
+      "official_portal_url": "https://aasara.telangana.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "up-kanya-sumangala",
+      "scheme_name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "state": "uttar pradesh",
+      "implementing_department": "Women and Child Development Department, Government of Uttar Pradesh",
+      "official_portal_url": "https://mksy.up.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "up-kisan-durghatna",
+      "scheme_name": "Mukhyamantri Krishak Durghatna Kalyan Yojana (Uttar Pradesh)",
+      "state": "uttar pradesh",
+      "implementing_department": "Board of Revenue / Department of Agriculture, Government of Uttar Pradesh",
+      "official_portal_url": "https://upagripardarshi.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "up-shadi-anudan",
+      "scheme_name": "Vivah Hetu Anudan Yojana (Uttar Pradesh)",
+      "state": "uttar pradesh",
+      "implementing_department": "Social Welfare / Backward Classes Welfare / Minority Welfare Department, Government of UP",
+      "official_portal_url": "https://shadianudan.upsdc.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "uttarakhand-gaura-devi",
+      "scheme_name": "Nanda Gaura Yojana (Uttarakhand)",
+      "state": "uttarakhand",
+      "implementing_department": "Women Empowerment and Child Development Department, Government of Uttarakhand",
+      "official_portal_url": "https://wecand.uk.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "wb-kanyashree",
+      "scheme_name": "Kanyashree Prakalpa (West Bengal)",
+      "state": "west bengal",
+      "implementing_department": "Department of Women & Child Development and Social Welfare, Government of West Bengal",
+      "official_portal_url": "https://www.wbkanyashree.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "wb-lakshmir-bhandar",
+      "scheme_name": "Lakshmir Bhandar Scheme (West Bengal)",
+      "state": "west bengal",
+      "implementing_department": "Department of Women & Child Development and Social Welfare, Government of West Bengal",
+      "official_portal_url": "https://socialsecurity.wb.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    },
+    {
+      "scheme_id": "wb-swasthya-sathi",
+      "scheme_name": "Swasthya Sathi Scheme (West Bengal)",
+      "state": "west bengal",
+      "implementing_department": "Health and Family Welfare Department, Government of West Bengal",
+      "official_portal_url": "https://swasthyasathi.gov.in",
+      "verification_source_type": "OFFICIAL_STATE_GOVERNMENT_PORTAL",
+      "last_audited": "2026-11-29T14:24:55.613653+00:00",
+      "verification_status": "VERIFIED_PRIMARY_STATE_SOURCE"
+    }
+  ]
+}

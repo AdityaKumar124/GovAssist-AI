@@ -1,0 +1,2912 @@
+﻿<link rel="icon" type="image/png" href="https://mksy.up.gov.in/women_welfare/images/favicon.png">
+
+<noscript>
+    <meta http-equiv="refresh" content="0;url=https://mksy.up.gov.in/women_welfare/js_required.html">
+ </noscript>
+ 
+
+
+﻿<!doctype html>
+<html>
+	<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>DEPARTMENT OF WOMEN & CHILD DEVELOPMENT</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<link rel="icon" type="image/png" href="https://mksy.up.gov.in/women_welfare/images/favicon.png">
+	<meta name='keywords' content='Mukhyamantri Kanya Sumangla Yojna, MKSY, KSY'>
+	<meta name="description" content="visit https://mksy.up.gov.in , India has had a complicated social structure. Social, religious, educational and family circumstances have been biased for women and girls since ages. The social vices and discrimination like female feticide, skewed sex ratio, child marriage and negative mindset for girls in the family etc prevalent in the society are barriers for girls and women to achieve their fundamental rights including protection, health and education. To end such inequalities and discrimination, there have been efforts made at by government as well as non-government organizations in the past and present scenarios. In addition to the existing efforts being made by the government, Uttar Pradesh is introducing a conditional cash transfer scheme as ‘Mukhyamantri Kanya Sumangla Yojana’ which is an initiative to ensure social security to the girl child along with her development. Because of this at one hand efforts to prevent social vices like female feticide and child marriage and on other hand girls will get an opportunity to advance towards opportunity of higher education and employment.">
+	<meta name="news_keywords" content="https://mksy.up.gov.in">
+	<meta name='identifier-URL' content='https://mksy.up.gov.in'>
+	<meta name="theme-color" content="#ffffff">
+	<meta name="subject" content="Mukhyamantri Kanya Sumangla Yojna Uttar Pradesh">
+	<script async type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+	<script async type="text/javascript" src="js/bootstrap.min.js"></script>		
+	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css"/>
+	<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css"/>		
+	<link rel="stylesheet" href="css/styles3.css" type="text/css" />		
+	<link rel="stylesheet" href="css/styles.css" type="text/css" />
+	<link href="css/bootstrap-theme.min.css" rel="stylesheet" media="screen"> 		
+	<link rel="stylesheet" href="css/colors.css" type="text/css" />
+
+
+
+		<script  type="text/javascript">
+			function md5auth() {
+				//alert('md5');
+					var randomnumber = 0;
+				//alert('rand'+randomnumber);
+				var username = document.getElementById("Username").value;			
+				var rexp = /^\w+$/;
+				if (username.length == 0 || username.length > 11) {
+					alert("Please enter valid Username");
+					return false;
+				}
+				var password = document.getElementById("Password").value;
+				alert(username);
+				alert(password);
+				if (password.length == 0 || password.length > 15) {
+					alert("Please enter valid Password");
+					return false;
+				}
+				var hash1 = hex_md5(password + username);
+				var hash2 = hex_md5(randomnumber + hash1+ username);
+				//alert(hash1);
+				//alert(hash2);
+				document.getElementById("Rabittrack").value = randomnumber;
+				document.getElementById("Password").value = hash2;			
+				 //alert(document.getElementById("Password").value);
+				return true;
+			}
+			function EncryptPass() {
+				document.getElementById("Password").value = hex_md5(document.getElementById("Password").value + document.getElementById("Username").value);
+			}
+		</script>
+		<script  type="text/javascript">
+			function createpwd() {
+				var username = document.getElementById("txtname").value;	
+				// var txtname = document.getElementById("txtname").value;	
+				 // var txtemailid = document.getElementById("txtemailid").value;	
+				   var txtpwd = document.getElementById("txtpwd").value;	
+				  //  var txtcpwd = document.getElementById("txtcpwd").value;
+				if (username.length == 0 || username.length > 11) {
+					alert("Please enter valid Username");
+					return false;
+				}
+				var password = document.getElementById("txtpwd").value;
+				if (password.length == 0 || password.length > 15) {
+					alert("Please enter valid Password");
+					return false;
+				}
+				var hash1 = hex_md5(password + username);  
+				   document.getElementById("txtpwd").value = hash1;
+				return true;
+			}
+			function EncryptPass() {
+				document.getElementById("Password").value = hex_md5(document.getElementById("Password").value + document.getElementById("Username").value);
+			}
+		</script>
+		<script type="text/javascript">
+		function myFunction(){
+			if(document.getElementById("vercode1").value=='')
+			{
+				document.getElementById('myDIV').style.display = "hidden";
+			}
+			else
+			{  
+			  document.getElementById('myDIV').style.display = "block";
+			}
+		}
+		</script>     
+		<script type="text/javascript">
+		function clearFields() {
+		  document.getElementById('myDIV').style.display = 'none';
+
+			document.getElementById("txtname").value='';
+			document.getElementById("txtemailid").value='';
+			document.getElementById("txtpwd").value='';
+			document.getElementById("txtcpwd").value='';
+			document.getElementById("txtmobile").value='';
+			document.getElementById("vercode1").value='';
+		}
+		</script>
+		<!--<script type="text/javascript">
+			function runindex1() {
+		var _email = $('#txtemailid').val();
+		 alert('send sms n email');
+		 alert(_emailid)
+			$.ajax({ url: 'sendemail.php',
+			 data: { email: _email },
+			 type: 'post',
+			 success: function(output) {             
+						 return false;
+			 }
+			});
+		  </script>-->
+		 <script type="text/javascript">
+			function runindex3() {
+				 var _email = $('#txtemailid').val();
+				alert('php ajax');
+				alert(_email);
+				$.ajax({ url: 'sendemail.php',
+				 data: { email: _email },
+				 type: 'post',
+				 success: function(output) {             
+					   // runindex3();
+					   return false;
+				 }
+				});
+			}
+			</script>
+		 <script type="text/javascript">
+			function runindex2() {
+				 var _mobile = $('#txtmobile').val();
+				alert('php ajax');
+				alert(_mobile);
+				$.ajax({ url: 'sendsms.php',
+				 data: { mobile: _mobile },
+				 type: 'post',
+				 success: function(output) {             
+						runindex3();
+					   return false;
+				 }
+				});
+			}
+			</script>
+		<script type="text/javascript">
+		var carousel = function carousel(options) {
+			var _carousel = {
+				paused: false,
+				stopped: false,
+				options: {
+					speed: 3000,
+					acceleration: 5,
+					reverse: false,
+					selector: '.c-carousel',
+					slidesSelector: '.c-carousel__slides',
+					leftArrowSelector: '.c-carousel__arrow--left',
+					rightArrowSelector: '.c-carousel__arrow--right'
+				},
+				init: function init() {
+					var options = arguments.length <= 0 || arguments[0] === undefined ? {} : arguments[0];
+					// Copy options to this.options
+					for (var prop in options) {
+						if (!options.hasOwnProperty(prop)) break;
+						this.options[prop] = options[prop];
+					}
+					// Cache nodes
+					var carousel = document.querySelector(options.selector || this.options.selector);
+					var slides = this._slides = carousel.querySelector(this.options.slidesSelector);
+					this._leftArrow = carousel.querySelector(this.options.leftArrowSelector);
+					this._rightArrow = carousel.querySelector(this.options.rightArrowSelector);
+					// Multiply speed value by the number of slides
+					this.options.speed = this.options.speed * slides.children.length;
+					// Set slides container width
+					this.width = slides.offsetWidth;
+					// Repeat elements
+					slides.innerHTML = slides.innerHTML + slides.innerHTML + slides.innerHTML;
+					this._registerEvents();
+					this._animate();
+				},
+				_registerEvents: function _registerEvents() {
+					var _this = this;
+					var speed = this.options.speed;
+					var reverse = this.options.reverse;
+					this._rightArrow.addEventListener('mouseover', function () {
+						_this.options.speed = speed / _this.options.acceleration;
+						_this.options.reverse = false;
+					});
+					this._rightArrow.addEventListener('mouseleave', function () {
+						_this.options.speed = speed;
+						_this.options.reverse = reverse;
+					});
+					this._leftArrow.addEventListener('mouseover', function () {
+						_this.options.speed = speed / _this.options.acceleration;
+						_this.options.reverse = true;
+					});
+					this._leftArrow.addEventListener('mouseleave', function () {
+						_this.options.speed = speed;
+						_this.options.reverse = reverse;
+					});
+					// Pause when cursor is over carousel
+					this._slides.addEventListener('mouseover', this.pause.bind(this));
+					this._slides.addEventListener('mouseleave', this.start.bind(this));
+					// Pause when cursor is over carousel
+					window.addEventListener('resize', function () {
+						_this.width = _this._slides.offsetWidth;
+					});
+				},
+				pause: function pause() {
+					this.paused = true;
+				},
+				start: function start() {
+					this.paused = false;
+				},
+				stop: function stop() {
+					this.stopped = true;
+				},
+				_animate: function _animate() {
+					var _this2 = this;
+					var slides = this._slides;
+					var oneThird = slides.lastElementChild.getBoundingClientRect().right / 3;
+					var framesCount = 0;
+					var step = 0;
+					var posX = 0;
+					var animate = function animate() {
+						if (!_this2.paused) {
+							framesCount = _this2.options.speed * 60 / 1000;
+							step = oneThird / framesCount;
+							posX += _this2.options.reverse ? step : -step;
+							slides.style.transform = 'translateX(' + posX + 'px)';
+							if (_this2.options.reverse) {
+								if (posX >= _this2.width - oneThird) {
+									posX = _this2.width - oneThird * 2;
+								}
+							} else {
+								if (Math.abs(posX) >= oneThird * 2) {
+									posX = -oneThird;
+								}
+							}
+						}
+						!_this2.stopped && requestAnimationFrame(animate);
+					};
+					animate();
+				}
+			};
+			_carousel.init(options);
+			return _carousel;
+		};
+		window.onload = function () {
+			return carousel({
+				selector: '.c-carousel'
+			});
+		};
+		</script>
+		<script type="text/javascript">
+				//final Submit checkme finalSubmit
+				//if ($('#checkme').is(':checked')) {
+		//			$('#finalSubmit').prop("disabled", false);
+		//		} else {
+		//		$('#finalSubmit').prop("disabled", true);
+		//			$('input:checkbox').click(function() {
+		//					if ($(this).is(':checked')) {
+		//						$('#finalSubmit').prop("disabled", false);
+		//					} else {
+		//					if ($('#checkme').filter(':checked').length < 1){
+		//						$('#finalSubmit').attr('disabled',true);}
+		//					}
+		//			});
+		//		}
+					//for numbers only
+					
+					var specialKeys = new Array();
+				specialKeys.push(8); //Backspace
+				function IsNumeric2(e) {
+					var keyCode = e.which ? e.which : e.keyCode
+					var ret = ((keyCode >= 48 && keyCode <= 57 || keyCode == 9) || specialKeys.indexOf(keyCode) != -1);
+					document.getElementById("error").style.display = ret ? "none" : "inline";
+					
+					return ret;
+				}
+		</script> 
+			<style type="text/css">
+				.style1
+				{
+					height: 22px;
+				}
+				.style2
+				{
+					height: 114px;
+				}
+				.style3
+				{
+					height: 29px;
+				}
+				.style4
+				{
+					height: 27px;
+				}
+				.style5
+				{
+					height: 40px;
+				}
+			.style2 #templatemo_main table {
+			font-family: "Times New Roman", Times, serif;
+		}
+			.style2 #templatemo_main table {
+			font-size: 12px;
+		}
+			.style2 #templatemo_main table {
+			font-size: 14px;
+		}
+			.style2 #templatemo_main table {
+			font-size: 12px;
+		}
+			</style><style>
+.balloon-container {
+  width: 100%;
+  padding: 10px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  margin-left: 10px;
+  z-index: 0;
+}
+.balloon-container a{
+  color: unset !important;
+}
+.balloon-container h2.themecolor{
+  color: #fff !important;
+  padding:0px 15px;
+  margin:0px;
+  margin-bottom:10px;
+}
+.balloon-container a:hover{
+  color: #fff !important;
+}
+.balloon { 
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  height:0px;
+}
+</style>
+
+
+
+<!-- Balloon Code Begin -->
+<style>
+.balloon > div {
+   width:50px;
+  height:80px; 
+  background: rgba(182, 15, 97, 0.9);
+  border-radius:0;
+  border-radius:80% 80% 80% 80%;
+  margin: 0 auto;
+  position: absolute;
+  padding:10px;
+  z-index: -2;
+  box-shadow:inset 17px 7px 10px; 
+}
+.balloon > div:before {
+  position: absolute;
+  bottom: -14px;
+  left: 20px;
+  content: ' \25B2';
+  font-size: 1em;
+} 
+.balloon > div:nth-child(1),
+.balloon > div:nth-child(7) {
+    background: #e483834a;
+    box-shadow: inset 10px 10px 10px #f78383e6;
+}
+.balloon > div:nth-child(2),
+.balloon > div:nth-child(8) {
+    background: #efa077e6;
+    box-shadow: inset 10px 10px 10px #f9419ce6;
+}
+.balloon > div:nth-child(3),
+.balloon > div:nth-child(9) {
+    background: #76dad0e6;
+    box-shadow: inset 10px 10px 10px #61b9b0e6;
+}
+.balloon > div:nth-child(4),
+.balloon > div:nth-child(10) {
+    background: #be3df4e6;
+    box-shadow: inset 10px 10px 10px rgba(173, 14, 240, 0.9);
+}
+.balloon > div:nth-child(5),
+.balloon > div:nth-child(11) {
+    background: #b4e043e6;
+    box-shadow: inset 10px 10px 10px rgba(158, 206, 34, 0.9);
+}
+.balloon > div:nth-child(6),
+.balloon > div:nth-child(12) {
+    background: #f2c23ae6;
+    box-shadow: inset 10px 10px 10px rgba(234, 177, 15, 0.9);
+}
+
+.balloon > div:nth-child(1):before,
+.balloon > div:nth-child(7):before {
+    color: #e483834a;
+}
+.balloon > div:nth-child(2):before,
+.balloon > div:nth-child(8):before {
+    color: #f2702de6;
+}
+.balloon > div:nth-child(3):before,
+.balloon > div:nth-child(9):before {
+    color: #2db5a7e6;
+}
+.balloon > div:nth-child(4):before,
+.balloon > div:nth-child(10):before {
+    color: #be3df4e6;
+}
+.balloon > div:nth-child(5):before,
+.balloon > div:nth-child(11):before {
+    color: #b4e043e6;
+}
+.balloon > div:nth-child(6):before,
+.balloon > div:nth-child(12):before {
+    color: #f2c23ae6;
+} 
+/* Balloon Code Begin */
+</style>
+
+
+<!-- BUBBLE Code End -->
+
+
+<!-- Animation Code Start -->
+<style>
+.balloon > div:nth-child(1),
+.balloon > div:nth-child(7) {
+	animation: animateBubble 12s linear infinite, balloon1 2s ease-in-out infinite alternate;
+}
+.balloon > div:nth-child(2),
+.balloon > div:nth-child(8) {
+	animation: animateBubble 10s linear infinite, balloon2 2s ease-in-out infinite alternate;
+}
+.balloon > div:nth-child(3),
+.balloon > div:nth-child(9) {
+	animation: animateBubble 8s linear infinite, balloon3 2s ease-in-out infinite alternate;
+}
+.balloon > div:nth-child(4),
+.balloon > div:nth-child(10) {
+	animation: animateBubble 6s linear infinite, balloon4 2s ease-in-out infinite alternate;
+}
+.balloon > div:nth-child(5),
+.balloon > div:nth-child(11) {
+	animation: animateBubble 4s linear infinite, balloon5 2s ease-in-out infinite alternate;
+}
+.balloon > div:nth-child(6),
+.balloon > div:nth-child(12) {
+	animation: animateBubble 2s linear infinite, balloon6 2s ease-in-out infinite alternate;
+}
+
+
+/*BALLOON Common*/
+@-webkit-keyframes animateBubble {
+    0% { margin-top: 300px; }
+    100% { margin-top: -100px; }
+}
+@-moz-keyframes animateBubble {
+  0% { margin-top: 300px; }
+  100% { margin-top: -100px; }
+}
+@-o-keyframes animateBubble {
+  0% { margin-top: 300px; }
+  100% { margin-top: -100px; }
+}
+@keyframes animateBubble {
+  0% { margin-top: 300px; }
+  100% { margin-top: -100px; }
+}
+
+/* BAllOON 1*/
+@-webkit-keyframes balloon1 {
+  0% { margin-left:80%; }
+  100% { margin-left:0%; }
+}
+@-moz-keyframes balloon1 {
+  0% { margin-left:80%; }
+  100% { margin-left:0%; }
+}
+@-o-keyframes balloon1 {
+  0% { margin-left:80%; }
+  100% { margin-left:0%; }
+}
+@keyframes balloon1 {
+  0% { margin-left:80%; }
+  100% { margin-left:0%; }
+}
+
+
+/* BAllOON 2*/
+@-webkit-keyframes balloon2 {
+  0% { margin-left:0%; }
+  100% { margin-left:80%; }
+}
+@-moz-keyframes balloon2 {
+  0% { margin-left:0%; }
+  100% { margin-left:80%; }
+}
+@-o-keyframes balloon2 {
+  0% { margin-left:0%; }
+  100% { margin-left:80%; }
+}
+@keyframes balloon2 {
+  0% { margin-left:0%; }
+  100% { margin-left:80%; }
+}
+
+
+/* BAllOON 3*/
+@-webkit-keyframes balloon3 {
+  0% { margin-left:50%; }
+  100% { margin-left:80%; }
+}
+@-moz-keyframes balloon3 {
+  0% { margin-left:50%; }
+  100% { margin-left:80%; }
+}
+@-o-keyframes balloon3 {
+  0% { margin-left:50%; }
+  100% { margin-left:80%; }
+}
+@keyframes balloon3 {
+  0% { margin-left:50%; }
+  100% { margin-left:80%; }
+}
+
+/* BAllOON 4*/
+@-webkit-keyframes balloon4 {
+  0% { margin-left:80%; }
+  100% { margin-left:50%; }
+} 
+@-moz-keyframes balloon4 {
+  0% { margin-left:80%; }
+  100% { margin-left:50%; }
+}
+@-o-keyframes balloon4 {
+  0% { margin-left:80%; }
+  100% { margin-left:50%; }
+}
+@keyframes balloon4 {
+  0% { margin-left:80%; }
+  100% { margin-left:50%; }
+}
+
+/* BAllOON 5*/
+@-webkit-keyframes balloon5 {
+  0% { margin-left:20%; }
+  100% { margin-left:70%; }
+} 
+@-moz-keyframes balloon5 {
+  0% { margin-left:20%; }
+  100% { margin-left:70%; }
+}
+@-o-keyframes balloon5 {
+  0% { margin-left:20%; }
+  100% { margin-left:70%; }
+}
+@keyframes balloon5 {
+  0% { margin-left:20%; }
+  100% { margin-left:70%; }
+}
+
+/* BAllOON 6*/
+@-webkit-keyframes balloon6 {
+  0% { margin-left:70%; }
+  100% { margin-left:0%; }
+} 
+@-moz-keyframes balloon6 {
+  0% { margin-left:70%; }
+  100% { margin-left:0%; }
+}
+@-o-keyframes balloon6 {
+  0% { margin-left:70%; }
+  100% { margin-left:0%; }
+}
+@keyframes balloon6 {
+  0% { margin-left:70%; }
+  100% { margin-left:0%; }
+}
+</style>
+<!-- Animation Code End -->
+
+<style type="text/css">
+    @media only screen and (max-width: 768px) {
+  .gallery {
+    width: 90% !important;
+    margin-bottom: 15% !important; }
+}
+    .deco_none li{
+        list-style-type:none;
+    }
+	 table, tr, td {
+    border-bottom: none !important;
+    
+    }
+    th, td {
+    padding: 4px 10px !important;
+    }
+
+   
+    #mask {
+  position:absolute;
+  left:0;
+  top:0;
+  z-index:9000;
+  background-color:#26262c;
+  display:none;
+}  
+#boxes .window {
+  position:absolute;
+  left:0;
+  top:0;
+  width:440px;
+  /*height:850px;*/
+  display:none;
+  z-index:9999;
+  padding:20px;
+  border-radius: 5px;
+  text-align: center;
+}
+#boxes #dialog {
+    top: 15% !important;
+  width:69%; 
+ /* height: 300px;*/
+ /* height:60%;*/
+    padding: 0px 2px 12px 1px;
+  background-color:#ffffff;
+  font-size: 15pt;
+}
+
+.agree:hover{
+  background-color: #D1D1D1;
+}
+.popupoption:hover{
+    background-color:#D1D1D1;
+    color: green;
+}
+.popupoption2:hover{
+    color: red;
+}
+
+
+ .btn-primary {
+    background: #ece8e4 !important;
+}
+
+/* card start */
+.flip-card-back{
+    width:100%;
+    max-width:250px;
+    min-height:180px;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    border-radius:10px;
+    background:#fff;
+    margin:auto;
+}
+
+.profile-img{
+    border-radius:26%;
+    width:114px;
+    height:118px;
+    margin-top:-9px;
+    object-fit:cover;
+    border:1px groove #c1c1c1;
+    padding: 5px;
+}
+
+.flip-card-back h4{
+    margin:7px -12px -5px -10px;
+    font-size:15px;
+    font-weight: 600;
+}
+
+.flip-card-back span{
+   font-size: 14px;
+   line-height: 20px;
+   margin: 0px -4px 0px -9px;
+}
+
+/* Mobile Responsive */
+@media(max-width:576px){
+
+    .flip-card-back{
+        max-width:100%;
+        padding:12px;
+    }
+
+    .profile-img{
+        width:100px;
+        height:100px;
+    }
+
+    .flip-card-back h3{
+        font-size:18px;
+    }
+
+    .flip-card-back span{
+        font-size:14px;
+    }
+}
+/* card end */
+.QuickLinks{
+    margin:0px;
+    font-weight: normal;
+    position: relative;
+    font-size: 15px;
+    line-height: 40px;
+    background: #ff7703;
+    border: 1px solid #fff;
+    padding: 5px 15px;
+    color: white;
+    border-radius: 0 10px 0 10px;
+    box-shadow: inset 0 0 5px rgba(53, 86, 129, 0.5);
+}
+.quic{
+    width:21% !important;
+}
+
+/* Mobile view */
+@media only screen and (max-width: 768px){
+    .quic{
+        width:100% !important;
+    }
+}
+
+.fp{
+    width: 230px;
+}
+
+@media only screen and (max-width: 768px){
+    .fp{
+        width:100% !important;
+    }
+}
+</style>
+</head>
+<body >
+
+
+ 
+    <div id="container">
+        <div class="container-fluid">
+            <div class="row">
+                <div id="includedContent">﻿ 
+
+<div class="col-md-12" style="padding:10px 15px 10px">
+    <div class="row" style="margin-bottom: -21px;" >
+        <div class="col-md-12">
+            <img class="englang" src="images/header-img-eng.png" style="width: 100%;">
+            <img class="hindlanguage" src="images/header-img-hnd.png" style="width: 100%;">
+        </div>
+
+        <!-- <div class="col-md-3" align="center" style="vertical-align: left;align-content: left;padding-left: 0px;padding-right: 20px;padding-top: 4px;" >
+            <a href="index.php"><img src="images/clogo.png" style="height: 130px;margin-left:-70px" /></a>
+        </div>
+        <div class="col-md-5 col-sm-5" id="header-heading" align="center" style="margin-top: 12px;">
+            <h3 style="font-size: 24px;" class="hindlanguage">महिला एवं बाल विकास विभाग <br> उत्तर प्रदेश सरकार <br><span style="color:#e82033;" >
+                <sup><img src="images/doll.png" style="height: 25px;width: 25px;" /> </sup>मुख्यमंत्री कन्या सुमंगला योजना</span>
+            </h3>
+            <h3 class="englang" style="font-size: 24px;"><span style="font-weight:bold;">Department of Child And Women Welfare <br> Government Of Uttar Pradesh </span><br><span style="color:#e82033;">
+                <sup><img src="images/doll.png" style="height: 25px;width: 25px;" /> </sup>MUKHYAMANTRI KANYA SUMANGALA YOJANA</span> <span style="color:#642a23;" class="">
+            </h3>
+        </div>
+        <div class="col-md-4 hindlanguage">
+
+            <p style="text-align: right;"><img src="images/rlogo.png" /> </p>
+
+        </div>
+        <div class="col-md-4 englang">
+
+            <p style="text-align: right;"><img src="images/eng-logo.png" /> </p>
+            
+        </div> -->
+
+    </div>
+                        </div>
+
+    <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+    <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+            <title>header</title>
+            <!--
+            <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css"/> 
+            <link rel="stylesheet" media="screen"  href="css/bootstrap-theme.min.css">    
+                <link rel="stylesheet" type="text/css" href="css/colors.css"/>
+            -->
+                <link rel="stylesheet" type="text/css" href="css/fontsize.css"/>
+                <!--
+                <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css"/>
+            -->
+                <!-- <link href="css/custom.css" rel="stylesheet" /> -->
+                <!-- <link href="css/skitter.css" type="text/css" media="all" rel="stylesheet" /> -->
+                <link href="css/owl.carousel.css" rel="stylesheet" />
+                <link href="css/owl.theme.css" rel="stylesheet" />
+                <link rel="stylesheet" type="text/css" href="css/sweetalert.css">
+                <!--<link href="css/mobile_css.css" rel="stylesheet" media="screen"> -->
+
+                <script type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+                <script type="text/javascript" src="js/bootstrap.min.js"></script>
+                <script type="text/javascript" src="js/scriptouter.js"></script>
+                <script type="text/javascript" src="js/fontsize.js"></script>
+                <script type="text/javascript" src="js/sweetalert.js"></script>
+                <script type="text/javascript" src="js/sweetalert.min.js"></script>
+  
+
+                <style type="text/css">
+                    .style1
+                    {
+                        height: 22px;
+                    }
+                    .style2
+                    {
+                        height: 114px;
+                    }
+                    .style3
+                    {
+                        height: 29px;
+                    }
+                    .style4
+                    {
+                        height: 27px;
+                    }
+                    .style5
+                    {
+                        height: 40px;
+                    }
+                    .style2 #templatemo_main table {
+                        font-family: "Times New Roman", Times, serif;
+                    }
+                    .style2 #templatemo_main table {
+                        font-size: 12px;
+                    }
+                    .style2 #templatemo_main table {
+                        font-size: 14px;
+                    }
+                    .style2 #templatemo_main table {
+                        font-size: 12px;
+                    }
+                    #owl-demo .item{
+                        margin: 3px;
+                    }
+                    #owl-demo .item img{
+                        display: block;
+                        width: 100%;
+                        height: auto;
+                    }
+
+                    .englang p,
+                    .englang span,
+                    .englang h1,
+                    .englang h2,
+                    .englang h3,
+                    .englang h4,
+                    .englang h5,
+                    .englang h6,
+                    .englang td,
+                    .englang th,
+                    p.englang,
+                    span.englang,
+                    h1.englang,
+                    h2.englang,
+                    h3.englang,
+                    h4.englang,
+                    h5.englang,
+                    h6.englang,
+                    td.englang,
+                    th.englang,
+                    a.englang a,
+                    .englang a,
+                    * {
+			            font-family: 'Source Sans Pro' !important;
+                    }
+                    
+                    .top_nav a{
+			            font-family: 'Play',Arial,sans-serif !important;
+                    }
+                    .fa{
+			            font-family: FontAwesome !important;
+                    }
+                    .hindlanguage p,
+                    .hindlanguage span,
+                    .hindlanguage h1,
+                    .hindlanguage h2,
+                    .hindlanguage h3,
+                    .hindlanguage h4,
+                    .hindlanguage h5,
+                    .hindlanguage h6,
+                    .hindlanguage td,
+                    .hindlanguage th,
+                    .hindlanguage a,
+                    p.hindlanguage,
+                    span.hindlanguage,
+                    h1.hindlanguage,
+                    h2.hindlanguage,
+                    h3.hindlanguage,
+                    h4.hindlanguage,
+                    h5.hindlanguage,
+                    h6.hindlanguage,
+                    td.hindlanguage,
+                    th.hindlanguage,
+                    a.hindlanguage{
+			            font-family: 'Hindi Unicode' !important;
+                    }
+                    .flex-container {
+                        display: flex;
+                    }
+                    .panel-heading {
+                        padding: 0px 15px !important;
+                    }
+                    .padding0 {
+                        padding: 0px !important;
+                    }
+                    .padding_left_0 {
+                        padding-left: 0px !important;
+                    }
+                    .padding_right_0 {
+                        padding-right: 0px !important;
+                    }
+                </style>
+        </head>
+        <body>
+            <div class="socialIconBox">
+                <div class="iconsocial">
+                    <div class="social-icons">
+                        <ul class="englang">
+                            <li><a id="facebook" title="Facebook" class="facebook" 
+                                   target="_blank" ></a></li>
+                            <li><a id="twitter" title="Twitter" class="twitt"></a></li>
+                        </ul>
+
+                        <ul class="hindlanguage">
+                            <li><a id="facebook1" title="Facebook" class="facebook" ></a></li>
+                            <li><a id="twitter1" title="Twitter" class="twitt"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Rahul Code -->
+            <div class="col-md-12">
+
+             <div class="col-md-9" align="right"> 
+                            </div>
+
+                
+
+                   <style>
+/* Basic Dropdown Styling */
+.accessibility-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.accessibility-dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #fff;
+    min-width: 30px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 999;
+    text-align: center;
+    font-size:18px;
+}
+
+.accessibility-dropdown-content a {
+    color: black;
+     padding: 10px;
+    text-decoration: none;
+    display: block;
+     text-align: center;
+    font-size:14px;
+    width: 32px;
+}
+
+.accessibility-dropdown-content a:hover {
+    background-color: #f1f1f1;
+     text-align: center;    padding: 10px; width: 32px;
+    font-size:14px;
+}
+
+.accessibility-dropdown.show .accessibility-dropdown-content {
+    display: block;
+}
+
+
+.high-contrast.dark {
+    background: #363636 !important;
+    color: #ffff00 !important;
+}
+.high-contrast.light {
+    background: #fff;
+    color: #363636;
+    border:1px solid #000;
+}
+
+.theme-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.theme-dropdown-content {
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 140px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    padding: 8px;
+    z-index: 1;
+    border-radius: 2px;
+    margin-left: -35px;
+}
+
+.theme-dropdown-content button {
+    margin: 3px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+/* Sample Colors */
+.btn-top.red { background-color: red; }
+.btn-top.blue { background-color: blue; }
+.btn-top.green { background-color: green; }
+.btn-top.FF9933 { background-color: #FF9933; }
+
+
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.language-dropdown-content {
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 70px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    padding: 1px;
+    z-index: 1;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.language-dropdown-content button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+
+
+
+.accessibility-dropdown-content {
+    position: absolute;
+    background-color: #fff;
+    min-width: 30px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    padding: 2px;
+    z-index: 1;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.btn-access {
+    margin: 3px;
+    font-size: 16px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #eee;
+    font-weight: bold;
+     width: 32px;
+}
+
+
+.btn-access.selected {
+      background-color: #333  !important;
+    color:#fff !important;
+     margin: 3px;
+    font-size: 16px;
+    padding: 10px;
+     font-weight: bold;
+     width: 32px;
+}
+
+
+.btn-access:hover {
+    background-color: #333  !important;
+    color:#fff !important;
+     margin: 3px;
+    font-size: 16px;
+    padding: 10px;
+     font-weight: bold;
+     width: 32px;
+}
+
+</style>
+
+                 
+               <div class="col-md-3 col-sm-2 col-xs-3 text-right" style="margin-top:1px;">
+              <div class="accessibility-dropdown" id="accessibilityDropdown" style="margin: 1px 5px; display: inline-block;">
+                    <a href="javascript:void(0);" id="toggleAccessibility" title="Accessibility Dropdown" role="link">
+                        <img class="top" id="accessibilityIcon" src="images/ico-accessibility.png" alt="Accessibility Dropdown">
+                    </a>
+                    <div class="accessibility-dropdown-content" style="display: none;">
+
+                    <table>
+                        <tr>
+                          <td style="border-bottom:none;padding: 4px !important;">                         
+                            <a class="btn-access" id="small" title="Small Font" style="font-size:14px !important;">A<sup>-</sup></a> 
+
+                          </td>
+                       <td style="border-bottom:none;padding: 4px !important;">  
+                            <a class="btn-access selected" id="medium" title="Medium Font"style="font-size:14px !important;">A</a>
+                          </td> 
+                          <td style="border-bottom:none;padding: 4px !important;">  
+                            <a class="btn-access" id="large" title="Large Font"style="font-size:14px !important;">A<sup>+</sup></a>
+                        </td> 
+                        <td style="border-bottom:none;padding: 4px !important;">  
+                           <a class="btn-access" id="dark" title="High Contrast"style="font-size:14px !important; background: #333; color:yellow;">A</a>
+                        <a class="btn-access" id="light" title="Normal Contrast" style="display: none;font-size:14px !important;background: #fff; color:black;">A</a>
+                        </td> 
+
+                        
+
+                        </tr>    
+
+
+                        </table>   
+
+                    </div>
+                </div>
+          
+                <div class="theme-dropdown" id="themeDropdown" style="margin: 1px 8px;">
+                    <a href="javascript:void(0);" id="toggleTheme" title="Color Theme Dropdown" role="link">
+                        <img class="top" id="themeIcon" src="images/paint.png" alt="Color Theme Dropdown">
+                    </a>
+                    <div class="theme-dropdown-content" style="display: none;">
+                        <button class="btn-top red" id="btn-1" title="Red Theme"></button>
+                        <button class="btn-top blue" id="btn-2" title="Blue Theme"></button>
+                        <button class="btn-top green" id="btn-3" title="Green Theme"></button>
+                        <button class="btn-top FF9933" id="FF9933" title="Orange Theme"></button>
+                    </div>
+                </div>
+            
+                <div class="language-dropdown" id="languageDropdown" style="margin: 1px 8px;">
+                    <a href="javascript:void(0);" id="toggleLanguage" title="Language Dropdown" role="link">
+                        <img class="top" id="languageIcon" src="images/lang-icon.png" alt="Language Dropdown">
+                    </a>
+                    <div class="language-dropdown-content" style="display: none;">
+                        <button id="eng" style="font-size:14px; color: #333 !important;">English</button>
+                        <button id="hin" style="font-size:14px;color: #333 !important;">हिंदी</button>
+                    </div>
+                </div>
+            </div>
+
+             
+            </div>
+
+    </body>
+</html>
+
+
+<script>
+/********************theme color***********************/
+    document.getElementById("toggleTheme").addEventListener("click", function () {
+    var dropdown = document.querySelector(".theme-dropdown-content");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+});
+
+// Optional: hide dropdown when clicking outside
+document.addEventListener("click", function (event) {
+    var dropdown = document.querySelector(".theme-dropdown-content");
+    var toggle = document.getElementById("toggleTheme");
+    if (!toggle.contains(event.target) && !dropdown.contains(event.target)) {
+        dropdown.style.display = "none";
+    }
+});
+
+/********************Language***********************/
+document.getElementById("toggleLanguage").addEventListener("click", function () {
+    var dropdown = document.querySelector(".language-dropdown-content");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+});
+
+// Optional: Hide on outside click
+document.addEventListener("click", function (event) {
+    var dropdown = document.querySelector(".language-dropdown-content");
+    var toggle = document.getElementById("toggleLanguage");
+    if (!toggle.contains(event.target) && !dropdown.contains(event.target)) {
+        dropdown.style.display = "none";
+    }
+});
+
+
+/******************************************/
+
+document.getElementById("dark").addEventListener("click", function() {
+    // Hide dark, show light
+    this.style.display = "none";
+    document.getElementById("light").style.display = "inline-block";
+
+    // Optional: Apply dark theme here
+    document.body.classList.add("dark-theme");
+});
+
+document.getElementById("light").addEventListener("click", function() {
+    // Hide light, show dark
+    this.style.display = "none";
+    document.getElementById("dark").style.display = "inline-block";
+
+    // Optional: Remove dark theme
+    document.body.classList.remove("dark-theme");
+});
+</script>
+
+
+<script>
+// Toggle dropdown
+// document.getElementById("toggleAccessibility").addEventListener("click", function() {
+//     document.getElementById("accessibilityDropdown").classList.toggle("show");
+// });
+
+// // Optional: Close dropdown on outside click
+// window.addEventListener("click", function(e) {
+//     if (!e.target.closest('#accessibilityDropdown')) {
+//         document.getElementById("accessibilityDropdown").classList.remove("show");
+//     }
+// });
+
+
+document.getElementById("toggleAccessibility").addEventListener("click", function () {
+    const dropdown = document.querySelector(".accessibility-dropdown-content");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+});
+
+// Optional: Close when clicking outside
+document.addEventListener("click", function (event) {
+    const dropdown = document.querySelector(".accessibility-dropdown-content");
+    const toggle = document.getElementById("toggleAccessibility");
+    if (!toggle.contains(event.target) && !dropdown.contains(event.target)) {
+        dropdown.style.display = "none";
+    }
+});
+</script>
+
+<script type="text/javascript">
+ $('#facebook').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+    window.open('https://www.facebook.com/UPMahilaKalyan/');
+});
+})
+
+ $('#facebook1').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+    window.open('https://www.facebook.com/UPMahilaKalyan/');
+});
+})
+
+ $('#twitter').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+    window.open('https://www.twitter.com/UPMahilaKalyan');
+});
+})
+
+ $('#twitter1').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+    window.open('https://www.twitter.com/UPMahilaKalyan');
+});
+})
+    
+</script>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MKSY ChatBot</title>
+  <link rel="stylesheet" href="chatbot/css/bootstrap.min.css">
+    <link rel="stylesheet" href="chatbot/css/normalize.css">
+    <link rel="stylesheet" href="chatbot/css/main.css">
+    <script src="chatbot/js/vendor/modernizr-2.8.3.min.js"></script>
+    <script src="chatbot/js/vendor/jquery-1.12.0.min.js"></script>
+    <style>
+        body { font-size: 12px; }
+
+        .chat {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            margin-right: 5%;
+            margin-bottom: 30px;
+            max-width: 380px;
+            z-index: 999;
+        }
+
+        #sc {
+            border-radius: 65px;
+            width: 80px;
+            height: 80px;
+            cursor: pointer;
+        }
+
+        #panel {
+            background-color: white;
+            display: none;
+            max-width: 450px;
+            max-height: 450px;
+            box-shadow: 3px 5px 5px rgb(0 0 0 / 31%);
+            border-radius: 5px;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+            position: relative;
+            border-top: none;
+        }
+
+        #panel::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Close Button */
+        #closeBtn {
+            position: sticky;
+            top: 0px;
+            right: 0px;
+            font-size: 20px;
+            font-weight: 800;
+            color: #ffffff;
+            background: #da2a2b;
+            cursor: pointer;
+            z-index: 1000;
+            width: 23px;
+            height: 20px;
+            padding-left: 6px;
+            padding-top: 0px;
+        }
+
+        #closeBtn:hover {
+            color: red;
+        }
+
+        .chatbot-icon {
+            width: 80px;
+            animation: bounce 2.5s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <div class="row">
+        <div class="col-sm-5"></div>
+        <div class="col-sm-7">
+            <div class="chat">
+                <div id="sc">
+                    <center>
+                        <img src="chatbot/chat-icon.png" title="Open Chatbot" class="chatbot-icon" id="chatbot-icon" />
+                        <img src="chatbot/chat-icon.png" title="Close Chatbot" class="chatbot-icon" style="display: none;" id="close-chatbot-icon" />
+                    </center>
+                </div>
+
+                <div id="panel">
+                    <div id="closeBtn" onclick="closeChat()">×</div>
+                    <!-- chatbot/index.php will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let isLoaded = false;
+
+    $(document).ready(function () {
+        // Initial state
+        $("#chatbot-icon").show();
+        $("#close-chatbot-icon").hide();
+
+        $("#chatbot-icon").click(function () {
+            $("#panel").slideDown();
+            $("#chatbot-icon").hide();
+            $("#close-chatbot-icon").show();
+
+            if (!isLoaded) {
+                $("#panel").load("chatbot/index.php", function () {
+                    isLoaded = true;
+                });
+            }
+        });
+
+        $("#close-chatbot-icon").click(function () {
+            closeChat();
+        });
+    });
+
+    function closeChat() {
+        $("#panel").slideUp(function () {
+            $("#panel").html('<div id="closeBtn" onclick="closeChat()">×</div>');
+            isLoaded = false;
+            $("#chatbot-icon").show();
+            $("#close-chatbot-icon").hide();
+        });
+    }
+</script>
+
+</body>
+</html>
+
+</div>
+            </div>
+             
+<nav class="navbar navbar-inverse bg-primary" style=" min-height: 0px;margin-bottom: 0px;">
+  <!-- Navbar content -->
+  <!--style="position: absolute; top: 0px; right: 0px;"-->
+  <div class="container-fluid englang top_nav">
+  		 <ul>
+        	<li><a href="index.php"><i class="fa fa-home" style="font-size:18px;"></i></a></li>   </ul>
+           
+           
+					<ul> 	
+						<li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+							<ul class="dropdown-menu ">
+								<li ><a href="intro.php">Introduction</a></li>
+								<li ><a href="organization_structure.php">Organisation Structure</a></li>
+								<li  ><a href="services.php">Functions</a></li> 
+								<li><a href="act.php">Act & Rules</a></li> 
+							</ul>
+						</li>
+					</ul>
+         	
+
+           
+               	<ul>   <li ><a href="rti.php">RTI</a></li>   </ul>
+                <ul>  <li  ><a href="pdf/ae0a20105201932342.pdf" target="_blank" >Circulars</a></li>   </ul>
+						
+				<ul><li><a href="helping_docs.php">Helping Docs</a></li></ul>
+				
+	<ul>    <li  ><a href="survey.php"  >Survey</a></li>    </ul>
+
+	<ul>   <li ><a href="feedback_list.php">Feedback</a></li>   </ul>
+    <ul>   <li ><a href="opinion_list.php">Opinion</a></li>   </ul>
+            	<ul>    
+					<li  ><a href="gallery.php">Gallery</a></li> 
+             	</ul>
+	<ul>   <li ><a href="KPI.php">KPI</a></li>
+		
+		<li class="pull-right" style="margin-top:3px;">
+			<form class="navbar-form" role="search"  target="_blank">
+				<div class="row form-group" style="font-size: 16px; line-height: 20px;">
+					<input name="q" type="text" class="form-control" placeholder="Google Search" style="padding:0;height:25px;witdh:50%;">
+					<input name="sitesearch" value="" type="hidden">
+					<button type="button" id = "google" class="btn btn-default themecolor" style="padding: 3px 5px; background-color: rgb(164, 26, 26);" ><i class="fa fa-search"></i></button>
+				</div>
+			</form>
+		</li>
+		<li style="margin-right:10px;" ><a href="pdf/Contact_Details.pdf" target="_blank">Contact Us</a></li>
+	</ul>
+	
+   
+
+  </div><!-- /.container-fluid -->
+  
+  
+  
+  <!-------- HINDI Language ---------------------------------->
+  
+  
+   <div class="container-fluid hindlanguage">
+  		 <ul>
+        	<li><a href="index.php"><i class="fa fa-home" style="font-size:18px;"></i></a></li>   </ul>
+           
+           
+   	<!--<ul> <li ><a href="intro.php">परिचय</a></li>   </ul>-->
+	<ul> 	
+						<li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">विभाग के संबंध में<span class="caret"></span></a>
+							<ul class="dropdown-menu ">
+								<li ><a href="intro.php">परिचय</a></li>
+								<li ><a href="organization_structure.php">संगठन संरचना</a></li>
+								  <li  ><a href="services.php">कार्यक्षेत्र</a></li> 
+								  <li><a href="act.php">अधिनियम और नियम</a></li>
+								
+							</ul>
+						</li>
+					</ul>
+	
+	
+         	
+           	
+           
+            <ul>   <li ><a href="rti.php">सूचना का अधिकार</a></li>   </ul>
+            <ul>  <li  ><a  href="pdf/ae0a20105201932342.pdf" target="_blank" >परिपत्र</a></li>   </ul>
+			<ul> <li><a href="helping_docs.php" >सहायता दस्तावेज़</a>		</li>   	</ul>
+			<ul>    <li  ><a href="survey.php"  target="_new">सर्वेक्षण</a></li>    </ul>
+			<ul>    <li  ><a href="feedback_list.php"  target="_new">प्रतिक्रिया</a></li>    </ul>
+			<ul>    <li  ><a href="opinion_list.php"  target="_new">आपकी राय</a></li>    </ul>
+			
+            	<ul>     
+					<li  ><a href="gallery.php">गैलरी</a></li> 
+            	</ul>
+            	<ul>
+	   	<li ><a href="KPI.php">के0 पी0 आई0</a></li>
+		<li class="pull-right" style="margin-top:3px;">
+			<form class="navbar-form" role="search"  target="_blank">
+				<div class="row form-group" style="font-size: 16px; line-height: 20px;">
+					<input name="q" type="text" class="form-control" placeholder="गूगल खोज" style="padding:0;height:25px;witdh:50%;">
+					<input name="sitesearch" value="" type="hidden">
+					<button type="button" id = "google1" class="btn btn-default themecolor" style="padding: 3px 5px; background-color: rgb(164, 26, 26);" ><i class="fa fa-search"></i></button>
+				</div>
+			</form>
+		</li>
+		<li style="margin-right:10px;" ><a href="pdf/Contact_Details.pdf" target="_blank">संपर्क करें</a></li>
+	</ul>
+  </div><!-- /.container-fluid -->
+  
+  <!---------------end Hindi language ------------------------------>
+  
+  
+  </nav>
+
+
+   <style>
+	  ul.dropdown-menu li a {
+                        width: 220px !important;
+                        height: 35px;
+                        font-size: 14px;
+                        padding: 11px;
+                    }
+  </style>
+
+
+
+  
+<!---------------Neeraj Mobile Menu Change 23/08/2024 ------------------------------>
+<div class="mobile_menu">
+   <a href="#menu" class="responsive_dispaly" id="toggle"><span></span></a>
+   <div id="menu">
+      <ul  class="englang" >
+         <li><a href="index.php">Home</a></li>
+         <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+            <ul class="dropdown-menu ">
+               <li ><a href="intro.php">Introduction</a></li>
+               <li ><a href="organization_structure.php">Organisation Structure</a></li>
+               <li ><a href="services.php">Functions</a></li>
+               <li><a href="act.php">Act & Rules</a></li>
+            </ul>
+         </li>
+         <li ><a href="rti.php">RTI</a></li>
+         <li  ><a href="pdf/ae0a20105201932342.pdf" target="_blank">Circulars</a></li>
+         <li ><a href="helping_docs.php"> Helping Docs</a></li>
+         <li  ><a href="survey.php"  target="_new">Survey</a></li>
+         <li  ><a  href="feedback_list.php">Feedback</a></li>
+         <li  ><a href="opinion_list.php">Opinion</a></li>
+         <li ><a href="gallery.php">Gallery</a></li>
+         <li  ><a href="KPI.php">KPI</a></li>
+      </ul>
+      
+      <ul  class="hindlanguage">
+         <li><a href="index.php">मुख्य पृष्ठ</a></li>
+         <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown">विभाग के संबंध में<span class="caret"></span></a>
+            <ul class="dropdown-menu ">
+               <li ><a href="intro.php">परिचय</a></li>
+               <li ><a href="organization_structure.php">संगठन संरचना</a></li>
+               <li  ><a href="services.php">कार्यक्षेत्र</a></li>
+               <li><a href="act.php">अधिनियम और नियम</a></li>
+            </ul>
+         </li>
+         <li><a href="rti.php">सूचना का अधिकार</a></li>
+         <li  ><a href="pdf/ae0a20105201932342.pdf" target="_blank">परिपत्र</a></li>
+         <li ><a href="helping_docs.php"> सहायता दस्तावेज़</a></li>
+         <li><a href="survey.php">सर्वेक्षण</a></li>
+         <li><a href="feedback_list.php">प्रतिक्रिया</a></li>
+         <li><a href="opinion_list.php">आपकी राय</a></li>
+         <li  ><a href="gallery.php">गैलरी</a></li>
+         <ul>
+            <li ><a href="KPI.php">के. पी.आई</a></li>
+         </ul>
+      </ul>
+   </div>
+</div>
+<!---------------End Neeraj Mobile Menu Change 23/08/2024 ------------------------------>
+
+<style>
+button#eng {
+    background-color: #fff;
+    border: navajowhite;
+}
+button#hin {
+    background-color: #fff;
+    border: none;
+    font-size: 16px !important;
+}
+ul li ul li {
+    width: 100%;
+}
+</style>
+<script>
+
+var theToggle = document.getElementById('toggle');
+
+// based on Todd Motto functions
+// https://toddmotto.com/labs/reusable-js/
+
+// hasClass
+function hasClass(elem, className) {
+	return new RegExp(' ' + className + ' ').test(' ' + elem.className + ' ');
+}
+// addClass
+function addClass(elem, className) {
+    if (!hasClass(elem, className)) {
+    	elem.className += ' ' + className;
+    }
+}
+// removeClass
+function removeClass(elem, className) {
+	var newClass = ' ' + elem.className.replace( /[\t\r\n]/g, ' ') + ' ';
+	if (hasClass(elem, className)) {
+        while (newClass.indexOf(' ' + className + ' ') >= 0 ) {
+            newClass = newClass.replace(' ' + className + ' ', ' ');
+        }
+        elem.className = newClass.replace(/^\s+|\s+$/g, '');
+    }
+}
+// toggleClass
+function toggleClass(elem, className) {
+	var newClass = ' ' + elem.className.replace( /[\t\r\n]/g, " " ) + ' ';
+    if (hasClass(elem, className)) {
+        while (newClass.indexOf(" " + className + " ") >= 0 ) {
+            newClass = newClass.replace( " " + className + " " , " " );
+        }
+        elem.className = newClass.replace(/^\s+|\s+$/g, '');
+    } else {
+        elem.className += ' ' + className;
+    }
+}
+
+theToggle.onclick = function() {
+   toggleClass(this, 'on');
+   return false;
+}
+
+$(document).ready(function() {
+				
+	$("#btn-1").click(function() {
+           
+		var $panel = $(".panel");
+		var $p = $(".mobile_menu");
+		var $p1 =$("#menu li a");
+		 $p.css("background-color","#a41a1a");
+		 $p1.css("background-color","#a41a1a");
+                 $panel.css("box-shadow","rgba(164, 26, 26, 0.2) 20px 20px 20px");
+                 $(".newfeatures").css("background-color","#f1c9c933");
+		//$('.mobile_menu').css("background-color":"red");
+		//$("#logo_colo").attr("src", 'images/eTULA_red.png');
+		
+	});
+	
+	$("#btn-2").click(function() {
+		var $p = $(".mobile_menu");
+                var $panel = $(".panel");
+		var $p1 =$("#menu li a");
+		 $p.css("background-color","#008080");	
+		 $p1.css("background-color","#008080");
+                 $panel.css("box-shadow","rgba(122, 151, 214, 0.25) 20px 20px 20px");
+                 $(".newfeatures").css("background-color","#e9fcfc");
+		//$("#logo_colo").attr("src", 'images/eTULA_blue.png');
+	});
+	
+	$("#btn-3").click(function() {
+		var $p = $(".mobile_menu");
+                var $panel = $(".panel");
+		var $p1 =$("#menu li a");
+		 $p.css("background-color","#008000");
+		 $p1.css("background-color","#7c9147");
+                 $panel.css("box-shadow","rgba(169, 208, 71, 0.38) 20px 20px 20px");
+                 $(".newfeatures").css("background-color","#e6f1cb61");
+		 //$("#logo_colo").attr("src", 'images/eTULA_green.png');    
+
+		});
+		
+		$("#FF9933").click(function() {
+		var $p = $(".mobile_menu");
+		var $p1 =$("#menu li a");
+                var $panel = $(".panel");
+		 $p.css("background-color","#ff7703");
+		 $p1.css("background-color","#ff7703");
+                 $panel.css("box-shadow","rgba(255, 189, 124, 0.78) 20px 20px 20px");
+		 //$("#logo_colo").attr("src", 'images/eTULA_orng.png');
+                 $(".newfeatures").css("background-color","#f1dbc538");
+		});
+
+	$("#dark").click(function() { //alert("dark");
+		var $p = $(".mobile_menu");
+		var $p1 =$("#menu li a");
+         var $panel = $(".panel");
+		 $p.css("background-color","#000000");
+		 $p1.css("background-color","#000000");
+         $panel.css("box-shadow","rgba(255, 189, 124, 0.78) 20px 20px 20px");
+		 //$("#logo_colo").attr("src", 'images/eTULA_orng.png');
+         $(".newfeatures").css("background-color","#000");
+		});
+		
+		$("#eng").click(function() {
+			$('#eng').hide();
+			$('#hin').show();
+			localStorage.removeItem('lang');					
+			localStorage.setItem('lang','english');			
+			$(".hindlanguage").css("display", "none");
+			$(".englang").css("display", "block");
+			$("#hindiiii").css("display","none");
+			$("#englisss").css("display","block");
+		});
+			$("#hin").click(function() {
+				$('#eng').show();
+				$('#hin').hide();
+			localStorage.removeItem('lang');	
+			localStorage.setItem('lang','hindi');
+			$(".englang").css("display", "none");
+			$(".hindlanguage").css("display", "block");			
+			$("#englisss").css("display","none");
+			$("#hindiiii").css("display","block");
+			
+			
+		});
+	//localStorage.lang = 'hindi';
+	
+	if (localStorage.getItem('lang') !== null) {
+		var getlang = localStorage.lang;
+		//alert(getlang);
+		if(getlang == 'hindi'){
+			$('#hin').hide();
+			$('#eng').show();
+			$(".englang").css("display", "none");
+			$("#englisss").css("display","none");
+			$("#englisss").css("display","none");
+			$("#hindiiii").css("display","block");
+			//alert('hindi');
+		}
+		if(getlang == 'english'){
+			$('#eng').hide();
+			$('#hin').show();
+			$(".hindlanguage").css("display", "none");
+			$("#hindiiii").css("display","none");
+			$("#hindiiii").css("display","none");
+			$("#englisss").css("display","block");
+			
+		}
+	} else {
+		
+		$("#hin").trigger('click');
+		
+	}	
+});
+
+function redirect() {
+    var ask = window.confirm("You will redirected to another website");
+    if (ask) {
+       // window.alert("This post was successfully deleted.");
+
+        window.location.href = "window-location.html";
+
+    }
+}
+
+ $('#google').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+ 	window.open("https://www.google.co.in/search?q="+$('input[name=q]').val()+"&sitesearch="+$('input[name=sitesearch]').val());
+});
+})
+
+ $('#google1').click(function(){
+  
+  swal({
+  title: 'Are you sure?',
+  text: "It will redirect to your another website!",
+  type: 'warning',
+  showCancelButton: true,
+  confirmButtonColor: '#3085d6',
+  cancelButtonColor: '#d33',
+  confirmButtonText: "Yes, I'm Sure!"
+},
+ function() {
+ 	window.open("https://www.google.co.in/search?q="+$('input[name=q]').val()+"&sitesearch="+$('input[name=sitesearch]').val());
+});
+})
+
+  
+ 
+</script>
+
+
+        </div>
+
+      
+        <div class="container-fluid">
+       
+
+            <div class="content_wrapper"><!-- 
+<br>
+            <marquee  class="notice_marquee" direction="left" onMouseOver="this.stop()" scrollamount="5" onMouseOut="this.start()" style="font-size: 20px; font-weight: 700;"> 
+            <a href="pdf/aadhar_integration_manual.pdf" target="_blank" class="whatsnewcontent" style="color: red;"><img src="new1.gif" style="height:40px;width:40px" />&nbsp; Aadhar of Applicant, Father, Mother and Beneficiaries' is mandatory from 10-Oct-2022.
+          </a></marquee> -->
+            <br>
+                <div class="col-md-12 flex-container padding0" >
+                    <div class="col-md-3 col-sm-3 col-lg-3 englang padding_left_0 quic">
+                    
+                       <div style="border:2px solid #c1c1c1 !important;padding:6px;border-radius:10px;background:#c1c1c1 !important;height: 0px auto; margin-left: 10px;" class="newfeatures balloon-container">
+                              <div class="balloon">
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                              </div>
+
+                            <h3 class="themecolor QuickLinks" style="font-size:18px !important;"><strong>Quick Links</strong></h3>
+                            <ul class="list_bullet " id="frontbullet" style="margin-top:17px">
+                              
+								
+								 <li class="front-li"><font style="font-weight:bold; "><a class="menu btn btn-defult" style="padding: 0px 8px;"    title='Guidelines of Scheme' href="gov_orders.php" target="_blank" ><b>Guidelines of Scheme</b></a></font></li>
+								
+								
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"   target='_blank' title='Message' href='message.php'><b>Hon. Chief Minister Message</b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Our Objective' href='Deptobjective.php'><b>Our Objective</b></a></font></li>
+                            
+                                <li style="margin-top: 20px;"><font style="font-weight:bold;"><a class="menu menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Personalised Service Dashboard for System Administrator' href='officer/officerlogin.php'><b>Officer Login</b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"   title='Personalised Service portal for Citizen' href='citizen/guest_login.php' ><b>Citizen Services Portal </b></a></font></li>
+                                <li style="padding: 0px 8px; cursor: pointer;"><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  title='Personalised Service portal for Citizen' href='citizen/guest_login.php'><b>( Apply Here )</b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Personalised Service portal for Citizen' href='pdf/MKSY-Citizen-Process.pdf'><b>Online Application Process </b></a></font></li>
+
+                                  <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Quick Stats' href='dist_stats.php'><b>Quick Stats </b></a></font></li>
+
+								<!--<li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='All District MIS' href='all_dist_appl.php'><b> All District Application List </b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='All District MIS Days Wise' href='all_dist_appl_dayswise.php'><b> All District Application List (Days Wise) </b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='District Wise Processed Applications MIS' href='district_wise_officer_report_citizen.php'><b> Processed Application Status </b></a></font></li>
+							   <!-- <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='All District Wise PFMS Report' href='district_wise_pfms_report.php'><b> All District Wise PFMS Report </b></a></font></li> -->
+
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-3 col-lg-3 hindlanguage quic">
+                       <div style="border:2px solid brown;padding:6px;border-radius:10px;background:#ffbd7c38;height: 0px auto; margin-left: 10px;" class="newfeatures balloon-container">
+                            <div class="balloon">
+                            <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                                <div><span></span></div>
+                            </div>
+
+                            <h3 class="themecolor QuickLinks" style="font-size:18px !important;"><strong>शीघ्र संपर्क</strong></h3>
+                            <ul class="list_bullet" id="frontbullet" style="margin-top:17px">
+
+                              
+								
+								 <li class="front-li"><font style="font-weight:bold; "><a class="menu btn btn-defult" style="padding: 0px 8px;"    title='योजना के दिशा निर्देश' href="gov_orders.php" target="_blank" ><b>योजना के दिशा निर्देश</b></a></font></li>
+								
+								
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"   target='_blank' title='Message' href='message.php'><b>मा० मुख्यमंत्री का संदेश</b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Our Objective' href='Deptobjective.php'><b>परिचय</b></a></font></li>
+                                
+                                <li style="margin-top: 20px;"><font style="font-weight:bold;"><a class="menu menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Personalised Service Dashboard for System Administrator' href='officer/officerlogin.php'><b>अधिकारी लॉगिन करें</b></a></font></li>
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  title='Personalised Service portal for Citizen' href='citizen/guest_login.php'><b>नागरिक सेवा पोर्टल</b></a></font></li>
+                                <li style="padding: 0px 8px; cursor: pointer;"><font style="font-weight:bold;"><b style="">( यहां आवेदन करें )</b></font></li>
+                               
+                                <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 12px;"  target='_blank' title='Personalised Service portal for Citizen' href='pdf/MKSY-Citizen-Process.pdf'><b>ऑनलाइन आवेदन प्रक्रिया</b></a></font></li>
+
+                                  <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='Quick Stats' href='dist_stats.php'><b>त्वरित आँकड़े </b></a></font></li>
+
+
+								<!--<li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 12px;"  target='_blank' title='All District MIS' href='all_dist_appl.php'><b>सभी जिला आवेदन सूची</b></a></font></li>
+								<li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='All District MIS Days Wise' href='all_dist_appl_dayswise.php'><b> सभी जिला आवेदन सूची (दिनानुसार) </b></a></font></li>
+								<li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='District Wise Processed Applications MIS' href='district_wise_officer_report_citizen.php'><b> सभी जिलावार आवेदन स्थिति</b></a></font></li>
+								<!-- <li><font style="font-weight:bold;"><a class="menu btn btn-defult" style="padding: 0px 8px;"  target='_blank' title='सभी जिलावार  पी ऍफ़ ऍम अस रिपोर्ट ' href='district_wise_pfms_report.php'><b> सभी जिलावार  पी ऍफ़ ऍम अस रिपोर्ट </b></a></font></li> -->
+
+
+                            </ul>
+                        </div>
+                    </div>
+                    
+
+                    <div class="col-md-7 col-sm-7 col-lg-7 theme-shadow" style="text-align: justify;box-shadow: 10px 15px 18px #ffbd7cc7;">
+                        <div class="col-md-12 hindlanguage">
+                            <h2 style="margin: 0px;">मुख्यमंत्री कन्या सुमंगला योजना परिचय व आवश्यकता</h2><br>
+                            <p>भारत का सामाजिक तानाबाना स्वयं में जटिल और संवेदी है। सामाजिक, धार्मिक, शैक्षिक और पारिवारिक परिस्थितियां महिलाओं और बालिकाओं के लिए अनादिकाल से भेदभाव पूर्ण रही है। समाज में प्रचलित कुरीतियां एवं भेद-भाव जैसेः कन्या भ्रूण हत्या, असमान लिंगानुपात, बाल विवाह एवं बालिकाओं के प्रति परिवार की नकारात्मक सोच जैसी प्रतिकूलताओं के कारण प्रायः बालिकायें/महिलायें अपने जीवन, संरक्षण, स्वास्थ एवं शिक्षा जैसे मौलिक अधिकारों से वंचित रह जाती हैं। इन सामाजिक कुरीतियों को दूर करने हेतु सरकारी और गैर-सरकारी स्तर पर निरन्तर प्रयास भी किये जा रहे हैं। इस परिवेश के दृष्टिगत उत्तर प्रदेश सरकार द्वारा  <b> मुख्यमंत्री कन्या सुमंगला योजना </b>के रूप में नई पहल की जा रही है जो अत्यन्त आवश्यक है। राज्य सरकार द्वारा बालिकाओं एवं महिलाओं को सामाजिक सुरक्षा के साथ-साथ विकास हेतु नये अवसर प्रदान करने के लिए यह योजना प्रारम्भ की जा रही है। इसके फलस्वरूप जहाँ एकतरफ कन्या भ्रूण हत्या एवं बाल-विवाह जैसी कुरीतियों के रोकथाम के प्रयासों को बल मिलेगा वहीं दूसरी ओर बालिकाओं को उच्च शिक्षा व रोजगार के अवसरों की ओर बढ़ने का अवसर प्राप्त होगा।
+                                महिला सशक्तिकरण वर्तमान उत्तर प्रदेश सरकार की प्रतिबद्धता है। पोर्टल का उद्घाटन श्री योगी आदित्य नाथ, माननीय मुख्यमंत्री, उत्तर प्रदेश,  राज्यपाल श्रीमती आनंदी बेन पटेल और माननीय कैबिनेट मंत्री स्मृति जुबिन ईरानी, महिला एवं बाल विकास, भारत सरकार द्वारा दिनाँक  25 अक्टूबर 2019 को किया गया। </p>
+                        </div>
+                        <div class="col-md-12 englang">
+                            <h2 style="margin: 0px;">Introduction &amp; Need for Mukhyamantri Kanya Sumangla Yojana</h2>
+                            <p>India has had a complex social structure. Social, religious, educational and family circumstances have been biased for women and girls  since ages. The social vices and  discrimination like female feticide, skewed sex ratio, child marriage and negative mindset for girls in the family etc prevalent in the society are barriers for girls and women to achieve their fundamental rights including protection, health and education. To end such inequalities and discrimination, there have been efforts made at by government as well as non-government organizations in the past and present scenarios. In addition to the existing efforts being made by the government, Uttar Pradesh is introducing a conditional cash transfer scheme as <b>‘Mukhyamantri Kanya Sumangla Yojana’</b> which is an initiative to ensure social security to the girl child along with her development. Because of this at one hand efforts to prevent social vices like female feticide and child marriage and on other hand girls will get an opportunity to advance towards opportunity of higher education and employment. The portal was inaugurated by Shri Yogi Adityanath, Hon'ble Chief Minister, Uttar Pradesh, Governor Smt. Anandi Ben Patel and Hon'ble Cabinet Minister Smriti Zubin Irani, Women and Child Development, Government of India on 25 October 2019.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-2 col-lg-2 theme-shadow" style="box-shadow:none;">
+                        <div class="col-md-12">
+                            <!-- <div class="col-md-12"> -->
+                            <!-- <div class="container"> -->
+                                    <div class="row ">
+
+                                        <div class="col-md-12">
+                                            <div class="flip-card-back fp" >
+                                                <img src="images/pm-image.jpeg"alt="pm-image"  class="profile-img">
+                                                <h4 class="englang">Shri Narendra Modi</h4>
+                                                <h4 class="hindlanguage">श्री नरेंद्र मोदी</h4>
+                                                <span class="englang">Hon'ble Prime Minister, India</span>
+                                                <span class="hindlanguage">माननीय प्रधानमंत्री, भारत</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-12" style="margin-top:5px ;">
+                                            <div class="flip-card-back fp">
+                                                <img src="images/cm-image.jpeg"
+                                                    alt="cm-image"
+                                                    class="profile-img">
+                                                <h4 class="englang">Shri Yogi Adityanath</h4>
+                                                <h4 class="hindlanguage">श्री योगी आदित्यनाथ</h4>
+                                                <span class="englang">Hon'ble Chief Minister, Uttar Pradesh</span>
+                                                <span class="hindlanguage">माननीय मुख्यमंत्री, उत्तर प्रदेश</span>
+                                            </div>
+                                        </div>
+
+                                    <!-- </div> -->
+                                <!-- </div> -->
+                        </div>
+                    </div>
+
+                </div>
+
+                
+                <div class="clearfix"></div>
+            </div>
+            
+            <div class="clearfix"></div>
+            <br>
+            <br>
+            <br>
+            <div class="col-md-12 padding0">
+                
+                <div class="col-md-8 padding_left_0" style="text-align: justify;">
+                    <div class="panel" style="box-shadow:rgba(255, 189, 124, 0.78) 20px 20px 20px;">
+                     <div class="panel-heading englang">   
+                         <h3 style="margin-top:0px; font-size:18px; color: white !important;" class="htagheader mobile_menu themecolor"> <strong>Stages for implementation of Mukhyamantri Kanya Sumangla Yojana </strong> </h3>
+                        <p style="margin: 0px">Mukhyamantri Kanya Sumangla Yojana will be implemented in six stages:-</p>
+                        <table style="border: none;" cellspacing="0" cellpadding="0"> 
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage1.</font></td><td> The girl child born on 01/04/2019 or after will be benefited with Rs. 5000.00/- One Time</td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage2.</font></td><td>The girl child who has received full immunization and is not born before 01/04/2018 will be benefited with Rs. 2000.00/- One Time </td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage3.</font></td><td>The girl child who has  enrolled in Standard 1 during the current academic year will be benefited with Rs. 3000.00/- One Time.</td></tr> 
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage4.</font></td><td>The girl child who has  enrolled in Standard 6 during the current academic year will be benefited with Rs. 3000.00/- One Time.</td></tr> 
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage5.</font></td><td>The girl child who has  enrolled in Standard 9 during the current academic year will be benefited with Rs. 5000.00/- One Time.</td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">Stage6.</font></td><td>The girl who has passed standard 10/12 and has enrolled into a bachelor degree/ at least 2 years of certified diploma course in the current academic year will be benefited with Rs. 7000.00/- One Time.</td></tr> 
+                            </table>
+                        <br>
+                    </div>
+                   <div class="panel-heading hindlanguage">   
+                       <h3 style="margin-top:0px;font-size:18px;" class="htagheader mobile_menu themecolor">मुख्यमंत्री कन्या सुमंगला योजना के क्रियान्वयन के स्तर</h3>
+                        <p style="margin: 0px">मुख्यमंत्री कन्या सुमंगला योजना 6 श्रेणियों में निम्नवत् लागू की जायेगी:-</p>
+                        <table style="border: none;" cellspacing="0" cellpadding="0"> 
+                                <tr><td width="15%"><font style="font-weight:bold; color:#009900">प्रथम श्रेणी</font></td><td width="85%"> नवजात बालिकाओं जिनका जन्म 01/04/2019 या उसके पश्चात् हुआ हो, को रू0 5000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा।</td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">द्वितीय श्रेणी</font></td><td> वह बालिकायें सम्मिलित होंगी जिनका एक वर्ष के भीतर सम्पूर्ण टीकाकरण हो चुका हो तथा उनका जन्म 01/04/2018 से पूर्व न हुआ हो, को रू0 2000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा। </td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">तृतीय श्रेणी</font></td><td> वह बालिकायें सम्मिलित होंगी जिन्होंने चालू शैक्षणिक सत्र के दौरान प्रथम कक्षा में प्रवेश लिया हो , को रू0 3000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा।</td></tr> 
+                                <tr><td><font style="font-weight:bold; color:#009900">चतुर्थ श्रेणी</font></td><td> वह बालिकायें सम्मिलित होंगी जिन्होंने चालू शैक्षणिक सत्र के दौरान छठी कक्षा में प्रवेश लिया हो , को रू0 3000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा।</td></tr> 
+                                <tr><td><font style="font-weight:bold; color:#009900">पंचम श्रेणी</font></td><td> वह बालिकायें सम्मिलित होंगी जिन्होंने चालू शैक्षणिक सत्र के दौरान नवीं कक्षा में प्रवेश लिया हो , को रू0 5000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा।</td></tr>
+                                <tr><td><font style="font-weight:bold; color:#009900">षष्टम् श्रेणी</font></td><td> वह सभी बालिकायें सम्मिलित होंगी जिन्होंने 10वीं/12वीं कक्षा उत्तीर्ण करके चालू शैक्षणिक सत्र के दौरान स्नातक-डिग्री या कम से कम दो वर्षीय डिप्लोमा में प्रवेश लिया हो , को रू0 7000.00 एक मुश्त धनराशि से लाभान्वित किया जायेगा।</td></tr> 
+                            </table>
+                            <br>
+                    </div>
+                </div>
+                </div>
+                <div class="col-sm-4 panel-heading padding_right_0" style="padding-top: 20px; padding-bottom: 10px; padding-right: 10px">
+                        <div class="container-fluid ">
+                            <a href="gallery.php">
+                        <!-- Carousel container -->
+                        <div id="my-pics" class="carousel slide " data-ride="carousel" style="width:320px;margin:auto;">
+
+                            <!-- Indicators -->
+                            <ol class="carousel-indicators">
+                                <li data-target="#my-pics" data-slide-to="0" class="active"></li>
+                                <li data-target="#my-pics" data-slide-to="1"></li>
+                                <li data-target="#my-pics" data-slide-to="2"></li>
+                                <li data-target="#my-pics" data-slide-to="3"></li>
+                              <!--   <li data-target="#my-pics" data-slide-to="4"></li>
+                                <li data-target="#my-pics" data-slide-to="5"></li> -->
+                            </ol>
+
+                            <!-- Content -->
+                            <div class="carousel-inner" role="listbox">
+
+                                <!-- Slide 1 -->
+                              
+                                <div class="item active">
+                                    <img src="images/ksy.jpg" alt="Mukhyamantri Kanya Sumangala Yojna" >
+                                </div>
+                                <!-- Slide 3 -->
+                                <div class="item">
+                                    <img src="images/ksy2.png" alt="Mukhyamantri Kanya Sumangala Yojna" >
+                                </div>
+                                <!-- Slide 4 -->
+                                <div class="item">
+                                    <img src="images/ksy3.jpg" alt="Mukhyamantri Kanya Sumangala Yojna" >
+                                </div>
+
+                             <!--    <div class="item">
+                                    <img src="images/gallery7.jpg" alt="Mukhyamantri Kanya Sumangala Yojna" >
+                                </div>
+                                  <div class="item ">
+                                    <img src="gallery/gallery31.jpg" href="gallery.php" style="padding:0% ;";  alt="Mukhyamantri Kanya Sumangala Yojna" >
+                                </div> -->
+
+                            </div>
+
+                            <!-- Previous/Next controls -->
+                            <a class="left carousel-control" href="#my-pics" role="button" data-slide="prev">
+                                <span class="icon-prev" aria-hidden="true"></span>
+                                <span class="sr-only">Previous</span>
+                            </a>
+                            <a class="right carousel-control" href="#my-pics" role="button" data-slide="next">
+                                <span class="icon-next" aria-hidden="true"></span>
+                                <span class="sr-only">Next</span>
+                            </a>
+
+                        </div>
+                    </a>
+                    </div>
+                    </div>
+                  
+                    <a class="gallery" href="gallery.php" style="margin-left:4.8%;margin-bottom: 1%;text-align: center; width: 25%;">
+                    <br/>
+                       
+                        <h2 class="englang"><b>Gallery</b></h2>
+                        
+                        <h2 class="hindlanguage"><b>गैलरी</b></h2></a>
+                        <br/>
+                      
+            </div>
+
+          
+            <div class="clearfix"></div>
+            
+            <div class="col-md-12 padding0 flex-container">
+
+                <div class="col-md-4 padding0 theme-shadow" style="box-shadow: #ffbd7cc7 0px 7px 15px" >
+                    <div class="col-md-12">
+                    <h3 style="margin-top:0px;font-size:18px;" class="mobile_menu htagheader englang themecolor"><i class="fa fa-tasks"></i>&nbsp;<strong> New Features / Reports </strong></h3>
+                   <h3 style="margin-top:0px;font-size:18px;" class="mobile_menu htagheader hindlanguage themecolor"><i class="fa fa-tasks"></i>&nbsp; <strong>नए फीचर्स / रिपोर्ट्स </strong></h3>
+
+                        <marquee height="240px"   direction="up" onMouseOver="this.stop()" scrollamount="2" onMouseOut="this.start()">
+
+
+                            <a href="pdf/Google-Hindi-Input-Tools-Setup.pdf" target="_blank" class="whatsnewcontent englang">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;Download English to Hindi Translation doc.
+                            </a>
+                            <a href="pdf/Google-Hindi-Input-Tools-Setup.pdf" target="_blank" class="whatsnewcontent hindlanguage">
+                                
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;अंग्रेजी से हिंदी अनुवाद दस्तावेज़ डाउनलोड करें।
+                            </a>
+                            <br />
+
+
+
+
+                          <a href="pdf/citizen_services_portal.pdf" target="_blank" class="whatsnewcontent englang">
+                              <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                               Guide for new Citizen Registration 
+                          </a>
+                          <a href="pdf/citizen_services_portal.pdf" target="_blank" class="whatsnewcontent hindlanguage">
+                              <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                              नए नागरिक पंजीकरण हेतु मार्गदर्शिका 
+                          </a> 
+
+                          <br />
+             
+                            <a href="pdf/aadhar_integration_manual.pdf" target="_blank" class="whatsnewcontent englang">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                               Aadhar of Applicant, Father, Mother and Beneficiaries' is mandatory from 10-Oct-2022.
+                            </a>
+                            <a href="pdf/aadhar_integration_manual.pdf" target="_blank" class="whatsnewcontent hindlanguage">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                               आवेदक, पिता, माता और लाभार्थियों का आधार 10-अक्टूबर-2022 से अनिवार्य है।
+                            </a>
+
+
+                          <br />
+             
+                            <a href="pdf/DSC_guide.pdf" target="_blank" class="whatsnewcontent englang">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                                Capicom registration for Digital Signature Certificate
+                            </a>
+                            <a href="pdf/DSC_guide.pdf" target="_blank" class="whatsnewcontent hindlanguage">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                                डिजिटल हस्ताक्षर प्रमाण पत्र के लिए कैपिकॉम पंजीकरण
+                            </a>
+                            <br />
+                            <a href="pdf/ae0a20105201932342.pdf" target="_blank" class="whatsnewcontent englang">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                                Guide for smooth operation of Mukhyamantri Kanya &nbsp;&nbsp;Sumangala Scheme
+                            </a>
+                            <a href="pdf/ae0a20105201932342.pdf" target="_blank" class="whatsnewcontent hindlanguage">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;
+                               मुख्यमंत्री कन्या सुमंगला योजना के सुगम संचालन हेतु मार्गदर्शिका 
+                            </a>
+                            <br />
+                          <!--  
+                            <a class="whatsnewcontent englang"  target='_blank' title='All District Application List' href='all_dist_appl.php'>
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;All District Application List
+                            </a>
+                            <a class="whatsnewcontent hindlanguage" target='_blank' title='All District Application List' href='all_dist_appl.php'>
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;सभी जिला आवेदन सूची
+                            </a>
+                             <br />
+							 -->
+							 <a class="whatsnewcontent englang"  title='Find Your Login ID' href='find_loginid.php'>
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;Find Your Login Id
+                            </a>
+                            <a class="whatsnewcontent hindlanguage"  title='Find Your Login ID' href='find_loginid.php'>
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;अपनी लॉगिन आईडी खोजे 
+                            </a>
+                             <br />
+							 <a class="whatsnewcontent englang footer_options" title='Compress PDF' data-url='https://www.ilovepdf.com/compress_pdf' style="cursor: pointer;">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;PDF Compressor Tool
+                            </a>
+                            <a class="whatsnewcontent hindlanguage footer_options" title='कंप्रेस पीडीएफ' data-url='https://www.ilovepdf.com/compress_pdf' style="cursor: pointer;">
+                                <img src="new1.gif" style="height:30px;width:30px" /> &nbsp;पी.डी.एफ कंप्रेसर उपकरण
+                            </a>
+                            <br />
+                        </marquee>
+                    </div>
+                </div>
+                <div class="col-md-8 padding_right_0 englang theme-shadow" style="box-shadow: 25px 7px 24px #ffbd7cc7;" >
+                    <div class="col-md-12">
+                        <h3 style="margin-top:0px;font-size:18px;" class="htagheader mobile_menu themecolor" > <strong> Eligibility Criteria for Mukhyamantri Kanya Sumanga Yojana </strong></h3>
+                        <table style="border: none;" cellspacing="0" cellpadding="0"> 
+                            <tr><td><font style="font-weight:bold; color:#009900">1.</font></td><td> The family of beneficiary must be resident of Uttar Pradesh and must have proof of residence for the same under which Ration Card/ Aadhar Card/ Voter ID/ electricity bill / telephone bill will be valid.</td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">2.</font></td><td>The income of beneficiary's family must be maximum 3 Lakh per annum</td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">3.</font></td><td>Maximum of two girls of one family will be benefitted under the scheme</td></tr> 
+                            <tr><td><font style="font-weight:bold; color:#009900">4.</font></td><td>Family must have maximum two children.</td></tr> 
+                            <tr><td><font style="font-weight:bold; color:#009900">5.</font></td><td>If woman delivers twin babies in her second delivery then the third girl  child will also be eligible for benefit. If woman has a girl from first delivery and she has twin girls from her second delivery then only in this condition all the three girls will be eligible for benefit.</td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">6.</font></td><td>If a family has  adopted a orphan girl then the maximum of two girls will be benefitting under the scheme including the biological children and the adopted girl child.</td></tr> 
+                        </table>
+                        <br />
+                    </div>
+                </div>
+                <div class="col-md-8 padding_right_0 hindlanguage theme-shadow" style="box-shadow: 25px 7px 24px #ffbd7cc7;" >
+                    <div class="col-md-12">
+                        <h3 style="margin-top:0px;font-size:18px;" class="htagheader mobile_menu themecolor"><strong>मुख्यमंत्री कन्या सुमंगला योजना की पात्रता की अहर्ताएं </strong></h3>
+                        <table style="border: none;" cellspacing="0" cellpadding="0"> 
+                            <tr><td><font style="font-weight:bold; color:#009900">1.</font></td><td> लाभार्थी का परिवार उत्तर प्रदेश का निवासी हो तथा उसके पास स्थायी निवास प्रमाण पत्र हो, जिसमें राशन कार्ड/आधार कार्ड/वोटर पहचान पत्र/विद्युत/टेलीफोन का बिल मान्य होगा। </td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">2.</font></td><td> लाभार्थी की पारिवारिक वार्षिक आय अधिकतम रु0-3.00 लाख हो।</td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">3.</font></td><td> किसी परिवार की अधिकतम दो ही बच्चियों को योजना का लाभ मिल सकेगा।</td></tr> 
+                            <tr><td><font style="font-weight:bold; color:#009900">4.</font></td><td> परिवार में अधिकतम दो बच्चे हों। </td></tr> 
+                            <tr><td><font style="font-weight:bold; color:#009900">5.</font></td><td> किसी महिला को द्वितीय प्रसव से जुड़वा बच्चे होने पर तीसरी संतान के रूप में लड़की को भी लाभ अनुमन्य होगा। यदि किसी महिला को पहले प्रसव से बालिका है व द्वितीय प्रसव से दो जुड़वा बालिकायें ही होती हैं तो केवल ऐसी अवस्था में ही तीनों बालिकाओं को लाभ अनुमन्य होगा।</td></tr>
+                            <tr><td><font style="font-weight:bold; color:#009900">6.</font></td><td> यदि किसी परिवार ने अनाथ बालिका को गोद लिया हो, तो परिवार की जैविक संतानों तथा विधिक रूप में गोद ली गयी संतानों को सम्मिलित करते हुये अधिकतम दो बालिकायें इस योजना की लाभार्थी होंगी।</td></tr> 
+                        </table>
+                        <br />
+                    </div>
+                </div>
+
+
+
+            </div>
+ <div id="includedContent_f">﻿<style>
+
+    #return-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: rgb(0, 0, 0);
+        background: rgba(0, 0, 0, 0.7);
+        width: 50px;
+        height: 50px;
+        display: block;
+        text-decoration: none;
+        -webkit-border-radius: 35px;
+        -moz-border-radius: 35px;
+        border-radius: 35px;
+        display: none;
+        -webkit-transition: all 0.3s linear;
+        -moz-transition: all 0.3s ease;
+        -ms-transition: all 0.3s ease;
+        -o-transition: all 0.3s ease;
+        transition: all 0.3s ease;
+    }
+    #return-to-top i {
+        color: #fff;
+        margin: 0;
+        position: relative;
+        left: 16px;
+        top: 13px;
+        font-size: 19px;
+        -webkit-transition: all 0.3s ease;
+        -moz-transition: all 0.3s ease;
+        -ms-transition: all 0.3s ease;
+        -o-transition: all 0.3s ease;
+        transition: all 0.3s ease;
+    }
+    #return-to-top:hover {
+        background: rgba(0, 0, 0, 0.9);
+    }
+    #return-to-top:hover i {
+        color: #fff;
+        top: 5px;
+    }
+</style>
+<script type="text/javascript">
+    var carousel = function carousel(options) {
+
+        var _carousel = {
+            paused: false,
+            stopped: false,
+            options: {
+                speed: 3000,
+                acceleration: 5,
+                reverse: false,
+                selector: '.c-carousel',
+                slidesSelector: '.c-carousel__slides',
+                leftArrowSelector: '.c-carousel__arrow--left',
+                rightArrowSelector: '.c-carousel__arrow--right'
+            },
+            init: function init() {
+                var options = arguments.length <= 0 || arguments[0] === undefined ? {} : arguments[0];
+
+                // Copy options to this.options
+                for (var prop in options) {
+                    if (!options.hasOwnProperty(prop))
+                        break;
+                    this.options[prop] = options[prop];
+                }
+
+                // Cache nodes
+                var carousel = document.querySelector(options.selector || this.options.selector);
+                var slides = this._slides = carousel.querySelector(this.options.slidesSelector);
+                this._leftArrow = carousel.querySelector(this.options.leftArrowSelector);
+                this._rightArrow = carousel.querySelector(this.options.rightArrowSelector);
+
+                // Multiply speed value by the number of slides
+                this.options.speed = this.options.speed * slides.children.length;
+
+                // Set slides container width
+                this.width = slides.offsetWidth;
+
+                // Repeat elements
+                slides.innerHTML = slides.innerHTML + slides.innerHTML + slides.innerHTML;
+
+                this._registerEvents();
+                this._animate();
+            },
+            _registerEvents: function _registerEvents() {
+                var _this = this;
+
+                var speed = this.options.speed;
+                var reverse = this.options.reverse;
+
+                this._rightArrow.addEventListener('mouseover', function () {
+                    _this.options.speed = speed / _this.options.acceleration;
+                    _this.options.reverse = false;
+                });
+                this._rightArrow.addEventListener('mouseleave', function () {
+                    _this.options.speed = speed;
+                    _this.options.reverse = reverse;
+                });
+                this._leftArrow.addEventListener('mouseover', function () {
+                    _this.options.speed = speed / _this.options.acceleration;
+                    _this.options.reverse = true;
+                });
+                this._leftArrow.addEventListener('mouseleave', function () {
+                    _this.options.speed = speed;
+                    _this.options.reverse = reverse;
+                });
+
+                // Pause when cursor is over carousel
+                this._slides.addEventListener('mouseover', this.pause.bind(this));
+                this._slides.addEventListener('mouseleave', this.start.bind(this));
+
+                // Pause when cursor is over carousel
+                window.addEventListener('resize', function () {
+                    _this.width = _this._slides.offsetWidth;
+                });
+            },
+            pause: function pause() {
+                this.paused = true;
+            },
+            start: function start() {
+                this.paused = false;
+            },
+            stop: function stop() {
+                this.stopped = true;
+            },
+            _animate: function _animate() {
+                var _this2 = this;
+
+                var slides = this._slides;
+                var oneThird = slides.lastElementChild.getBoundingClientRect().right / 3;
+                var framesCount = 0;
+                var step = 0;
+                var posX = 0;
+
+                var animate = function animate() {
+                    if (!_this2.paused) {
+
+                        framesCount = _this2.options.speed * 60 / 1000;
+                        step = oneThird / framesCount;
+
+                        posX += _this2.options.reverse ? step : -step;
+
+                        slides.style.transform = 'translateX(' + posX + 'px)';
+
+                        if (_this2.options.reverse) {
+                            if (posX >= _this2.width - oneThird) {
+                                posX = _this2.width - oneThird * 2;
+                            }
+                        } else {
+                            if (Math.abs(posX) >= oneThird * 2) {
+                                posX = -oneThird;
+                            }
+                        }
+                    }
+                    !_this2.stopped && requestAnimationFrame(animate);
+                };
+                animate();
+            }
+        };
+
+        _carousel.init(options);
+
+        return _carousel;
+    };
+
+    window.onload = function () {
+        return carousel({
+            selector: '.c-carousel'
+        });
+    };
+</script>
+
+<script type="text/javascript">
+
+    //final Submit checkme finalSubmit
+    //if ($('#checkme').is(':checked')) {
+    //			$('#finalSubmit').prop("disabled", false);
+    //		} else {
+    //		$('#finalSubmit').prop("disabled", true);
+    //			$('input:checkbox').click(function() {
+    //					if ($(this).is(':checked')) {
+    //						$('#finalSubmit').prop("disabled", false);
+    //					} else {
+    //					if ($('#checkme').filter(':checked').length < 1){
+    //						$('#finalSubmit').attr('disabled',true);}
+    //					}
+    //			});
+    //		}
+
+        //for numbers only
+    /*<!----------- ************************* --------------------->*/
+    var specialKeys = new Array();
+    specialKeys.push(8); //Backspace
+    function IsNumeric2(e) {
+        var keyCode = e.which ? e.which : e.keyCode
+        var ret = ((keyCode >= 48 && keyCode <= 57 || keyCode == 9) || specialKeys.indexOf(keyCode) != -1);
+        document.getElementById("error").style.display = ret ? "none" : "inline";
+
+        return ret;
+    }
+</script>
+
+   
+ <div class='container-fluid'>
+        <div class='row'>
+             <hr >
+        </div>
+    </div>
+        <div class="container-fluid">
+            <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12 footerlink">
+                <div class="col-md-12 englang">
+                <a   href="https://www.mksy.up.gov.in/women_welfare/terms.php">Terms & Conditions</a>   
+                    |  <a    href="https://www.mksy.up.gov.in/women_welfare/terms.php">Copyright Policy</a> 
+                    | <a   href="https://www.mksy.up.gov.in/women_welfare/terms.php">Hyperlinking Policy</a>
+                    | <a    href="https://www.mksy.up.gov.in/women_welfare/terms.php">Privacy Policy</a>  
+                    | <a id="sitemap" target="_blank" href="https://www.mksy.up.gov.in/women_welfare/sitemap.php">Sitemap</a>  
+                </div>
+                <div class="col-md-12 hindlanguage">
+                <a   href="https://www.mksy.up.gov.in/women_welfare/terms.php">नियम व शर्त</a>   
+                    |  <a  href="https://www.mksy.up.gov.in/women_welfare/terms.php">कॉपीराइट नीति</a> 
+                    | <a   href="https://www.mksy.up.gov.in/women_welfare/terms.php">हाइपरलिंकिंग नीति</a>
+                    | <a   href="https://www.mksy.up.gov.in/women_welfare/terms.php">गोपनीयता नीति</a>  
+                    | <a id="sitemap" target="_blank" href="https://www.mksy.up.gov.in/women_welfare/sitemap.php">साइटमैप</a>  
+                </div>
+            </div>
+
+              <div class="col-lg-3" style="padding: 0;">
+            <div class="col-lg-12 englang" style="padding: 0;">
+                <span style = "font-size:12px; color:black; font-weight:bold;top: 0px;left: 0%;margin-left: 0px;padding: 0px;" >
+                Last updated : 1 July 2025 Version (3.1) &nbsp; &nbsp;</span>
+                <!-- Due to aadhaar work -->
+                <!-- <span style = "font-size:12px; color:black; font-weight:bold;top: 0px;left: 0%;margin-left: 0px;padding: 0px;" >Last updated: 09 Aug 2020 Version (2.1.0) &nbsp; &nbsp;</span> -->
+            </div>
+            <div class="col-lg-12 hindlanguage" style="padding: 0;">
+                
+                <span style = "font-size:12px; color:black; font-weight:bold;top: 0px;left: 0%;margin-left: 0px;padding: 0px;" >
+                अंतिम अद्यतन: 1 जुलाई 2025 संस्करण (3.1)  &nbsp; &nbsp;</span>
+<!-- Due to aadhaar work -->
+                <!-- <span style = "font-size:12px; color:black; font-weight:bold;top: 0px;left: 0%;margin-left: 0px;padding: 0px;" >अंतिम अद्यतन:  09 
+                अगस्त 2020 संस्करण(2.1.0) &nbsp; &nbsp;</span> -->
+            </div>
+            </div>
+        </div>
+   <div class='container-fluid'>
+        <div class='row'>
+             <hr >
+        </div>
+    </div>
+  
+<style>
+ .swal-button-confirm {
+    background-color: #337AB7 !important; 
+    color: white !important;
+    border: none !important;
+}
+
+.swal-button-cancel {
+    background-color: #f44336 !important; 
+    color: white !important;
+    border: none !important;
+}
+</style>
+
+
+
+<div class="row">
+            <div class="col-lg-2" >
+                <a href="javascript:void(0);" id="indiagov" onClick="handleRedirect(event, this.id)"><img data-u="image"  src="/women_welfare/images/indiagov-logo.jpg" /></a>    
+                <a href="javascript:void(0);" id="nvsp" onClick="handleRedirect(event, this.id)"><img data-u="image" src="/women_welfare/images/ECI-Logo.jpg" /></a>
+            </div>
+            <div class="col-lg-10" > 
+                <div class="c-carousel">
+                    <div class="c-carousel__arrow c-carousel__arrow--left"><i class="fa fa-2x text-danger fa-chevron-circle-left"></i></div>
+                    <div class="c-carousel__arrow c-carousel__arrow--right"><i class="fa fa-2x text-danger fa-chevron-circle-right"></i></div>
+                    <ul class="c-carousel__slides">
+                        <li> 
+                            <a href="javascript:void(0);" id="digitalindia" onClick="handleRedirect(event, this.id)"><img data-u="image" src="/women_welfare/images/digital_india_logo.jpg" /></a>
+                        </li>
+                        <li>
+                            <a href="javascript:void(0);" id="mygov" onClick="handleRedirect(event, this.id)"> <img data-u="image" src="/women_welfare/images/my_gov.jpg" /></a>
+                        </li>
+                        <li>
+                            <a href="javascript:void(0);" id="pmindia" onClick="handleRedirect(event, this.id)"> <img src="/women_welfare/images/logo1.png"  style="height:80px;width:80px"></a>
+                        </li>
+                              <!-- <li>  <a href="http://negp.gov.in" target="_blank" onClick="return confirm('This will redirect you to another website')"> <img data-u="image" src="images/negp_banner.jpg" /></a></li> -->
+                        <li><a href="javascript:void(0);" id="meity" onClick="handleRedirect(event, this.id)"> <img src="/women_welfare/images/Meity_logo.png"  style="height:80px;width:80px"></a></li>
+                        <!-- <li> <a href="http://dial.gov.in" target="_blank" onClick="return confirm('This will redirect you to another website')"> <img data-u="image" src="images/dialgov-logo.jpg" /></a></li> -->
+                       
+                        <li><a href="javascript:void(0);" id="datagov" onClick="handleRedirect(event, this.id)"> <img data-u="image" src="/women_welfare/images/dpi.jpg" /></a></li>
+                        <li><a href="javascript:void(0);" id="consumeraffairs" onClick="handleRedirect(event, this.id)"> <img data-u="image" src="/women_welfare/images/consumer_affair.png" /></a></li>
+                    </ul>
+                </div>   
+             </div>
+            <div class="clearfix"></div>
+        </div> 
+
+
+    <script>
+  const isInSubfolder = true; // true if you're in a subfolder and need to go up
+
+  const imageMap = {
+    govLogo: 'indiagov-logo.jpg',
+    nvspLogo: 'ECI-Logo.jpg'
+  };
+
+  // 🔁 Fix: if in subfolder, go UP to images (../), otherwise just images/
+  const pathPrefix = isInSubfolder ? '../images/' : 'images/';
+
+  for (const [id, filename] of Object.entries(imageMap)) {
+    const img = document.getElementById(id);
+    if (img) img.src = pathPrefix + filename;
+  }
+</script>
+
+        
+    <script>
+        function setLanguage() {
+            let getlang = localStorage.getItem("lang") || "english"; 
+            if (getlang == "hindi") {
+                $('#hin').hide();
+                $('#eng').show();
+                $(".englang, #englisss").hide();
+                $(".hindlanguage, #hindiiii").show().addClass("intro");
+            } else {
+                $('#eng').hide();
+                $('#hin').show();
+                $(".hindlanguage, #hindiiii").hide();
+                $(".englang, #englisss").show();
+            }
+        }
+        document.addEventListener("DOMContentLoaded", setLanguage);
+        function handleRedirect(event, id) {
+            event.preventDefault();
+            const urls = {
+                indiagov: "http://india.gov.in/",
+                nvsp: "http://www.nvsp.in/",
+                digitalindia: "http://digitalindia.gov.in/",
+                mygov: "http://mygov.in/",
+                pmindia: "http://pmindia.gov.in",
+                meity: "http://meity.gov.in",
+                datagov: "http://data.gov.in",
+                consumeraffairs: "http://consumeraffairs.nic.in/home.aspx",
+            };
+            const getlang = localStorage.getItem("lang") || "english";
+            const isHindi = getlang == "hindi";
+            if (urls[id]) {
+                swal({
+                    title: isHindi ? "क्या आप सुनिश्चित हैं?" : "Are you sure?",
+                    text: isHindi ? "यह आपको किसी अन्य वेबसाइट पर पुनः निर्देशित करेगा।" : "This will redirect you to another website.",
+                    type: 'warning',
+                    showCancelButton: true,                  
+                    confirmButtonText: isHindi ? "हाँ, पुनर्निर्देशित करें!" : "Yes, redirect!",
+                    cancelButtonText: isHindi ? "रद्द करें" : "Cancel", // Corrected placement
+                    confirmButtonClass: "swal-button-confirm",
+                    cancelButtonClass: "swal-button-cancel"
+                },
+                function() {
+                    window.open(urls[id], "_blank");
+                });
+            }
+        }
+    </script>
+  ﻿   <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" id="footdiv" style="margin-bottom: 40px;padding-bottom: 25px;padding-top: 15px;">
+
+        <div class="row effect5 englang">
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3 class="text-left" style="color:#FFF; letter-spacing:0.5px;">Technical Consultant</h3>  
+                 
+                     National Informatics Center<br/>Lucknow, Uttar Pradesh
+
+            </div>
+            
+              <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3 class="text-left" style="color:#FFF;letter-spacing:0.5px;">Content Provided & Maintained by</h3>  
+               
+                   Directorate of Women Welfare, <br />Government of Uttar Pradesh
+
+            </div>
+            
+            <!--    <div class="vertical-divider"></div>-->
+
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3  class="text-left" style="color:#FFF;letter-spacing:0.5px;">Contact Information</h3> 
+                Directorate of Women Welfare (Government of U.P.) <br />8th Floor, Jawahar Bhawan, Ashok Marg, <br /> Lucknow – 226001 (Uttar Pradesh)<br /> 
+
+            </div>
+            
+            
+             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="color:#FFF;height:auto;">
+             <div class="text-center" style="border-top:1px solid #fff; padding:10px 0px; margin-top:5px;"> Portal best viewed in Microsoft Edge, and Google Chrome, with a screen resolution 1366 x 768.  V8 -3</div>
+               
+
+            </div>
+            
+            
+        </div>
+
+        <div class="row effect5 hindlanguage">
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3 style="color:#FFF;">तकनीकी परामर्श</h3>  
+                  
+                  <span style="font-size: 14px;line-height: 25px;"> राष्ट्रीय सूचना विज्ञान केंद्र <br/>लखनऊ, उत्तर प्रदेश  </span>
+
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3 style="color:#FFF;">विषयवस्तु प्रदत्तकर्ता एवं रखरखाव </h3>  
+                 
+                   <span style="font-size: 14px;line-height: 25px;">  महिला कल्याण निदेशालय, <br /> उत्तर प्रदेश सरकार  </span>
+
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 " style="color:#FFF;height:auto;">
+                <h3 style="color:#FFF;">संपर्क जानकारी</h3> 
+               <span style="font-size: 14px;line-height: 25px;">  महिला कल्याण निदेशालय (उत्तर प्रदेश सरकार)<br />8 वीं मंजिल, जवाहर भवन, अशोक मार्ग, <br /> लखनऊ – 226001 (उत्तर प्रदेश)</span>
+
+            </div>
+            
+              <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="color:#FFF;height:auto;">
+             <div class="text-center" style="border-top:1px solid #fff; padding:10px 0px; margin-top:5px;">पोर्टल को 1366 x 768 स्क्रीन रिज़ॉल्यूशन के साथ माइक्रोसॉफ्ट एज और गूगल क्रोम में सबसे अच्छा देखा जाता है।   V8 -3 </div>
+               
+
+            </div>
+            
+        </div>
+    </div>
+<style>
+.my-confirm-btn {
+      background-color: #337AB7 !important; 
+    color: white !important;
+    border: none !important;
+}
+
+.my-cancel-btn {
+    background-color: #f44336 !important; 
+    color: white !important;
+    border: none !important;
+}
+</style>
+
+    <script>
+    
+$('.footer_options').click(function () {
+        var url = $(this).data('url');
+        swal({
+            title: 'Are you sure?',
+            text: "It will redirect to your another page!",
+            type: 'warning',
+            showCancelButton: true,
+            confirmButtonText: "Yes, I'm Sure!",
+            confirmButtonClass: 'my-confirm-btn',
+            cancelButtonClass: 'my-cancel-btn'
+            
+        },
+            function () {
+                window.open(url);
+            });
+    });
+
+
+
+
+
+
+
+        $(document).ready(function () {
+            $("#eng").click(function () {
+                $('#eng').hide();
+                $('#hin').show();
+                localStorage.removeItem('lang');
+                localStorage.setItem('lang', 'english');
+
+                $(".hindlanguage").css("display", "none");
+                $(".englang").css("display", "block");
+                $("#hindiiii").css("display", "none");
+                $("#englisss").css("display", "block");
+
+            });
+            $("#hin").click(function () {
+                $('#hin').hide();
+                $('#eng').show();
+                localStorage.removeItem('lang');
+                localStorage.setItem('lang', 'hindi');
+                $(".englang").css("display", "none");
+                $(".hindlanguage").css("display", "block");
+                $("#englisss").css("display", "none");
+                $("#hindiiii").css("display", "block");
+                $(".hindlanguage").addClass("intro");
+
+            });
+            //localStorage.lang = 'hindi';
+
+            if (localStorage.getItem('lang') !== null) {
+                var getlang = localStorage.lang;
+                //alert(getlang);
+                if (getlang == 'hindi') {
+                    $('#hin').hide();
+                    $('#eng').show();
+                    $(".englang").css("display", "none");
+                    $("#englisss").css("display", "none");
+                    $("#englisss").css("display", "none");
+                    $("#hindiiii").css("display", "block");
+                    $(".hindlanguage").addClass("intro");
+                    $(".hindlanguage").css({'display':'block'});
+                }
+                if (getlang == 'english') {
+                    $('#eng').hide();
+                    $('#hin').show();
+                    $(".hindlanguage").css("display", "none");
+                    $("#hindiiii").css("display", "none");
+                    $("#hindiiii").css("display", "none");
+                    $("#englisss").css("display", "block");
+                    $(".englang").css({'display':'block'});
+
+                }
+            } else {
+
+                $('#eng').hide();
+                $('.hindlanguage').hide();
+            }
+
+        });
+
+        function redirect(url) {
+            location.reload();
+            window.open(url, '_blank');
+        }
+
+    </script>
+    <style>
+        .col-md-12.englang a {
+            font-size: 15px !important;
+        }
+    </style>
+  
+  
+  <!-- Init Skitter -->
+      <script type="text/javascript" language="javascript">
+    
+      
+      
+      
+      
+      
+      
+$(window).scroll(function() {
+    if ($(this).scrollTop() >= 50) {        // If page is scrolled more than 50px
+        $('#return-to-top').fadeIn(200);    // Fade in the arrow
+    } else {
+        $('#return-to-top').fadeOut(200);   // Else fade out the arrow
+    }
+});
+$('#return-to-top').click(function() {      // When arrow is clicked
+    $('body,html').animate({
+        scrollTop : 0                       // Scroll to top of body
+    }, 500);
+});
+  </script>
+
+<script type="text/javascript" src="js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/fontsize.js"></script>
+<script type="text/javascript" src="js/validation.min.js"></script>
+<script type="text/javascript" src="js/scrollbox.js"></script>
+<script type="text/javascript" src="js/sweetalert.min.js"></script>
+<script type="text/javascript" src="js/md5.js"></script>
+<script type="text/javascript" src="js/disableKeys.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/scriptouter.js"></script>
+<link href="css/mobile_css.css" rel="stylesheet" media="screen"/> </div> 
+</div>
+
+		
+<div id="boxes" style="display: none;" >
+<div style="left: 10%;display: inline-table;" id="dialog" class="window">
+
+    <div id="san">
+      
+
+<a href="#" class="close agree">
+    <img src="images/close-icon.png" width="25" style="float:right;margin-right: 0px;margin-top: 2px;">
+   <!--  <img src="images/close-icon.png" width="25" style="float:right; margin-right: -25px; margin-top: -20px;"> -->
+</a>
+  
+<!-- 
+<a href ="https://nesda.centralindia.cloudapp.azure.com/#/citizen-survey" target ="_blank" title="Click Here to Join Survey" onclick="return confirm('This will redirect to outside website.')">
+   <img src="images/survey.png"  style="width: 99%;">
+
+</a> -->
+
+<!-- <a href ="https://familyid.up.gov.in/portal/index.html" target ="_blank" title="Click Here to Redirect Family Id Portal" onclick="return confirm('This will redirect to outside website.')">
+   <img src="images/family.jpg"  style="width: 99%;">
+
+</a> -->
+
+<a href ="#" >
+   <img src="images/ituwtsait.png"  style="width: 99%; margin-top:-15px;">
+
+</a>
+
+<!-- 
+ <br/>
+ <br/>
+ <span style="font-size: 18px;font-family: sans-serif !important;font-weight: 600;color: #211b57;">
+
+    The Ministry of Electronics and Information Technology (MeitY), Government of India 
+     is likely to celebrate <br/> Digital India Week (DIW) 2023 
+     (tentatively scheduled to take place 25th – 31st July 2023).<br/> Series of events would be conducted during this week at National, State and District level. <br/>
+     For attending the events/campaigns nearest to your place kindly register using the below link
+</span>
+<br/>
+<a href ="https://www.nic.in/diw2023-reg/" target ="_blank" style=" background:#221e59;color:#fff;font-family: sans-serif !important; border: 2px solid #73c645;" onclick="return confirm('This will redirect to outside website.')" class="btn btn-md btn-danger">Click Here To Register</a>
+
+  -->
+</div>
+
+
+</div>
+<div style="width: 2478px; font-size: 32pt; color:white; height: 1202px; display: none; opacity: 0.4;" id="mask"></div>
+</div>
+
+<script>
+    $(document).ready(function() { 
+  var id = '#dialog';
+  var maskHeight = $(document).height();
+  var maskWidth = $(window).width();
+  $('#mask').css({'width':maskWidth,'height':maskHeight}); 
+  $('#mask').fadeIn(500); 
+  $('#mask').fadeTo("slow",0.9); 
+        var winH = $(window).height();
+  var winW = $(window).width();
+        $(id).css('top',  winH/2-$(id).height()/2);
+  $(id).css('left', winW/2-$(id).width()/2);
+     $(id).fadeIn(2000);  
+     $('.window .close').click(function (e) {
+  e.preventDefault();
+  $('#mask').hide();
+  $('.window').hide();
+     });  
+     $('#mask').click(function () {
+  $(this).hide();
+  $('.window').hide();
+ });  
+ 
+});
+</script>
+
+
+</body>
+
+
+</html>

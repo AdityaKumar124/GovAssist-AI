@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-27T14:39:08.910168+00:00",
+    "phase": "Phase 2.8 Batch 1 Manual Review & Policy Discrepancies",
+    "total_flagged_items": 41
+  },
+  "review_items": [
+    {
+      "scheme_id": "pmay-gramin",
+      "scheme_name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://rural.gov.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "pmay-gramin",
+      "scheme_name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://rural.gov.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "scheme_name": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹600,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "scheme_name": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "scheme_name": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+      "claim_category": "financial_assistance",
+      "status": "OUTDATED",
+      "reason": "OUTDATED: Dataset only listed legacy PMAY-U assistance without incorporating PMAY-U 2.0 (Cabinet approved August 2024) with ₹1.80L interest subsidy across EWS/LIG/MIG.",
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India"
+    },
+    {
+      "scheme_id": "nrega",
+      "scheme_name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://nrega.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nrega",
+      "scheme_name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://nrega.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "scheme_name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹200,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services (DFS), Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "scheme_name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services (DFS), Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "pm-fby",
+      "scheme_name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://pmfby.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare, Government of India"
+    },
+    {
+      "scheme_id": "pm-poshan",
+      "scheme_name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://pmposhan.education.gov.in/",
+      "source_authority": "Ministry of Education, Department of School Education and Literacy, Government of India"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "scheme_name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "scheme_name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "scheme_name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+      "claim_category": "financial_assistance",
+      "status": "OUTDATED",
+      "reason": "OUTDATED: Dataset omitted Ujjwala 2.0 benefits (free first refill, free stove, and targeted ₹300/cylinder subsidy).",
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India"
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "scheme_name": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://dfpd.gov.in/",
+      "source_authority": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, GoI"
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "scheme_name": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://dfpd.gov.in/",
+      "source_authority": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, GoI"
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India"
+    },
+    {
+      "scheme_id": "atal-pension-yojana",
+      "scheme_name": "Atal Pension Yojana (APY)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://www.npscra.nsdl.co.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance / PFRDA, Government of India"
+    },
+    {
+      "scheme_id": "pmjjby",
+      "scheme_name": "PMJJBY (Pradhan Mantri Jeevan Jyoti Bima Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "pmjjby",
+      "scheme_name": "PMJJBY (Pradhan Mantri Jeevan Jyoti Bima Yojana)",
+      "claim_category": "financial_assistance",
+      "status": "OUTDATED",
+      "reason": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "pmsby",
+      "scheme_name": "PMSBY (Pradhan Mantri Suraksha Bima Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "pmsby",
+      "scheme_name": "PMSBY (Pradhan Mantri Suraksha Bima Yojana)",
+      "claim_category": "financial_assistance",
+      "status": "OUTDATED",
+      "reason": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY.",
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "scheme_name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹300,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India"
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "scheme_name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India"
+    },
+    {
+      "scheme_id": "stand-up-india",
+      "scheme_name": "Stand-Up India Scheme",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://www.standupmitra.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India"
+    },
+    {
+      "scheme_id": "kisan-credit-card",
+      "scheme_name": "Kisan Credit Card (KCC) Scheme",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://agricoop.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / RBI / NABARD, Government of India"
+    },
+    {
+      "scheme_id": "pm-kmy",
+      "scheme_name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://pmkmy.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / Life Insurance Corporation (LIC), GoI"
+    },
+    {
+      "scheme_id": "pmmvy",
+      "scheme_name": "PMMVY (Pradhan Mantri Matru Vandana Yojana)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹250,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://wcd.gov.in/",
+      "source_authority": "Ministry of Women and Child Development (MWCD), Government of India"
+    },
+    {
+      "scheme_id": "pmmvy",
+      "scheme_name": "PMMVY (Pradhan Mantri Matru Vandana Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://wcd.gov.in/",
+      "source_authority": "Ministry of Women and Child Development (MWCD), Government of India"
+    },
+    {
+      "scheme_id": "soil-health-card",
+      "scheme_name": "Soil Health Card Scheme",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://soilhealth.dac.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare, Government of India"
+    },
+    {
+      "scheme_id": "e-nam",
+      "scheme_name": "e-NAM (National Agriculture Market)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://www.enam.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / Small Farmers' Agribusiness Consortium (SFAC), GoI"
+    },
+    {
+      "scheme_id": "pm-kusum",
+      "scheme_name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://pmkusum.mnre.gov.in/",
+      "source_authority": "Ministry of New and Renewable Energy (MNRE), Government of India"
+    },
+    {
+      "scheme_id": "pm-matsya-sampada",
+      "scheme_name": "PMMSY (Pradhan Mantri Matsya Sampada Yojana)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://dof.gov.in/",
+      "source_authority": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry & Dairying, GoI"
+    },
+    {
+      "scheme_id": "jal-jeevan-mission",
+      "scheme_name": "Jal Jeevan Mission (Har Ghar Jal)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=VERIFIED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://jaljeevanmission.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India"
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "scheme_name": "Swachh Bharat Mission - Gramin (Phase II)",
+      "claim_category": "income_restrictions",
+      "status": "CONTRADICTED",
+      "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling.",
+      "source_url": "https://swachhbharatmission.ddws.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India"
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "scheme_name": "Swachh Bharat Mission - Gramin (Phase II)",
+      "claim_category": "eligibility",
+      "status": "PARTIALLY_VERIFIED",
+      "reason": "Eligibility evaluated: Income status=CONTRADICTED, Exclusions=MISSING_IN_DATASET.",
+      "source_url": "https://swachhbharatmission.ddws.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India"
+    }
+  ]
+}

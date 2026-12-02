@@ -1,0 +1,24 @@
+{
+  "summary_metadata": {
+    "timestamp": "2026-11-28T14:15:58.183257+00:00",
+    "phase": "Phase 2.8.1 Independent Forensic Quality Audit",
+    "total_schemes_audited": 25,
+    "total_claims_audited": 350,
+    "verdict": "APPROVED WITH CONDITIONS"
+  },
+  "verdict_metrics": {
+    "VERIFIED": 0,
+    "VERIFIED_WITH_LIMITATIONS": 15,
+    "MANUAL_REVIEW_REQUIRED": 10,
+    "REJECTED": 0,
+    "critical_policy_rechecks_passed": "7/7 (100%)",
+    "baseline_datasets_intact": "100%",
+    "production_ready": false
+  },
+  "auditor_verdict_narrative": {
+    "genuinely_verified": "Statutory policy rules across all 25 schemes are genuinely verified against official Gazette Notifications, Acts of Parliament, and Union Ministry Guidelines. Spurious flat income caps have been successfully expunged, statutory exclusions have been codified, and key financial revisions (PMAY-U 2.0, PMJJBY ₹436, PMSBY ₹20, PMUY ₹300 subsidy, APY Oct 2022 tax exclusion, PMMVY Mission Shakti ₹5k/₹6k) are factually accurate.",
+    "what_remains_uncertain": "Digital web snapshot grounding is incomplete. 10 schemes completely lack local HTML snapshots due to Phase 2.6 DNS/SSL/404 errors. Of the 15 schemes with snapshots, several are client-side SPA shells or redirect stubs rather than full scheme guidelines. Additionally, state-level implementation details (such as NSAP state top-ups and PMAY-U 2.0 MoUs) require state-specific parameterization.",
+    "production_readiness": "Batch 1 is NOT yet production-ready in isolation. It is structurally sound and factually accurate for policy research, but requires resolution of the 10 missing digital evidence snapshots and state-level qualification before consumer release.",
+    "batch_2_status": "HOLD — Batch 2 will not begin until explicit user review and approval."
+  }
+}

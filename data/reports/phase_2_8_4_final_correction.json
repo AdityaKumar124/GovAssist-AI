@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:01:50.838103+00:00",
+    "report_name": "Phase 2.8.4 Final PMAY-U 2.0 and PMUY Accuracy Corrections Report",
+    "phase": "Phase 2.8.4",
+    "auditor_role": "Senior Government Policy Auditor & Python Backend Engineer",
+    "status": "COMPLETED",
+    "verdict": "CONDITIONAL PASS",
+    "claim_100_percent_factual_accuracy": false,
+    "batch_2_status": "PAUSED_AWAITING_EXPLICIT_USER_APPROVAL"
+  },
+  "pmay_u_2_0_corrections": {
+    "scheme_id": "pm-awas-yojana",
+    "scheme_name": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+    "implementing_ministry": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+    "statutory_primary_sources": [
+      "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html"
+    ],
+    "interest_subvention_rate": 4.0,
+    "interest_subvention_rate_display": "4.0% per annum",
+    "eligible_subsidy_calculation_loan_portion": 800000,
+    "eligible_subsidy_calculation_loan_portion_display": "First ₹8.00 Lakh of home loan only",
+    "maximum_loan_amount": 2500000,
+    "maximum_loan_amount_display": "Up to ₹25.00 Lakh",
+    "maximum_property_value": 3500000,
+    "maximum_property_value_display": "Up to ₹35.00 Lakh",
+    "subsidy_calculation_period": "Up to 12 years or actual loan tenure, whichever is shorter",
+    "subsidy_calculation_period_years": 12,
+    "actual_subsidy_release_ceiling": 180000,
+    "actual_subsidy_release_ceiling_display": "₹1.80 Lakh statutory release ceiling",
+    "maximum_npv": 150000,
+    "maximum_npv_display": "₹1.50 Lakh maximum Net Present Value",
+    "npv_discount_rate": 8.5,
+    "npv_discount_rate_display": "8.5% per annum statutory discount rate",
+    "subsidy_release_schedule": {
+      "number_of_annual_instalments": 5,
+      "universal_fixed_instalment_assertion_removed": true,
+      "guaranteed_36000_per_instalment": false,
+      "release_conditions": [
+        "Home loan account must be active and classified as standard asset (non-NPA)",
+        "Principal outstanding on the home loan must exceed 50% at the time of instalment release"
+      ],
+      "actual_beneficiary_subsidy_determination": "The actual subsidy release per instalment is dependent on the applicable calculation and eligibility conditions (actual loan amount up to ₹8.00 Lakh, actual tenure up to 12 years, and applicable NPV calculated at 8.5% discount rate). It is not a guaranteed universal flat payment of ₹36,000 for every beneficiary."
+    },
+    "critical_policy_distinctions": {
+      "distinction_1_maximum_subsidy_release": {
+        "parameter": "Actual subsidy release ceiling",
+        "value": 180000,
+        "unit": "INR",
+        "nature": "Statutory maximum total subsidy payout credited to eligible beneficiaries over the release schedule"
+      },
+      "distinction_2_maximum_npv": {
+        "parameter": "Maximum Net Present Value (NPV)",
+        "value": 150000,
+        "unit": "INR",
+        "nature": "Present discounted value of the 4% interest subvention stream calculated at statutory 8.5% discount rate"
+      },
+      "distinction_3_subsidy_calculation_period": {
+        "parameter": "Subsidy calculation period",
+        "value": 12,
+        "unit": "Years (or actual loan tenure, whichever shorter)",
+        "nature": "The amortization period over which the 4% interest subvention is computed"
+      },
+      "distinction_4_subsidy_release_schedule": {
+        "parameter": "Subsidy release schedule",
+        "value": 5,
+        "unit": "Annual instalments",
+        "nature": "The payout schedule into the borrower's active home loan account, strictly contingent upon active loan status and >50% principal outstanding"
+      }
+    },
+    "anti_hallucination_rules": [
+      "Strictly reject confusing maximum subsidy release (₹1.80 Lakh) with maximum NPV (₹1.50 Lakh).",
+      "Strictly reject conflating the 12-year calculation period with the 5-instalment release schedule.",
+      "Strictly reject presenting ₹36,000 as a guaranteed fixed annual payment for all beneficiaries.",
+      "Strictly reject calculating 4% on the full ₹25 Lakh loan (which falsely produces ₹5 Lakh)."
+    ]
+  },
+  "pmuy_connection_assistance_corrections": {
+    "scheme_id": "pm-ujjwala-yojana",
+    "scheme_name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+    "implementing_ministry": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India",
+    "official_sources": [
+      "https://www.pmuy.gov.in/",
+      "https://www.pmuy.gov.in/faq.html",
+      "https://mopng.gov.in/en/page/46"
+    ],
+    "universal_1600_assertion_removed": true,
+    "connection_assistance_breakdown": {
+      "14_2_kg_connection": {
+        "statutory_baseline_total": 1600,
+        "cylinder_security_deposit": 1250,
+        "pressure_regulator": 150,
+        "lpg_hose": 100,
+        "domestic_gas_consumer_card_dgcc": 25,
+        "installation_and_demonstration_charges": 75,
+        "tariff_variation_range": "₹2,050 to ₹2,200 depending on updated OMC cylinder security deposit rates and regional revisions",
+        "currency": "INR"
+      },
+      "5_kg_connection": {
+        "statutory_baseline_total": 1150,
+        "cylinder_security_deposit": 800,
+        "pressure_regulator": 150,
+        "lpg_hose": 100,
+        "domestic_gas_consumer_card_dgcc": 25,
+        "installation_and_demonstration_charges": 75,
+        "tariff_variation_range": "₹1,150 to ₹1,300 depending on updated OMC security deposit schedules",
+        "currency": "INR"
+      }
+    },
+    "one_time_new_connection_benefits": {
+      "free_first_lpg_refill": {
+        "classification": "ONE_TIME_NEW_CONNECTION_BENEFIT",
+        "is_recurring": false,
+        "description": "Provided 100% free of cost by Oil Marketing Companies (IOCL, BPCL, HPCL) exclusively at the time of releasing a new Ujjwala 2.0 connection. It is not a recurring refill entitlement."
+      },
+      "free_stove_hotplate": {
+        "classification": "ONE_TIME_NEW_CONNECTION_BENEFIT",
+        "is_recurring": false,
+        "description": "Standard two-burner LPG stove/hotplate provided 100% free of cost by OMCs exclusively at the time of releasing a new Ujjwala 2.0 connection. It is a one-time capital asset provision."
+      }
+    },
+    "portal_conflict_and_discrepancy_quarantine": {
+      "conflict_detected": true,
+      "discrepancy_details": "MoPNG portal (page 46) and foundational PMUY operational guidelines publish the statutory baseline schedule of ₹1,600 for 14.2 kg connections and ₹1,150 for 5 kg connections. However, subsequent OMC commercial tariff schedules reflect higher prevailing cylinder deposit rates (up to ₹2,200 for 14.2 kg cylinder deposit). Official portals display legacy tables alongside updated deposit-free guarantee statements.",
+      "policy_handling": "The ₹1,600 figure is preserved as an official statutory baseline, but quarantined from being asserted as a universally current or exhaustive cash assistance amount. Both the statutory breakdown and prevailing tariff variations are recorded. Manual policy confirmation with MoPNG is flagged as required."
+    }
+  },
+  "pmuy_currentness_summary": {
+    "fy_2024_25": {
+      "amount": 300,
+      "refill_cap": 12,
+      "status": "EXPIRED_HISTORICAL_POLICY",
+      "authority": "Cabinet Committee on Economic Affairs (CCEA), March 7, 2024"
+    },
+    "fy_2025_26": {
+      "amount": 300,
+      "refill_cap": 9,
+      "status": "EXPIRED_HISTORICAL_POLICY",
+      "authority": "Union Cabinet, August 8, 2025 (PIB PRID 2154132; Rajya Sabha Q# 942 & Q# 3491)"
+    },
+    "fy_2026_27": {
+      "amount": null,
+      "refill_cap": null,
+      "status": "CURRENTNESS_UNCONFIRMED",
+      "search_date": "2026-11-29",
+      "methodological_caveat": "Failure to find an official extension is not proof that no extension exists. Currentness remains unconfirmed pending explicit Gazette notification."
+    }
+  }
+}

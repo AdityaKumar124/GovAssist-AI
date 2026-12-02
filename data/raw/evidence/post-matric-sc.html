@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Nasha Mukt Bharat – Migration Alert</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: linear-gradient(135deg, #f7faff 0%, #eaf0f8 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .gov-header{
+          background-color:#12254b;
+color:#ffffff;
+position:absolute;
+top:0;
+left:0;
+width:100%;
+padding:12px 20px;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:100;
+}
+
+	.gov-header-content{
+display:flex;
+align-items:center;
+gap:15px;
+font-size:11px;
+font-weight:500;
+letter-spacing:0.8px;
+text-transform:uppercase;
+text-align:center;}
+
+	.gov-divider{
+opacity:0.5;
+font-weight:300;
+}
+
+        /* ---------- MAIN WRAPPER (card) ---------- */
+        .main-wrapper {
+            max-width: 600px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.10);
+            overflow: hidden;
+            position: relative;
+            border-top: 6px solid #c0392b;
+        }
+
+        /* Tricolour bar (top) */
+        .top-bar {
+            background: linear-gradient(90deg, #ff9933 0%, #ff9933 33%, #ffffff 33%, #ffffff 66%, #138808 66%, #138808 100%);
+            height: 8px;
+            width: 100%;
+        }
+
+        /* ---------- HEADER (Ministry) ---------- */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            padding: 20px 30px 6px 30px;
+            flex-wrap: wrap;
+        }
+
+        .header .emblem {
+            font-size: 34px;
+            color: #1e3a6b;
+        }
+
+        .header-text h2 {
+            font-size: 17px;
+            font-weight: 700;
+            color: #1e3a6b;
+            letter-spacing: 0.3px;
+        }
+
+        .header-text .sub {
+            font-size: 12px;
+            color: #2c3e66;
+            font-weight: 500;
+            opacity: 0.8;
+        }
+
+        /* ---------- POPUP BOX (inner content) ---------- */
+        .popup-box {
+            padding: 20px 30px 30px 30px;
+            text-align: center;
+        }
+
+        .close-icon {
+            display: none; /* Not needed on this standalone page */
+        }
+
+        .popup-icon {
+            font-size: 48px;
+            color: #c0392b;
+            margin-bottom: 4px;
+        }
+
+        .popup-box h2 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0a2647;
+            margin-bottom: 6px;
+        }
+
+        .popup-box h2 i {
+            color: #c0392b;
+        }
+
+        .popup-sub {
+            font-size: 14px;
+            color: #2c3e66;
+            line-height: 1.5;
+            margin-bottom: 16px;
+        }
+
+        /* ---------- TIMER ---------- */
+        .timer-container {
+            background: #fef6e6;
+            border-radius: 16px;
+            padding: 16px 12px 18px 12px;
+            margin: 8px 0 18px 0;
+            border: 1px dashed #ff9933;
+        }
+
+        .timer-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1e3a6b;
+            letter-spacing: 0.5px;
+        }
+
+        .timer-display {
+            font-size: 56px;
+            font-weight: 900;
+            color: #c0392b;
+            line-height: 1.1;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .timer-unit {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1e3a6b;
+            opacity: 0.7;
+            margin-left: 6px;
+        }
+
+        .timer-progress {
+            width: 100%;
+            height: 6px;
+            background: #e5ecf5;
+            border-radius: 10px;
+            margin-top: 12px;
+            overflow: hidden;
+        }
+
+        .timer-progress-bar {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, #c0392b, #ff9933);
+            border-radius: 10px;
+            transition: width 1s linear;
+        }
+
+        /* ---------- BUTTON ---------- */
+        .btn-popup {
+            background: #1e3a6b;
+            color: #fff;
+            border: none;
+            padding: 12px 36px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 6px 20px rgba(192, 57, 43, 0.3);
+            text-decoration: none;
+        }
+
+        .btn-popup:hover {
+            transform: scale(1.04);
+            box-shadow: 0 8px 28px rgba(192, 57, 43, 0.45);
+            background: #a93226;
+        }
+
+        .btn-popup i {
+            font-size: 16px;
+        }
+
+        /* ---------- QR CODE ---------- */
+        .qr-section {
+            margin: 18px 0 10px 0;
+            text-align: center;
+        }
+
+        .qr-section p {
+            font-size: 14px;
+            color: #2c3e66;
+            margin-bottom: 6px;
+        }
+
+        .qr-section img {
+            width: 130px;
+            height: 130px;
+            border: 2px solid #e5ecf5;
+            border-radius: 12px;
+            padding: 4px;
+            background: #fff;
+        }
+
+        /* ---------- REDIRECT NOTE ---------- */
+        .redirect-note {
+            margin-top: 14px;
+            font-size: 12px;
+            color: #8a9bb5;
+        }
+
+        .redirect-note i {
+            color: #c0392b;
+        }
+
+        .footer-note {
+            margin-top: 14px;
+            font-size: 12px;
+            color: #8a9bb5;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 640px) {
+            .popup-box {
+                padding: 16px 20px 24px 20px;
+            }
+            .popup-box h2 {
+                font-size: 19px;
+            }
+            .timer-display {
+                font-size: 42px;
+            }
+            .btn-popup {
+                padding: 10px 28px;
+                font-size: 14px;
+                width: 100%;
+                justify-content: center;
+            }
+            .qr-section img {
+                width: 110px;
+                height: 110px;
+            }
+            .header {
+                padding: 14px 20px 4px 20px;
+            }
+            .header .emblem {
+                font-size: 28px;
+            }
+            .header-text h2 {
+                font-size: 15px;
+            }
+		
+	    .gov-header-content{
+		flex-direction:column;
+		gap:4px;
+		font-size:10px;
+            }
+
+            .gov-divider{
+                display:none;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .timer-display {
+                font-size: 34px;
+            }
+            .qr-section img {
+                width: 90px;
+                height: 90px;
+            }
+        }
+    </style>
+</head>
+<body>
+	
+	<header class="gov-header">
+          <div class="gov-header-content">
+            <span>Government of India</span>
+            <span class="gov-divider">|</span>
+            <span>Department of Social Justice &amp; Empowerment</span>
+          </div>
+        </header>
+    <div class="main-wrapper">
+        <!-- ===== POPUP CONTENT ===== -->
+        <div class="popup-box">
+
+            <!-- <div class="popup-icon"><i class="fas fa-rocket"></i></div> -->
+            <h2><i class="fas fa-arrow-right"></i> Portal Migration Alert</h2>
+            <p class="popup-sub">
+                We have upgraded to a <strong>new &amp; enhanced version</strong> of the
+                Social Justice & Empowerment Portal to SAMAVESH.
+            </p>
+
+            <!-- COUNTDOWN -->
+            <div class="timer-container">
+                <div class="timer-label">
+                    <i class="fas fa-hourglass-half"></i>&nbsp; Redirecting in
+                </div>
+                <div class="timer-display">
+                    <span id="countdownNumber">30</span><span class="timer-unit">s</span>
+                </div>
+                <div class="timer-progress">
+                    <div class="timer-progress-bar" id="progressBar" style="width: 100%;"></div>
+                </div>
+            </div>
+
+            <!-- CONTINUE BUTTON -->
+            <div>
+                <a href="https://www.dosje.gov.in/" class="btn-popup" id="continueBtn">
+                    <i class="fas fa-arrow-right"></i> Continue to New Version
+                </a>
+            </div>
+
+            <!-- QR CODE -->
+           <!-- <div class="qr-section">
+                <p><i class="fas fa-qrcode"></i>&nbsp; Scan to visit the new portal</p>
+                <img
+                    src="public/nmba_front/images/nashamukta.png"
+                    alt="QR Code for Nasha Mukt Bharat new portal"
+                />
+            </div> -->
+
+            <!-- REDIRECT NOTE -->
+            <div class="redirect-note">
+                <i class="fas fa-globe"></i> Redirecting to <strong>https://www.dosje.gov.in/</strong>
+            </div>
+
+            <!-- <div class="footer-note">
+                <i class="fas fa-bell"></i> This alert will be shown until the migration is complete.
+            </div> -->
+
+        </div><!-- /.popup-box -->
+
+    </div><!-- /.main-wrapper -->
+
+    <!-- ============================================================ -->
+    <!--  JAVASCRIPT – COUNTDOWN                                      -->
+    <!-- ============================================================ -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ---------- CONFIGURATION ----------
+            // Target redirect time: 60 seconds from page load (for demo)
+            // You can change this to a fixed date if needed.
+            const COUNTDOWN_SECONDS = 30;
+
+            // DOM elements
+            const countdownSpan = document.getElementById('countdownNumber');
+            const progressBar = document.getElementById('progressBar');
+
+            let timeLeft = COUNTDOWN_SECONDS;
+
+            // ---------- UPDATE DISPLAY ----------
+            function updateTimerDisplay(seconds) {
+                if (countdownSpan) countdownSpan.textContent = seconds;
+
+                const progressPercent = (seconds / COUNTDOWN_SECONDS) * 100;
+                if (progressBar) {
+                    progressBar.style.width = progressPercent + '%';
+                    progressBar.style.background = seconds <= 10 ? '#c0392b' : 'linear-gradient(90deg, #c0392b, #ff9933)';
+                }
+            }
+
+            // ---------- PERFORM REDIRECT ----------
+            function performRedirect() {
+                window.location.href = 'https://www.dosje.gov.in/';
+            }
+
+            // ---------- START COUNTDOWN ----------
+            function startCountdown() {
+                updateTimerDisplay(timeLeft);
+
+                const timerInterval = setInterval(function() {
+                    timeLeft -= 1;
+
+                    if (timeLeft <= 0) {
+                        clearInterval(timerInterval);
+                        performRedirect();
+                        return;
+                    }
+
+                    updateTimerDisplay(timeLeft);
+                }, 1000);
+            }
+
+            // ---------- INIT ----------
+            startCountdown();
+
+            // The "Continue" button is a regular link, so no extra JS needed.
+            console.log('✅ Migration countdown active. Redirect in ' + COUNTDOWN_SECONDS + 's');
+        })();
+    </script>
+
+</body>
+</html>

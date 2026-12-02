@@ -1,194 +1,381 @@
 /* ============================================================
    GovAssist AI — translations.js
-   Multi-language support for Hindi and English
+   Bilingual UI copy (English & Hindi)
    ============================================================ */
 
 const TRANSLATIONS = {
   en: {
-    // Header
-    header: {
-      title: "GovAssist AI",
-      subtitle: "Your Indian Government Schemes Guide",
+    brand: {
+      name: "GovAssist AI",
+      tagline: "Civic Benefits Intelligence",
+    },
+    nav: {
+      home: "Home",
+      assistant: "AI Assistant",
+      explore: "Explore Schemes",
+      eligibility: "Check Eligibility",
+      transparency: "Data & Transparency",
       profile: "Profile",
-      newChat: "New Chat",
     },
-    
-    // History Sidebar
-    history: {
-      title: "Chat History",
-      empty: "No chat history yet",
-      deleteAll: "Delete All History",
+    hero: {
+      eyebrow: "AI-Powered Scheme Discovery & Eligibility",
+      titleLine1: "Government Benefits,",
+      titleLine2: "Made Simple.",
+      subtitle:
+        "Discover government schemes, understand your eligibility and find the benefits you deserve — all through one intelligent assistant.",
+      searchPlaceholder: "Ask anything about government schemes...",
+      searchBtn: "Ask AI",
+      examplesLabel: "Try an example:",
+      ex1: "Find scholarships for students.",
+      ex2: "Government schemes for farmers.",
+      ex3: "Housing assistance for low-income families.",
+      ex4: "Women empowerment schemes.",
+      ex5: "Health insurance benefits.",
     },
-    
-    // Profile Panel
+    trust: {
+      totalSchemes: "Verified Schemes",
+      centralSchemes: "Central Schemes",
+      stateSchemes: "State Schemes",
+      statesCovered: "States & UTs Covered",
+      transparencyBanner:
+        "GovAssist AI is an independent AI public-service assistant and is not an official Government of India portal. All scheme details and links are compiled from official statutory guidelines and government portals (.gov.in / .nic.in).",
+      viewAuditBtn: "View Data Sources & Policy Audit",
+    },
+    assistant: {
+      newChat: "New conversation",
+      recentChats: "Recent",
+      savedChats: "Saved",
+      clearAll: "Clear conversations",
+      noChats: "No conversations yet",
+      welcomeTitle: "Hello! How can I help you today?",
+      welcomeSubtitle: "Explore government benefits with intelligent, personalized assistance.",
+      catEducation: "Education & Scholarships",
+      catEducationDesc: "Post-matric grants, fellowships & student loans",
+      catAgriculture: "Agriculture & Farmers",
+      catAgricultureDesc: "Direct income support, crop insurance & credit",
+      catWomen: "Women & Child Welfare",
+      catWomenDesc: "Maternity support, savings & girl child schemes",
+      catHealth: "Healthcare",
+      catHealthDesc: "Cashless hospitalization, dialysis & generic meds",
+      catHousing: "Housing",
+      catHousingDesc: "Urban interest subsidy & rural housing grants",
+      catEmployment: "Employment & Skills",
+      catEmploymentDesc: "Skill training, artisan credit & guaranteed wages",
+      inputPlaceholder: "Ask about eligibility, financial assistance, or how to apply... (Enter to send, Shift+Enter for new line)",
+      loading: "Searching verified schemes and statutory guidelines...",
+      copyResponse: "Copy response",
+      retryResponse: "Retry",
+      helpful: "Helpful",
+      notHelpful: "Not helpful",
+      sourcesTitle: "Official Statutory Sources",
+      viewDetails: "View Scheme Details",
+      checkEligibility: "Check My Eligibility",
+      openPortal: "Official Portal",
+      centralBadge: "Central",
+      stateBadge: "State",
+      exclusionsLabel: "Key Exclusions",
+      financialLabel: "Financial Assistance",
+      eligibilityLabel: "Eligibility Summary",
+    },
+    explorer: {
+      title: "Explore Government Schemes",
+      subtitle: "Discover welfare programs and government benefits designed for citizens across India.",
+      searchPlaceholder: "Search schemes in English or Hindi (e.g., PM-KISAN, आवास)...",
+      allCategories: "All Categories",
+      allLevels: "All Levels",
+      centralOnly: "Central Government",
+      stateOnly: "State Government",
+      allStates: "All States & UTs",
+      allEligibility: "All Eligibility Rules",
+      noIncomeCap: "No Flat Income Cap",
+      incomeUnder3L: "Income Limit ≤ ₹3,00,000",
+      incomeUnder8L: "Income Limit ≤ ₹8,00,000",
+      womenFocused: "Women-Focused",
+      sortDefault: "Sort: Default",
+      sortNameAsc: "Sort: Name (A–Z)",
+      sortCentralFirst: "Sort: Central First",
+      sortStateFirst: "Sort: State First",
+      clearFilters: "Clear all filters",
+      showingPrefix: "Showing",
+      ofText: "of",
+      schemesText: "schemes",
+      noResults: "No schemes match the active filters. Try clearing one or more filters.",
+      filtersBtn: "Filters",
+    },
+    details: {
+      overview: "Overview",
+      benefits: "Benefits",
+      eligibility: "Eligibility",
+      documents: "Required Documents",
+      financial: "Financial Assistance",
+      exclusions: "Important Exclusions",
+      howToApply: "How to Apply",
+      officialSource: "Official Government Source",
+      verification: "Verification & Policy Notes",
+      applyBtn: "Apply on Official Portal",
+      checkBtn: "Check My Eligibility",
+      close: "Close",
+      notSpecified: "Not explicitly specified in the verified summary; check official portal guidelines.",
+    },
+    eligibility: {
+      title: "Guided Eligibility Checker",
+      subtitle: "Answer a few questions to screen your profile across verified Central and State schemes.",
+      step1: "Personal Info",
+      step2: "Financial Info",
+      step3: "Occupation",
+      step4: "Review & Check",
+      ageLabel: "Age (Years)",
+      ageHint: "Enter your age between 0 and 120.",
+      genderLabel: "Gender",
+      stateLabel: "State / UT of Residence",
+      incomeLabel: "Annual Household Income (₹)",
+      incomeHint: "Enter approximate gross annual household income in INR.",
+      taxLabel: "Income Tax Payee Status",
+      taxNo: "No — Not an income tax payee",
+      taxYes: "Yes — Income tax payee",
+      occLabel: "Select Primary Occupation",
+      reviewTitle: "Review Your Profile",
+      loadSavedBtn: "Fill from Saved Profile",
+      nextBtn: "Continue",
+      backBtn: "Back",
+      submitBtn: "Run Eligibility Check",
+      editBtn: "Edit",
+      disclaimer:
+        "Disclaimer: Results below are deterministic pre-screening estimates based on compiled statutory rules. 'Likely Eligible' does not guarantee approval—final eligibility is verified and determined solely by the implementing government authority.",
+      tabEligible: "Likely Eligible",
+      tabNeedsInfo: "Needs More Info",
+      tabManual: "Manual Verification Required",
+      tabIneligible: "Likely Ineligible",
+      criteriaTitle: "Criteria Breakdown",
+      missingTitle: "Missing Information Needed",
+    },
     profile: {
-      title: "Your Profile",
-      description: "Providing your details helps GovAssist AI find schemes you're eligible for more accurately.",
+      title: "Citizen Profile",
+      subtitle: "Save your details locally to personalize AI answers and pre-fill eligibility checks.",
       name: "Full Name",
-      namePlaceholder: "e.g. Ramesh Kumar",
       age: "Age",
-      agePlaceholder: "e.g. 35",
-      income: "Annual Income (₹)",
-      incomePlaceholder: "e.g. 150000",
+      state: "State / UT",
       occupation: "Occupation",
-      occupationPlaceholder: "Select occupation",
-      farmer: "Farmer / Agriculture",
-      laborer: "Laborer / Daily Wage",
-      student: "Student",
-      salaried: "Salaried Employee",
-      business: "Self-Employed / Business",
-      unemployed: "Unemployed",
-      other: "Other",
-      saveBtn: "Save & Continue",
+      income: "Annual Household Income (₹)",
+      editBtn: "Edit Profile",
+      saveBtn: "Save Changes",
+      cancelBtn: "Cancel",
+      clearBtn: "Clear Profile",
+      useInChecker: "Use in Eligibility Checker",
+      savedToast: "Profile saved locally",
     },
-    
-    // Chat Area
-    chat: {
-      placeholder: "Ask about schemes, eligibility, or benefits...",
-      disclaimer: "GovAssist AI can make mistakes. Always verify information on official government websites.",
-      emptyTitle: "Welcome to GovAssist AI",
-      emptySubtitle: "Your smart guide to Indian government schemes",
-      tryAsking: "Try asking:",
-      farmerSchemes: "🌾 Schemes for farmers",
-      healthSchemes: "💊 Health schemes",
-      housingAssistance: "🏠 Housing assistance",
-      educationSupport: "📚 Education support",
-      typing: "Bot is typing...",
-      connectionError: "I'm having trouble connecting right now. Please try again.",
+    transparency: {
+      title: "Dataset & Policy Transparency",
+      subtitle: "Inspect dataset coverage, official-source reconciliation notes, and verification boundaries.",
+      disclaimer:
+        "All verification indicators below describe internal data-quality checks against public government documents and do not constitute official government certification.",
     },
-    
-    // Scheme Cards
-    schemes: {
-      label: "Suggested Schemes",
-      benefits: "Key Benefits",
-      maxIncome: "Max Income: ₹",
+    common: {
       copy: "Copy",
-      schemeDetailsCopied: "✓ Scheme details copied!",
-      applyNow: "Apply Now",
+      copied: "Copied to clipboard",
+      close: "Close",
+      loading: "Loading...",
     },
-    
-    // Toast/Notifications
-    notifications: {
-      copied: "Copied!",
-      copiedFailed: "Failed to copy",
-      newChatStarted: "New chat session started",
-    },
-    
-    // Profile Button (dynamic)
-    profilePlaceholder: "Profile",
-    
-    // History Toast
-    languageChanged: "Language changed to English",
   },
-  
+
   hi: {
-    // Header
-    header: {
-      title: "गवAssist AI",
-      subtitle: "आपका भारतीय सरकारी योजनाओं का गाइड",
+    brand: {
+      name: "GovAssist AI",
+      tagline: "नागरिक योजना इंटेलिजेंस",
+    },
+    nav: {
+      home: "होम",
+      assistant: "AI सहायक",
+      explore: "योजनाएं खोजें",
+      eligibility: "पात्रता जांचें",
+      transparency: "डेटा और पारदर्शिता",
       profile: "प्रोफाइल",
-      newChat: "नई चैट",
     },
-    
-    // History Sidebar
-    history: {
-      title: "चैट इतिहास",
-      empty: "अभी कोई चैट इतिहास नहीं",
-      deleteAll: "सभी इतिहास हटाएं",
+    hero: {
+      eyebrow: "AI-संचालित योजना खोज और पात्रता जांच",
+      titleLine1: "सरकारी योजनाएं,",
+      titleLine2: "अब बेहद सरल।",
+      subtitle:
+        "सरकारी कल्याणकारी योजनाओं की खोज करें, अपनी पात्रता समझें और अपने अधिकार के लाभ प्राप्त करें — एक बुद्धिमान सहायक के माध्यम से।",
+      searchPlaceholder: "सरकारी योजनाओं के बारे में कुछ भी पूछें...",
+      searchBtn: "AI से पूछें",
+      examplesLabel: "उदाहरण प्रश्न आज़माएं:",
+      ex1: "छात्रों के लिए छात्रवृत्ति योजनाएं खोजें।",
+      ex2: "किसानों के लिए सरकारी योजनाएं।",
+      ex3: "कम आय वाले परिवारों के लिए आवास सहायता।",
+      ex4: "महिला सशक्तिकरण योजनाएं।",
+      ex5: "स्वास्थ्य बीमा लाभ।",
     },
-    
-    // Profile Panel
+    trust: {
+      totalSchemes: "सत्यापित योजनाएं",
+      centralSchemes: "केंद्रीय योजनाएं",
+      stateSchemes: "राज्य योजनाएं",
+      statesCovered: "राज्य और केंद्र शासित प्रदेश",
+      transparencyBanner:
+        "GovAssist AI एक स्वतंत्र AI जन-सेवा सहायक है और यह भारत सरकार का आधिकारिक पोर्टल नहीं है। सभी योजना विवरण और लिंक आधिकारिक राजपत्र एवं सरकारी पोर्टलों (.gov.in / .nic.in) से संकलित हैं।",
+      viewAuditBtn: "डेटा स्रोत और नीति ऑडिट देखें",
+    },
+    assistant: {
+      newChat: "नया संवाद",
+      recentChats: "हालिया",
+      savedChats: "सहेजे गए",
+      clearAll: "सभी संवाद हटाएं",
+      noChats: "अभी कोई संवाद नहीं है",
+      welcomeTitle: "नमस्ते! आज मैं आपकी क्या मदद कर सकता हूँ?",
+      welcomeSubtitle: "व्यक्तिगत सहायता के साथ सरकारी योजनाओं और लाभों की जानकारी प्राप्त करें।",
+      catEducation: "शिक्षा और छात्रवृत्ति",
+      catEducationDesc: "पोस्ट-मैट्रिक छात्रवृत्ति, फेलोशिप और शिक्षा ऋण",
+      catAgriculture: "कृषि और किसान",
+      catAgricultureDesc: "आय सहायता, फसल बीमा और किसान क्रेडिट",
+      catWomen: "महिला एवं बाल कल्याण",
+      catWomenDesc: "मातृत्व सहायता, बचत और बालिका योजनाएं",
+      catHealth: "स्वास्थ्य सेवाएं",
+      catHealthDesc: "कैशलेस अस्पताल इलाज, डायलिसिस और जनऔषधि",
+      catHousing: "आवास सहायता",
+      catHousingDesc: "शहरी ब्याज सब्सिडी और ग्रामीण आवास अनुदान",
+      catEmployment: "रोजगार और कौशल",
+      catEmploymentDesc: "कौशल प्रशिक्षण, कारीगर ऋण और रोजगार गारंटी",
+      inputPlaceholder: "पात्रता, वित्तीय सहायता या आवेदन प्रक्रिया के बारे में पूछें... (भेजने के लिए Enter)",
+      loading: "सत्यापित योजना रजिस्ट्री और दिशानिर्देश खोजे जा रहे हैं...",
+      copyResponse: "उत्तर कॉपी करें",
+      retryResponse: "पुनः प्रयास करें",
+      helpful: "उपयोगी",
+      notHelpful: "अनुपयोगी",
+      sourcesTitle: "आधिकारिक सरकारी स्रोत",
+      viewDetails: "योजना विवरण देखें",
+      checkEligibility: "मेरी पात्रता जांचें",
+      openPortal: "आधिकारिक पोर्टल",
+      centralBadge: "केंद्रीय",
+      stateBadge: "राज्य",
+      exclusionsLabel: "मुख्य अपवाद",
+      financialLabel: "वित्तीय सहायता",
+      eligibilityLabel: "पात्रता सारांश",
+    },
+    explorer: {
+      title: "सरकारी योजनाएं खोजें",
+      subtitle: "भारत भर के नागरिकों के लिए डिज़ाइन किए गए कल्याणकारी कार्यक्रमों और लाभों की खोज करें।",
+      searchPlaceholder: "योजना का नाम हिंदी या अंग्रेजी में खोजें...",
+      allCategories: "सभी श्रेणियां",
+      allLevels: "सभी स्तर",
+      centralOnly: "केंद्र सरकार",
+      stateOnly: "राज्य सरकार",
+      allStates: "सभी राज्य और केंद्र शासित प्रदेश",
+      allEligibility: "सभी पात्रता नियम",
+      noIncomeCap: "कोई निश्चित आय सीमा नहीं",
+      incomeUnder3L: "आय सीमा ≤ ₹3,00,000",
+      incomeUnder8L: "आय सीमा ≤ ₹8,00,000",
+      womenFocused: "महिला-केंद्रित",
+      sortDefault: "क्रम: डिफ़ॉल्ट",
+      sortNameAsc: "क्रम: नाम (A–Z)",
+      sortCentralFirst: "क्रम: केंद्रीय पहले",
+      sortStateFirst: "क्रम: राज्य पहले",
+      clearFilters: "फ़िल्टर साफ़ करें",
+      showingPrefix: "प्रदर्शित",
+      ofText: "में से",
+      schemesText: "योजनाएं",
+      noResults: "सक्रिय फ़िल्टर से कोई योजना मेल नहीं खाती। कृपया फ़िल्टर बदलकर देखें।",
+      filtersBtn: "फ़िल्टर",
+    },
+    details: {
+      overview: "सारांश",
+      benefits: "लाभ",
+      eligibility: "पात्रता",
+      documents: "आवश्यक दस्तावेज़",
+      financial: "वित्तीय सहायता",
+      exclusions: "मुख्य अपवाद",
+      howToApply: "आवेदन कैसे करें",
+      officialSource: "आधिकारिक सरकारी स्रोत",
+      verification: "सत्यापन और नीति टिप्पणियां",
+      applyBtn: "आधिकारिक पोर्टल पर आवेदन करें",
+      checkBtn: "मेरी पात्रता जांचें",
+      close: "बंद करें",
+      notSpecified: "सत्यापित सारांश में स्पष्ट रूप से निर्दिष्ट नहीं; आधिकारिक पोर्टल दिशानिर्देश देखें।",
+    },
+    eligibility: {
+      title: "निर्देशित पात्रता जांच",
+      subtitle: "केंद्रीय और राज्य योजनाओं में अपनी पात्रता जांचने के लिए कुछ प्रश्नों के उत्तर दें।",
+      step1: "व्यक्तिगत जानकारी",
+      step2: "वित्तीय जानकारी",
+      step3: "व्यवसाय",
+      step4: "समीक्षा और जांच",
+      ageLabel: "आयु (वर्ष)",
+      ageHint: "0 से 120 के बीच अपनी आयु दर्ज करें।",
+      genderLabel: "लिंग",
+      stateLabel: "निवास राज्य / केंद्र शासित प्रदेश",
+      incomeLabel: "वार्षिक पारिवारिक आय (₹)",
+      incomeHint: "रुपये में अनुमानित सकल वार्षिक पारिवारिक आय दर्ज करें।",
+      taxLabel: "आयकर दाता स्थिति",
+      taxNo: "नहीं — आयकर दाता नहीं",
+      taxYes: "हाँ — आयकर दाता",
+      occLabel: "प्राथमिक व्यवसाय चुनें",
+      reviewTitle: "अपनी जानकारी की समीक्षा करें",
+      loadSavedBtn: "सहेजी गई प्रोफ़ाइल भरें",
+      nextBtn: "आगे बढ़ें",
+      backBtn: "पीछे",
+      submitBtn: "पात्रता जांचें",
+      editBtn: "संपादित करें",
+      disclaimer:
+        "अस्वीकरण: नीचे दिए गए परिणाम संकलित वैधानिक नियमों पर आधारित प्रारंभिक अनुमान हैं। 'संभावित पात्र' का अर्थ स्वीकृति की गारंटी नहीं है; अंतिम पात्रता संबंधित सरकारी प्राधिकरण द्वारा निर्धारित की जाती है।",
+      tabEligible: "संभावित पात्र",
+      tabNeedsInfo: "अधिक जानकारी आवश्यक",
+      tabManual: "मैन्युअल सत्यापन आवश्यक",
+      tabIneligible: "संभावित अपात्र",
+      criteriaTitle: "मानदंड विवरण",
+      missingTitle: "आवश्यक अतिरिक्त जानकारी",
+    },
     profile: {
-      title: "आपकी प्रोफाइल",
-      description: "अपने विवरण प्रदान करने से GovAssist AI आपके लिए योग्य योजनाएं खोजने में अधिक सहायता कर सकता है।",
+      title: "नागरिक प्रोफ़ाइल",
+      subtitle: "AI उत्तरों को वैयक्तिकृत करने और पात्रता जांच भरने के लिए अपना विवरण स्थानीय रूप से सहेजें।",
       name: "पूरा नाम",
-      namePlaceholder: "उदा. राजेश कुमार",
       age: "आयु",
-      agePlaceholder: "उदा. 35",
-      income: "वार्षिक आय (₹)",
-      incomePlaceholder: "उदा. 150000",
+      state: "राज्य / केंद्र शासित प्रदेश",
       occupation: "व्यवसाय",
-      occupationPlaceholder: "व्यवसाय चुनें",
-      farmer: "किसान / कृषि",
-      laborer: "मजदूर / दैनिक मजदूरी",
-      student: "छात्र",
-      salaried: "वेतनभोगी कर्मचारी",
-      business: "स्व-नियोजित / व्यावसाय",
-      unemployed: "बेरोजगार",
-      other: "अन्य",
-      saveBtn: "सहेजें और जारी रखें",
+      income: "वार्षिक पारिवारिक आय (₹)",
+      editBtn: "प्रोफ़ाइल संपादित करें",
+      saveBtn: "परिवर्तन सहेजें",
+      cancelBtn: "रद्द करें",
+      clearBtn: "प्रोफ़ाइल साफ़ करें",
+      useInChecker: "पात्रता जांच में उपयोग करें",
+      savedToast: "प्रोफ़ाइल स्थानीय रूप से सहेजी गई",
     },
-    
-    // Chat Area
-    chat: {
-      placeholder: "योजनाओं, पात्रता, या लाभों के बारे में पूछें...",
-      disclaimer: "GovAssist AI गलतियां कर सकता है। हमेशा आधिकारिक सरकारी वेबसाइटों पर जानकारी सत्यापित करें।",
-      emptyTitle: "GovAssist AI में आपका स्वागत है",
-      emptySubtitle: "भारतीय सरकारी योजनाओं के लिए आपका स्मार्ट गाइड",
-      tryAsking: "पूछने का प्रयास करें:",
-      farmerSchemes: "🌾 किसानों के लिए योजनाएं",
-      healthSchemes: "💊 स्वास्थ्य योजनाएं",
-      housingAssistance: "🏠 आवास सहायता",
-      educationSupport: "📚 शिक्षा समर्थन",
-      typing: "बॉट टाइप कर रहा है...",
-      connectionError: "अभी कनेक्शन में समस्या हो रही है। कृपया फिर से प्रयास करें।",
+    transparency: {
+      title: "डेटासेट और नीति पारदर्शिता",
+      subtitle: "डेटासेट कवरेज, आधिकारिक स्रोत सामंजस्य और सत्यापन सीमाएं देखें।",
+      disclaimer:
+        "नीचे दिए गए सभी सत्यापन संकेतक सार्वजनिक सरकारी दस्तावेजों के विरुद्ध आंतरिक डेटा-गुणवत्ता जांच का वर्णन करते हैं और आधिकारिक सरकारी प्रमाणन नहीं हैं।",
     },
-    
-    // Scheme Cards
-    schemes: {
-      label: "सुझाई गई योजनाएं",
-      benefits: "मुख्य लाभ",
-      maxIncome: "अधिकतम आय: ₹",
-      copy: "कॉपी करें",
-      schemeDetailsCopied: "✓ योजना विवरण कॉपी किया गया!",
-      applyNow: "अभी आवेदन करें",
+    common: {
+      copy: "कॉपी",
+      copied: "क्लिपबोर्ड पर कॉपी हो गया",
+      close: "बंद करें",
+      loading: "लोड हो रहा है...",
     },
-    
-    // Toast/Notifications
-    notifications: {
-      copied: "कॉपी किया गया!",
-      copiedFailed: "कॉपी करने में विफल",
-      newChatStarted: "नई चैट सत्र शुरू की गई",
-    },
-    
-    // Profile Button (dynamic)
-    profilePlaceholder: "प्रोफाइल",
-    
-    // History Toast
-    languageChanged: "भाषा हिंदी में बदल गई",
-    
-    // Language
-    language: "भाषा",
-    english: "English",
-    hindi: "हिंदी",
   },
 };
 
-// Get translation by key path
 function t(key, lang = getCurrentLanguage()) {
-  const keys = key.split('.');
+  const keys = key.split(".");
   let value = TRANSLATIONS[lang];
   for (const k of keys) {
     value = value?.[k];
   }
-  return value || key;
+  if (value !== undefined) return value;
+  // fallback to English
+  let fallback = TRANSLATIONS.en;
+  for (const k of keys) {
+    fallback = fallback?.[k];
+  }
+  return fallback !== undefined ? fallback : key;
 }
 
-// Get current language from localStorage or default to English
 function getCurrentLanguage() {
-  return localStorage.getItem('appLanguage') || 'en';
+  return localStorage.getItem("appLanguage") || "en";
 }
 
-// Set language and persist to localStorage
 function setLanguage(lang) {
   if (TRANSLATIONS[lang]) {
-    localStorage.setItem('appLanguage', lang);
+    localStorage.setItem("appLanguage", lang);
     return true;
   }
   return false;
-}
-
-// Get all available languages
-function getAvailableLanguages() {
-  return Object.keys(TRANSLATIONS);
 }

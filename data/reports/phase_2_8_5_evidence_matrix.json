@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:07:40.031231+00:00",
+    "report_name": "Phase 2.8.5 Evidence & Conflict Matrix",
+    "phase": "Phase 2.8.5",
+    "auditor_role": "Senior Government Policy Auditor & Python Backend Engineer"
+  },
+  "official_source_evidence": [
+    {
+      "source_id": "SRC-PMUY-HOMEPAGE",
+      "url": "https://www.pmuy.gov.in/index.aspx",
+      "page_title": "Pradhan Mantri Ujjwala Yojana 2.0 - Official Portal Home",
+      "last_checked": "2026-11-29",
+      "effective_date_in_text": null,
+      "findings": {
+        "14_2_kg_total": 2050,
+        "14_2_kg_deposit": 1700,
+        "5_kg_total": 1300,
+        "5_kg_deposit": 950,
+        "regulator": 150,
+        "hose": 100,
+        "card": 25,
+        "installation": 75
+      },
+      "discrepancy_flag": "CURRENT_HOMEPAGE_DISPLAY_CONFLICTS_WITH_FAQ"
+    },
+    {
+      "source_id": "SRC-PMUY-FAQ",
+      "url": "https://www.pmuy.gov.in/faq.html",
+      "page_title": "Pradhan Mantri Ujjwala Yojana - Frequently Asked Questions",
+      "last_checked": "2026-11-29",
+      "effective_date_in_text": null,
+      "findings": {
+        "14_2_kg_total": 1600,
+        "14_2_kg_deposit": 1250,
+        "5_kg_total": 1150,
+        "5_kg_deposit": 800,
+        "regulator": 150,
+        "hose": 100,
+        "card": 25,
+        "installation": 75
+      },
+      "discrepancy_flag": "STATIC_FAQ_PAGE_CONFLICTS_WITH_HOMEPAGE"
+    },
+    {
+      "source_id": "SRC-MOPNG-PAGE46",
+      "url": "https://mopng.gov.in/en/page/46",
+      "page_title": "Ministry of Petroleum and Natural Gas - PMUY Norms",
+      "last_checked": "2026-11-29",
+      "effective_date_in_text": "2021-08-10",
+      "findings": {
+        "14_2_kg_total": 1600,
+        "14_2_kg_deposit": 1250,
+        "5_kg_total": 1150,
+        "5_kg_deposit": 800
+      },
+      "discrepancy_flag": "MINISTRY_LEGACY_NORMS_TABLE"
+    },
+    {
+      "source_id": "SRC-PMAY-U-GUIDELINES",
+      "url": "https://pmaymis.gov.in/PMAYMIS2_2024/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "page_title": "Operational Guidelines for PMAY-U 2.0 (MoHUA)",
+      "last_checked": "2026-11-29",
+      "effective_date_in_text": "2024-08-15",
+      "findings": {
+        "npv_discount_rate": 8.5,
+        "maximum_npv": 150000,
+        "calculation_period": 12,
+        "calculation_tranche": 800000,
+        "instalments_count": 5,
+        "release_conditions": [
+          "Active standard loan asset",
+          ">50% principal outstanding"
+        ]
+      },
+      "discrepancy_flag": "NONE_FULLY_CONSISTENT"
+    },
+    {
+      "source_id": "SRC-PMAY-U-ISS-WEB",
+      "url": "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html",
+      "page_title": "MoHUA Interest Subsidy Scheme (ISS) Portal",
+      "last_checked": "2026-11-29",
+      "effective_date_in_text": "2024-09-01",
+      "findings": {
+        "actual_subsidy_release_ceiling": 180000,
+        "max_loan_amount": 2500000,
+        "max_property_value": 3500000,
+        "interest_subvention_rate": 4.0
+      },
+      "discrepancy_flag": "NONE_FULLY_CONSISTENT"
+    }
+  ]
+}

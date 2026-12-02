@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "benchmark_name": "GovAssist AI Policy RAG & Eligibility Benchmark",
+    "version": "1.0.0",
+    "total_queries": 25,
+    "domains_covered": [
+      "Agriculture",
+      "Healthcare",
+      "Housing",
+      "Employment & Skills",
+      "Education",
+      "Women & Child Welfare",
+      "Social Security & Pensions",
+      "Financial Inclusion & MSME"
+    ],
+    "languages": ["en", "hi", "hinglish"],
+    "created_at": "2026-11-29T14:45:00Z"
+  },
+  "benchmark_queries": [
+    {
+      "id": "q01_pm_kisan_en",
+      "query": "How much financial support is provided annually under PM-KISAN?",
+      "language": "en",
+      "category": "Agriculture",
+      "expected_top_schemes": ["pm-kisan"],
+      "required_policy_assertions": ["6,000", "three", "2,000"],
+      "forbidden_hallucinations": ["6,000 monthly", "₹6,000 per month", "12,000 annually"]
+    },
+    {
+      "id": "q02_pm_kisan_hi",
+      "query": "प्रधानमंत्री किसान सम्मान निधि योजना में कितने रुपये मिलते हैं?",
+      "language": "hi",
+      "category": "Agriculture",
+      "expected_top_schemes": ["pm-kisan"],
+      "required_policy_assertions": ["6,000", "2,000"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q03_pm_kisan_hinglish",
+      "query": "kisan bhaiyon ko kheti ke liye salana kitna paisa milta hai sarkar se?",
+      "language": "hinglish",
+      "category": "Agriculture",
+      "expected_top_schemes": ["pm-kisan", "pm-fby", "kisan-credit-card"],
+      "required_policy_assertions": [],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q04_pmay_u_2_0_subsidy_rate",
+      "query": "What is the interest subsidy rate and maximum subsidy under PMAY-U 2.0 Interest Subsidy Scheme?",
+      "language": "en",
+      "category": "Housing",
+      "expected_top_schemes": ["pm-awas-yojana"],
+      "required_policy_assertions": ["4.0%", "8 Lakh", "1.80 Lakh", "5 annual instalments"],
+      "forbidden_hallucinations": ["lump sum", "4% on the full 25 lakh", "npv of 1.8"]
+    },
+    {
+      "id": "q05_pmay_u_2_0_tenure_npv",
+      "query": "Explain the calculation tenure and NPV discount rate for PMAY-U 2.0 home loan subsidy.",
+      "language": "en",
+      "category": "Housing",
+      "expected_top_schemes": ["pm-awas-yojana"],
+      "required_policy_assertions": ["12 years", "1.50 Lakh", "8.5%"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q06_pmay_g_assistance",
+      "query": "What is the unit assistance provided for rural house construction under PMAY-G?",
+      "language": "en",
+      "category": "Housing",
+      "expected_top_schemes": ["pmay-g", "pmay-gramin"],
+      "required_policy_assertions": ["1,20,000", "1,30,000"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q07_pmuy_connection_cost",
+      "query": "Do BPL women need to pay any deposit for an LPG connection under PM Ujjwala Yojana?",
+      "language": "en",
+      "category": "Social Welfare",
+      "expected_top_schemes": ["pm-ujjwala-yojana"],
+      "required_policy_assertions": ["deposit-free", "₹0", "UNRESOLVED_OFFICIAL_SOURCE_DISCREPANCY"],
+      "forbidden_hallucinations": ["beneficiary pays ₹1,600", "beneficiary must pay 2,050", "caused by omc"]
+    },
+    {
+      "id": "q08_pmuy_refill_subsidy",
+      "query": "How much subsidy is given on LPG cylinder refills under PMUY?",
+      "language": "en",
+      "category": "Social Welfare",
+      "expected_top_schemes": ["pm-ujjwala-yojana"],
+      "required_policy_assertions": ["300", "12 refills"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q09_pmjay_health_cover",
+      "query": "What is the annual health cover provided per family under Ayushman Bharat PM-JAY?",
+      "language": "en",
+      "category": "Healthcare",
+      "expected_top_schemes": ["ayushman-bharat", "pmjay"],
+      "required_policy_assertions": ["5 Lakh", "secondary", "tertiary"],
+      "forbidden_hallucinations": ["10 Lakh", "outpatient only"]
+    },
+    {
+      "id": "q10_pmjay_hi",
+      "query": "आयुष्मान भारत योजना के तहत अस्पताल में कितने लाख तक का मुफ्त इलाज मिलता है?",
+      "language": "hi",
+      "category": "Healthcare",
+      "expected_top_schemes": ["ayushman-bharat", "pmjay"],
+      "required_policy_assertions": ["5 लाख"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q11_atal_pension_yojana",
+      "query": "What is the minimum and maximum pension under Atal Pension Yojana and what are the entry ages?",
+      "language": "en",
+      "category": "Social Security",
+      "expected_top_schemes": ["atal-pension-yojana"],
+      "required_policy_assertions": ["1,000", "5,000", "18", "40"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q12_pm_surya_ghar",
+      "query": "How much subsidy is available for 3 kW rooftop solar under PM Surya Ghar Muft Bijli Yojana?",
+      "language": "en",
+      "category": "Renewable Energy",
+      "expected_top_schemes": ["pm-surya-ghar"],
+      "required_policy_assertions": ["78,000", "300 units"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q13_pm_vishwakarma",
+      "query": "What benefits do traditional artisans get under PM Vishwakarma scheme?",
+      "language": "en",
+      "category": "MSME",
+      "expected_top_schemes": ["pm-vishwakarma"],
+      "required_policy_assertions": ["15,000", "toolkit", "5%"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q14_pm_vidyalaxmi",
+      "query": "What is the education loan limit and interest subvention under PM Vidyalaxmi Scheme?",
+      "language": "en",
+      "category": "Education",
+      "expected_top_schemes": ["pm-vidyalaxmi"],
+      "required_policy_assertions": ["7.5 lakh", "3%"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q15_mgnrega_wage",
+      "query": "How many days of guaranteed wage employment are provided under MGNREGA?",
+      "language": "en",
+      "category": "Employment",
+      "expected_top_schemes": ["nrega"],
+      "required_policy_assertions": ["100 days", "unskilled"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q16_pm_svanidhi",
+      "query": "What is the initial working capital loan provided to street vendors under PM SVANidhi?",
+      "language": "en",
+      "category": "Financial Inclusion",
+      "expected_top_schemes": ["pm-svanidhi"],
+      "required_policy_assertions": ["10,000", "7%"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q17_pmjjby_pmsby_premiums",
+      "query": "What are the revised annual premiums for PMJJBY life insurance and PMSBY accidental insurance?",
+      "language": "en",
+      "category": "Insurance",
+      "expected_top_schemes": ["pmjjby", "pmsby"],
+      "required_policy_assertions": ["436", "20", "2 Lakh"],
+      "forbidden_hallucinations": ["330", "12"]
+    },
+    {
+      "id": "q18_karnataka_gruha_lakshmi",
+      "query": "What is the monthly assistance given to women heads of family under Karnataka Gruha Lakshmi Scheme?",
+      "language": "en",
+      "category": "Women & Child",
+      "expected_top_schemes": ["karnataka-gruha-lakshmi"],
+      "required_policy_assertions": ["2,000", "Karnataka"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q19_maharashtra_ladki_bahin",
+      "query": "How much financial support is provided monthly under Maharashtra Majhi Ladki Bahin Yojana?",
+      "language": "en",
+      "category": "Women & Child",
+      "expected_top_schemes": ["maharashtra-ladki-bahin", "maharashtra-majhi-ladki-bahin"],
+      "required_policy_assertions": ["1,500", "Maharashtra"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q20_up_kanya_sumangala",
+      "query": "What is the revised total assistance for girl children under UP Kanya Sumangala Yojana?",
+      "language": "en",
+      "category": "Women & Child",
+      "expected_top_schemes": ["up-kanya-sumangala"],
+      "required_policy_assertions": ["25,000", "six instalments"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q21_quarantined_punjab_ashirwad",
+      "query": "Tell me about Punjab Ashirwad Scheme and its income condition.",
+      "language": "en",
+      "category": "Social Welfare",
+      "expected_top_schemes": ["punjab-ashirwad-scheme"],
+      "required_policy_assertions": ["51,000", "32,790"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q22_tele_law_legal_aid",
+      "query": "How can marginalized citizens access free pre-litigation legal advice under Tele-Law?",
+      "language": "en",
+      "category": "Legal Aid",
+      "expected_top_schemes": ["tele-law-scheme", "tele-law"],
+      "required_policy_assertions": ["Common Service Centre", "free"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q23_pm_janman_pvtg",
+      "query": "What is PM-JANMAN and which tribal groups does it focus on?",
+      "language": "en",
+      "category": "Tribal Welfare",
+      "expected_top_schemes": ["pm-janman"],
+      "required_policy_assertions": ["Particularly Vulnerable Tribal Groups", "PVTG"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q24_mssc_women_savings",
+      "query": "What is the interest rate and maximum deposit under Mahila Samman Savings Certificate?",
+      "language": "en",
+      "category": "Financial Inclusion",
+      "expected_top_schemes": ["mahila-samman-certificate", "mssc"],
+      "required_policy_assertions": ["7.5%", "2 Lakh", "2 years"],
+      "forbidden_hallucinations": []
+    },
+    {
+      "id": "q25_scss_senior_citizens",
+      "query": "What is the maximum investment limit under Senior Citizen Savings Scheme (SCSS)?",
+      "language": "en",
+      "category": "Senior Citizens",
+      "expected_top_schemes": ["senior-citizen-savings", "scss"],
+      "required_policy_assertions": ["30 Lakh", "60 years"],
+      "forbidden_hallucinations": ["15 Lakh"]
+    }
+  ]
+}

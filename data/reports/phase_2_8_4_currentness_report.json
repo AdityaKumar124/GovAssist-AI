@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:01:50.838103+00:00",
+    "report_name": "Phase 2.8.4 Policy Currentness & Verification Report",
+    "phase": "Phase 2.8.4",
+    "auditor_role": "Senior Government Policy Auditor & Python Backend Engineer"
+  },
+  "pmuy_subsidy_currentness_evaluation": {
+    "evaluation_date": "2026-11-29",
+    "search_methodology": {
+      "sources_searched": [
+        "https://www.pmuy.gov.in/",
+        "https://www.pmuy.gov.in/faq.html",
+        "https://mopng.gov.in/en/page/46",
+        "https://pib.gov.in (Press Information Bureau Cabinet Archive)",
+        "Gazette of India (Extraordinary Gazette notifications)",
+        "Parliament of India (Rajya Sabha & Lok Sabha Question Archives)"
+      ],
+      "search_queries_executed": [
+        "site:pib.gov.in \"Ujjwala\" \"subsidy\" \"2026\" Cabinet",
+        "site:mopng.gov.in PMUY targeted subsidy extension 2026-27",
+        "site:pmuy.gov.in ₹300 subsidy continuation",
+        "Rajya Sabha unstarred questions Ministry of Petroleum LPG subsidy 2026"
+      ],
+      "official_documents_identified": [
+        {
+          "document": "Cabinet Committee on Economic Affairs (CCEA) Decision",
+          "date": "2024-03-07",
+          "relevance": "Sanctioned ₹300 per 14.2 kg cylinder for up to 12 refills for FY 2024-25"
+        },
+        {
+          "document": "Union Cabinet Press Release (PIB PRID 2154132)",
+          "date": "2025-08-08",
+          "relevance": "Sanctioned ₹300 per 14.2 kg cylinder for up to 9 refills for FY 2025-26"
+        },
+        {
+          "document": "Rajya Sabha Unstarred Question # 942",
+          "date": "2025-12-08",
+          "relevance": "Parliamentary confirmation of 9-refill cap for FY 2025-26"
+        },
+        {
+          "document": "Rajya Sabha Unstarred Question # 3491",
+          "date": "2026-03-23",
+          "relevance": "Ministry confirmation of FY 2025-26 subsidy disbursements"
+        }
+      ],
+      "post_march_2026_extension_documents_found": 0
+    },
+    "financial_year_records": {
+      "fy_2024_25": {
+        "subsidy_amount_inr": 300,
+        "unit": "per 14.2 kg cylinder",
+        "refill_limit": 12,
+        "effective_from": "2024-04-01",
+        "effective_until": "2025-03-31",
+        "verification_status": "VERIFIED_EXPIRED_HISTORICAL_POLICY"
+      },
+      "fy_2025_26": {
+        "subsidy_amount_inr": 300,
+        "unit": "per 14.2 kg cylinder",
+        "refill_limit": 9,
+        "effective_from": "2025-04-01",
+        "effective_until": "2026-03-31",
+        "verification_status": "VERIFIED_EXPIRED_HISTORICAL_POLICY"
+      },
+      "fy_2026_27": {
+        "subsidy_amount_inr": null,
+        "unit": "per 14.2 kg cylinder",
+        "refill_limit": null,
+        "effective_from": "2026-04-01",
+        "effective_until": "2027-03-31",
+        "verification_status": "CURRENTNESS_UNCONFIRMED"
+      }
+    },
+    "methodological_caveat": "Failure to find an official extension in open gazettes/PIB is NOT proof that no extension exists. Government decisions on consumer subsidies may be in inter-ministerial circulation, promulgated via internal OMC directives, or awaiting post-facto Cabinet ratification. Therefore, the benefit is classified as CURRENTNESS_UNCONFIRMED rather than definitively terminated.",
+    "remaining_uncertainty": "Whether OMCs continue crediting ₹300 per cylinder on an ad-hoc or interim basis pending formal budgetary notification for FY 2026-27 remains unverified without field distributor transaction logs or direct MoPNG written confirmation."
+  },
+  "unresolved_policy_questions_requiring_manual_verification": [
+    {
+      "issue_id": "ISSUE-PMAY-U-01",
+      "scheme": "PMAY-U 2.0",
+      "question": "Does MoHUA mandate equal disbursement across the 5 annual instalments (i.e. strictly 20% of calculated NPV per annum), or does the annual payout scale dynamically with actual interest charged by the Primary Lending Institution (PLI)?",
+      "current_handling": "Recorded as 5 annual instalments subject to active loan and >50% principal outstanding conditions, removing the universal flat ₹36,000 assumption.",
+      "action_needed": "Manual verification against Central Nodal Agency (NHB/HUDCO/SBI) standard operating procedures."
+    },
+    {
+      "issue_id": "ISSUE-PMUY-01",
+      "scheme": "PMUY",
+      "question": "What is the currently sanctioned budgetary reimbursement paid by the Central Government to OMCs per connection: the legacy ₹1,600 statutory schedule, or an enhanced reimbursement reflecting updated cylinder security deposit tariffs (₹2,050 to ₹2,200)?",
+      "current_handling": "Preserved ₹1,600 as historical statutory baseline, quarantined from universal application, and recorded prevailing market tariff variation range.",
+      "action_needed": "Manual policy confirmation with MoPNG Marketing Division."
+    },
+    {
+      "issue_id": "ISSUE-PMUY-02",
+      "scheme": "PMUY",
+      "question": "Has a Cabinet note or inter-ministerial sanction been circulated for FY 2026-27 LPG targeted refill subsidies, or has the subsidy scheme transitioned into general budgetary support?",
+      "current_handling": "Classified as CURRENTNESS_UNCONFIRMED without making negative assertions.",
+      "action_needed": "Direct verification with MoPNG Budget Section or OMC LPG Headquarters."
+    }
+  ]
+}

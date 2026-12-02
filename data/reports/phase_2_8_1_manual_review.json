@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-28T14:15:58.181576+00:00",
+    "report_name": "Phase 2.8.1 Manual Review Queue & Evidence Remediation Register",
+    "total_schemes_flagged": 10,
+    "high_risk_count": 2,
+    "medium_risk_count": 8,
+    "low_risk_count": 0
+  },
+  "review_queue": [
+    {
+      "scheme_id": "pmay-gramin",
+      "scheme_name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "risk_level": "High",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "PMAY-G Framework for Implementation & MoRD Notifications",
+      "application_url": "https://pmayg.nic.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "stand-up-india",
+      "scheme_name": "Stand-Up India Scheme",
+      "risk_level": "High",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (None). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "DFS Stand-Up India Scheme Guidelines (Extended up to 2025)",
+      "application_url": "https://www.standupmitra.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "pm-poshan",
+      "scheme_name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmposhan.education.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] ). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "PM POSHAN Scheme Guidelines & National Food Security Act, 2013 (Section 5(1)(b))",
+      "application_url": "https://pmposhan.education.gov.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+      "application_url": "https://nsap.nic.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+      "application_url": "https://nsap.nic.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+      "application_url": "https://nsap.nic.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "kisan-credit-card",
+      "scheme_name": "Kisan Credit Card (KCC) Scheme",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "RBI Master Circular on KCC & Modified Interest Subvention Scheme (MISS) Guidelines",
+      "application_url": "https://www.myscheme.gov.in/schemes/kcc",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "pm-kmy",
+      "scheme_name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkmy.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate v). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "PM-KMY Scheme Guidelines & Gazette Notification dated 10/09/2019",
+      "application_url": "https://maandhan.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "pmmvy",
+      "scheme_name": "PMMVY (Pradhan Mantri Matru Vandana Yojana)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "Mission Shakti - PMMVY Revised Guidelines (Effective 01/04/2022)",
+      "application_url": "https://pmmvy.wcd.gov.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    },
+    {
+      "scheme_id": "e-nam",
+      "scheme_name": "e-NAM (National Agriculture Market)",
+      "risk_level": "Medium",
+      "classification": "MANUAL_REVIEW_REQUIRED",
+      "reason_for_flag": "Missing local HTML evidence snapshot in data/raw/evidence/. Phase 2.6 probe encountered error: Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.enam.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificat). Policy verified from statutory guidelines, but live portal re-validation is mandatory.",
+      "authority": "e-NAM Operational Guidelines & SFAC Directives",
+      "application_url": "https://www.enam.gov.in",
+      "remediation_action": "Re-probe with updated operational domain or SSL bypass and store verified HTML snapshot."
+    }
+  ],
+  "operational_nuances_queue": [
+    {
+      "scheme_id": "nsap-ignops",
+      "nuance": "Central pension contribution is ₹200/₹500. State top-ups vary from ₹500 to ₹2,500/month. BPL lists are state-maintained."
+    },
+    {
+      "scheme_id": "pmay-gramin",
+      "nuance": "Beneficiary prioritization from Awaas+ list requires Gram Sabha resolution; homestead land provided by state revenue authorities."
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "nuance": "PMAY-U 2.0 requires State/UT tripartite MoUs and PLI registration for interest subsidy disbursement."
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "nuance": "Overdraft facility up to ₹10,000 requires satisfactory account operation for 6 months, granted at bank branch discretion."
+    }
+  ]
+}

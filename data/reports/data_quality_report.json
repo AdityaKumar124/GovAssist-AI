@@ -1,0 +1,749 @@
+{
+  "timestamp": "2026-11-27T18:09:09.283642",
+  "input_file": "data\\processed\\schemes_standardized.json",
+  "output_file": "data\\processed\\schemes_standardized.json",
+  "summary": {
+    "total_input": 115,
+    "valid_records": 115,
+    "rejected_records": 0,
+    "review_needed_records": 11,
+    "duplicate_records": 14
+  },
+  "metrics": {
+    "overall_quality_score": 89.14,
+    "scheme_scores": [
+      95.0,
+      87.0,
+      87.0,
+      100.0,
+      95.0,
+      100.0,
+      87.0,
+      88.0,
+      95.0,
+      75.0,
+      88.0,
+      93.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      88.0,
+      80.0,
+      87.0,
+      80.0,
+      87.0,
+      80.0,
+      85.0,
+      87.0,
+      95.0,
+      95.0,
+      80.0,
+      87.0,
+      88.0,
+      83.0,
+      88.0,
+      85.0,
+      85.0,
+      85.0,
+      80.0,
+      88.0,
+      88.0,
+      88.0,
+      93.0,
+      88.0,
+      88.0,
+      83.0,
+      100.0,
+      100.0,
+      100.0,
+      93.0,
+      95.0,
+      100.0,
+      87.0,
+      80.0,
+      95.0,
+      100.0,
+      100.0,
+      87.0,
+      85.0,
+      95.0,
+      88.0,
+      93.0,
+      80.0,
+      87.0,
+      92.0,
+      87.0,
+      95.0,
+      93.0,
+      100.0,
+      93.0,
+      87.0,
+      80.0,
+      100.0,
+      92.0,
+      93.0,
+      100.0,
+      85.0,
+      80.0,
+      88.0,
+      95.0,
+      95.0,
+      87.0,
+      80.0,
+      80.0,
+      93.0,
+      93.0,
+      88.0,
+      87.0,
+      87.0,
+      88.0,
+      95.0,
+      95.0,
+      92.0,
+      95.0,
+      88.0,
+      88.0,
+      80.0,
+      88.0,
+      88.0,
+      88.0,
+      75.0,
+      82.0,
+      93.0,
+      88.0,
+      93.0,
+      80.0,
+      88.0,
+      88.0,
+      93.0,
+      93.0,
+      100.0,
+      88.0,
+      75.0,
+      100.0,
+      80.0
+    ],
+    "field_availability": {
+      "has_id": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_name": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_category": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_description": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_benefits": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_eligibility": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_min_age": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_max_age": {
+        "count": 40,
+        "percentage": 34.8
+      },
+      "has_max_income": {
+        "count": 46,
+        "percentage": 40.0
+      },
+      "has_occupations": {
+        "count": 73,
+        "percentage": 63.5
+      },
+      "has_url": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_official_gov_domain": {
+        "count": 104,
+        "percentage": 90.4
+      },
+      "has_documents": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "has_keywords": {
+        "count": 115,
+        "percentage": 100.0
+      },
+      "is_central": {
+        "count": 73,
+        "percentage": 63.5
+      },
+      "is_state": {
+        "count": 42,
+        "percentage": 36.5
+      }
+    }
+  },
+  "review_items": [
+    {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "warnings": [
+        "Application URL 'https://www.cmchistn.com' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "tamil-nadu-health-insurance",
+        "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+        "description": "Provides health insurance coverage to families in Tamil Nadu. Covers hospitalization expenses up to Rs. 4 lakh per family per year.",
+        "category": "health",
+        "eligibility": {
+          "minAge": 0,
+          "occupations": []
+        },
+        "benefits": "Health insurance coverage up to Rs. 4 lakh per family per year.",
+        "applicationUrl": "https://www.cmchistn.com",
+        "documents": [
+          "Ration Card",
+          "Aadhaar Card",
+          "Bank account details"
+        ],
+        "keywords": [
+          "medical",
+          "insurance",
+          "hospital",
+          "health",
+          "tamil nadu"
+        ],
+        "state": "tamil nadu",
+        "level": "state"
+      }
+    },
+    {
+      "id": "pm-kmy",
+      "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "warnings": [
+        "Application URL 'https://maandhan.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "pm-kmy",
+        "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+        "description": "Voluntary and contributory old-age pension scheme for Small and Marginal Farmers (SMF) to provide social security and dignity in their senior years.",
+        "category": "agriculture",
+        "eligibility": {
+          "minAge": 18,
+          "maxAge": 40,
+          "occupations": [
+            "small farmer",
+            "farmer",
+            "marginal farmer"
+          ],
+          "gender": "any"
+        },
+        "benefits": "Assured monthly pension of Rs. 3,000 upon reaching 60 years of age, with equal matching contribution deposited by the Central Government into the pension fund.",
+        "applicationUrl": "https://maandhan.in",
+        "documents": [
+          "Savings Bank Account / Jan Dhan Account",
+          "Land Ownership Record",
+          "Aadhaar Card"
+        ],
+        "keywords": [
+          "pension",
+          "maan dhan",
+          "kmy",
+          "social security",
+          "retirement",
+          "farmer pension",
+          "rural"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "stand-up-india",
+      "name": "Stand-Up India Scheme",
+      "warnings": [
+        "Application URL 'https://www.standupmitra.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "stand-up-india",
+        "name": "Stand-Up India Scheme",
+        "description": "Credit facilitation programme encouraging entrepreneurship among Women and Scheduled Caste (SC) & Scheduled Tribe (ST) communities for greenfield non-farm ventures.",
+        "category": "finance",
+        "eligibility": {
+          "minAge": 18,
+          "occupations": [
+            "entrepreneur",
+            "women entrepreneur",
+            "sc/st"
+          ],
+          "gender": "any"
+        },
+        "benefits": "Composite loans between Rs. 10 lakh and Rs. 1 crore (covering term loan and working capital) to set up manufacturing, service, agri-allied, or trading ventures.",
+        "applicationUrl": "https://www.standupmitra.in",
+        "documents": [
+          "Caste Certificate (for SC/ST)",
+          "Project Report / Business Proposal",
+          "Aadhaar Card",
+          "KYC Details"
+        ],
+        "keywords": [
+          "sc st entrepreneur",
+          "commercial loan",
+          "women business loan",
+          "standup india",
+          "startup grant"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "atal-pension-yojana",
+      "name": "Atal Pension Yojana (APY)",
+      "warnings": [
+        "Application URL 'https://www.npscra.nsdl.co.in/scheme-details.php' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "atal-pension-yojana",
+        "name": "Atal Pension Yojana (APY)",
+        "description": "Government-backed guaranteed pension scheme focused on unorganized sector workers to provide financial dignity and independence during old age.",
+        "category": "finance",
+        "eligibility": {
+          "minAge": 18,
+          "maxAge": 40,
+          "occupations": [
+            "driver",
+            "laborer",
+            "unorganized worker",
+            "daily wager",
+            "maid",
+            "self employed"
+          ],
+          "gender": "any"
+        },
+        "benefits": "Guaranteed monthly pension of Rs. 1,000, Rs. 2,000, Rs. 3,000, Rs. 4,000, or Rs. 5,000 after 60 years of age, depending on subscriber contribution schedule.",
+        "applicationUrl": "https://www.npscra.nsdl.co.in/scheme-details.php",
+        "documents": [
+          "Mobile Number",
+          "Active Savings Bank Account",
+          "Aadhaar Card"
+        ],
+        "keywords": [
+          "pension",
+          "atal pension",
+          "unorganized worker",
+          "apy",
+          "social security",
+          "retirement",
+          "monthly income"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "pmkvy",
+      "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+      "warnings": [
+        "Application URL 'https://www.pmkvyofficial.org' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "pmkvy",
+        "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+        "description": "Skill certification initiative enabling youth to undergo industry-relevant short-term training and Recognition of Prior Learning (RPL) to secure better livelihoods.",
+        "category": "skills_and_training",
+        "eligibility": {
+          "minAge": 15,
+          "maxAge": 45,
+          "occupations": [
+            "job seeker",
+            "student",
+            "unemployed",
+            "school dropout"
+          ],
+          "gender": "any"
+        },
+        "benefits": "100% free technical and soft-skill training across 300+ sectors, government-recognized NSQF certificate, monetary incentive upon completion, and placement assistance.",
+        "applicationUrl": "https://www.pmkvyofficial.org",
+        "documents": [
+          "Educational Marksheet",
+          "Aadhaar Card",
+          "Bank Account Details"
+        ],
+        "keywords": [
+          "job training",
+          "certificate",
+          "placement",
+          "kaushal",
+          "skill training",
+          "pmkvy",
+          "vocational course"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "cgtmse-msme-credit",
+      "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "warnings": [
+        "Application URL 'https://www.cgtmse.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "cgtmse-msme-credit",
+        "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+        "description": "Enables micro and small enterprises to access collateral-free debt credit from commercial banks and financial institutions.",
+        "category": "finance",
+        "eligibility": {
+          "minAge": 18,
+          "occupations": [
+            "msme entrepreneur",
+            "manufacturer",
+            "service provider"
+          ],
+          "gender": "any"
+        },
+        "benefits": "Credit guarantee coverage up to 85% for micro loans up to Rs. 5 lakh (and up to 75-80% for credit facilities up to Rs. 5 crore) without needing third-party collateral.",
+        "applicationUrl": "https://www.cgtmse.in",
+        "documents": [
+          "Project Report",
+          "Financial Statements / IT Returns",
+          "Udyam Registration Certificate"
+        ],
+        "keywords": [
+          "business expansion",
+          "collateral free credit",
+          "credit guarantee",
+          "cgtmse",
+          "msme loan"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "pm-vidyalaxmi",
+      "name": "PM Vidyalaxmi Scheme",
+      "warnings": [
+        "Application URL 'https://www.vidyalakshmi.co.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "pm-vidyalaxmi",
+        "name": "PM Vidyalaxmi Scheme",
+        "description": "Central initiative providing collateral-free, guarantor-free education loans to meritorious students securing admission to top higher education institutions in India.",
+        "category": "education",
+        "eligibility": {
+          "minAge": 17,
+          "maxAge": 30,
+          "maxIncome": 800000,
+          "occupations": [
+            "student"
+          ],
+          "gender": "any"
+        },
+        "benefits": "Collateral-free, guarantor-free education loans covering full tuition fees, with 3% interest subvention during moratorium for families with annual income up to Rs. 8 lakh.",
+        "applicationUrl": "https://www.vidyalakshmi.co.in",
+        "documents": [
+          "Income Certificate",
+          "Admission Offer Letter from Top 860 NIRF Institute",
+          "10th & 12th Mark Sheets",
+          "Aadhaar Card"
+        ],
+        "keywords": [
+          "interest subsidy",
+          "education loan",
+          "higher studies",
+          "vidyalaxmi",
+          "college loan",
+          "nirf institute"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "tele-law-scheme",
+      "name": "Tele-Law Scheme (Reaching the Unreached)",
+      "warnings": [
+        "Application URL 'https://www.tele-law.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "tele-law-scheme",
+        "name": "Tele-Law Scheme (Reaching the Unreached)",
+        "description": "Ministry of Law and Justice digital justice initiative providing pre-litigation legal advice to marginalized citizens through video-conferencing at Common Service Centers (CSCs).",
+        "category": "social_welfare",
+        "eligibility": {
+          "minAge": 18,
+          "occupations": [],
+          "gender": "any"
+        },
+        "benefits": "Free legal advice and consultations from panel lawyers for women, children, SC/ST, victims of disasters, industrial workers, and low-income citizens via village CSCs.",
+        "applicationUrl": "https://www.tele-law.in",
+        "documents": [
+          "Aadhaar Card",
+          "CSC Registration Slip"
+        ],
+        "keywords": [
+          "legal aid",
+          "tele law",
+          "free lawyer",
+          "legal consultation",
+          "csc legal advice",
+          "justice"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "nyaya-bandhu",
+      "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "warnings": [
+        "Application URL 'https://probono-doj.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "nyaya-bandhu",
+        "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+        "description": "Connects marginalized individuals with practicing advocates willing to offer pro bono legal counsel, documentation, and court representation.",
+        "category": "social_welfare",
+        "eligibility": {
+          "minAge": 18,
+          "maxIncome": 100000,
+          "occupations": [],
+          "gender": "any"
+        },
+        "benefits": "Free legal representation in district courts and High Courts by volunteer advocates registered under the Department of Justice initiative.",
+        "applicationUrl": "https://probono-doj.in",
+        "documents": [
+          "Aadhaar Card",
+          "Income Certificate / BPL Card",
+          "Legal Dispute Documents"
+        ],
+        "keywords": [
+          "pro bono",
+          "nyaya bandhu",
+          "free advocate",
+          "court representation",
+          "legal justice"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "pmgdisha",
+      "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "warnings": [
+        "Application URL 'https://www.pmgdisha.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "pmgdisha",
+        "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+        "description": "Empowers rural citizens by imparting digital literacy training, teaching them to operate computers, tablets, smartphones, browse the internet, and conduct digital cashless payments.",
+        "category": "skills_and_training",
+        "eligibility": {
+          "minAge": 14,
+          "maxAge": 60,
+          "occupations": [
+            "digitally illiterate rural citizen"
+          ],
+          "gender": "any"
+        },
+        "benefits": "20 hours of free digital literacy training and government certification upon passing the online exam at local Common Service Centers.",
+        "applicationUrl": "https://www.pmgdisha.in",
+        "documents": [
+          "Aadhaar Card",
+          "Self-declaration of digital illiteracy"
+        ],
+        "keywords": [
+          "digital literacy",
+          "pmgdisha",
+          "computer training",
+          "rural smartphone learning",
+          "upi training"
+        ],
+        "level": "central"
+      }
+    },
+    {
+      "id": "himachal-himcare",
+      "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "warnings": [
+        "Application URL 'https://www.hpsbys.in' is not hosted on an official .gov.in / .nic.in domain"
+      ],
+      "scheme": {
+        "id": "himachal-himcare",
+        "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+        "description": "State health assurance scheme providing cashless hospital treatment to families in Himachal Pradesh not covered under Ayushman Bharat PM-JAY.",
+        "category": "health",
+        "eligibility": {
+          "minAge": 0,
+          "occupations": [],
+          "gender": "any"
+        },
+        "benefits": "Cashless inpatient hospital cover of up to Rs. 5 lakh per family per year for up to 5 family members on a family floater basis across empaneled hospitals.",
+        "applicationUrl": "https://www.hpsbys.in",
+        "documents": [
+          "Aadhaar Card",
+          "Ration Card",
+          "Himachal Bonafide Certificate"
+        ],
+        "keywords": [
+          "himachal",
+          "himcare",
+          "health card",
+          "5 lakh cover",
+          "cashless hospitalization"
+        ],
+        "state": "himachal pradesh",
+        "level": "state"
+      }
+    }
+  ],
+  "duplicates": [
+    {
+      "type": "fuzzy_name_match",
+      "id": "pm-kmy",
+      "similarity": 0.889,
+      "primary_index": 3,
+      "primary_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "duplicate_index": 12,
+      "duplicate_name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "reason": "High name similarity (88.9%) with 'PMMY (Pradhan Mantri MUDRA Yojana)'"
+    },
+    {
+      "type": "fuzzy_name_match",
+      "id": "pm-matsya-sampada",
+      "similarity": 0.889,
+      "primary_index": 3,
+      "primary_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "duplicate_index": 17,
+      "duplicate_name": "PMMSY (Pradhan Mantri Matsya Sampada Yojana)",
+      "reason": "High name similarity (88.9%) with 'PMMY (Pradhan Mantri MUDRA Yojana)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "mission-indradhanush",
+      "primary_index": 22,
+      "primary_name": "Janani Suraksha Yojana (JSY)",
+      "duplicate_index": 26,
+      "duplicate_name": "Intensified Mission Indradhanush (IMI)",
+      "url": "https://nhm.gov.in",
+      "reason": "Shares identical application URL with 'Janani Suraksha Yojana (JSY)'"
+    },
+    {
+      "type": "fuzzy_name_match",
+      "id": "pmay-gramin",
+      "similarity": 0.889,
+      "primary_index": 2,
+      "primary_name": "PMAY (Pradhan Mantri Awas Yojana)",
+      "duplicate_index": 28,
+      "duplicate_name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "reason": "High name similarity (88.9%) with 'PMAY (Pradhan Mantri Awas Yojana)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "pmsby",
+      "primary_index": 35,
+      "primary_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "duplicate_index": 36,
+      "duplicate_name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "url": "https://www.jansuraksha.gov.in",
+      "reason": "Shares identical application URL with 'Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "mahila-samman-certificate",
+      "primary_index": 37,
+      "primary_name": "Sukanya Samriddhi Yojana (SSY)",
+      "duplicate_index": 38,
+      "duplicate_name": "Mahila Samman Savings Certificate (MSSC)",
+      "url": "https://www.indiapost.gov.in",
+      "reason": "Shares identical application URL with 'Sukanya Samriddhi Yojana (SSY)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "senior-citizen-savings",
+      "primary_index": 37,
+      "primary_name": "Sukanya Samriddhi Yojana (SSY)",
+      "duplicate_index": 39,
+      "duplicate_name": "Senior Citizens Savings Scheme (SCSS)",
+      "url": "https://www.indiapost.gov.in",
+      "reason": "Shares identical application URL with 'Sukanya Samriddhi Yojana (SSY)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "post-matric-sc",
+      "primary_index": 5,
+      "primary_name": "PM Scholarship Scheme",
+      "duplicate_index": 46,
+      "duplicate_name": "Post-Matric Scholarship for SC Students",
+      "url": "https://scholarships.gov.in",
+      "reason": "Shares identical application URL with 'PM Scholarship Scheme'"
+    },
+    {
+      "type": "fuzzy_name_match",
+      "id": "post-matric-st",
+      "similarity": 0.971,
+      "primary_index": 46,
+      "primary_name": "Post-Matric Scholarship for SC Students",
+      "duplicate_index": 47,
+      "duplicate_name": "Post-Matric Scholarship for ST Students",
+      "reason": "High name similarity (97.1%) with 'Post-Matric Scholarship for SC Students'"
+    },
+    {
+      "type": "shared_url",
+      "id": "post-matric-st",
+      "primary_index": 5,
+      "primary_name": "PM Scholarship Scheme",
+      "duplicate_index": 47,
+      "duplicate_name": "Post-Matric Scholarship for ST Students",
+      "url": "https://scholarships.gov.in",
+      "reason": "Shares identical application URL with 'PM Scholarship Scheme'"
+    },
+    {
+      "type": "shared_url",
+      "id": "nmms-scholarship",
+      "primary_index": 5,
+      "primary_name": "PM Scholarship Scheme",
+      "duplicate_index": 48,
+      "duplicate_name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+      "url": "https://scholarships.gov.in",
+      "reason": "Shares identical application URL with 'PM Scholarship Scheme'"
+    },
+    {
+      "type": "shared_url",
+      "id": "nsap-ignwps",
+      "primary_index": 54,
+      "primary_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "duplicate_index": 55,
+      "duplicate_name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "url": "https://nsap.nic.in",
+      "reason": "Shares identical application URL with 'Indira Gandhi National Old Age Pension Scheme (IGNOAPS)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "nsap-igndps",
+      "primary_index": 54,
+      "primary_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "duplicate_index": 56,
+      "duplicate_name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "url": "https://nsap.nic.in",
+      "reason": "Shares identical application URL with 'Indira Gandhi National Old Age Pension Scheme (IGNOAPS)'"
+    },
+    {
+      "type": "shared_url",
+      "id": "karnataka-yuva-nidhi",
+      "primary_index": 60,
+      "primary_name": "Karnataka Gruha Lakshmi Scheme",
+      "duplicate_index": 61,
+      "duplicate_name": "Karnataka Yuva Nidhi Scheme",
+      "url": "https://sevasindhu.karnataka.gov.in",
+      "reason": "Shares identical application URL with 'Karnataka Gruha Lakshmi Scheme'"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "summary_metadata": {
+    "timestamp": "2026-11-27T14:23:03.340731+00:00",
+    "phase": "Phase 2.7 Pilot Fact Verification",
+    "role": "Senior Data Engineer, Government Policy Research Specialist & Python Backend Architect",
+    "target_dataset": "data\\processed\\schemes_standardized.json",
+    "pilot_scope": "5 Key Representative Schemes (PM-KISAN, PMMY, PM-JAY, SSY, MKSY)"
+  },
+  "metrics": {
+    "total_schemes_in_pilot": 5,
+    "total_claims_evaluated": 70,
+    "verified_claims": 58,
+    "partially_verified_claims": 4,
+    "contradicted_claims": 3,
+    "outdated_claims": 2,
+    "unverified_claims": 3,
+    "manual_review_needed": 8
+  },
+  "key_audit_discoveries": [
+    "Contradiction: PM-KISAN dataset asserted maxIncome: 200000; official guidelines confirm NO flat income ceiling exists.",
+    "Contradiction: PM-JAY dataset asserted maxIncome: 250000; official guidelines confirm entitlement is based on SECC 2011 deprivation and universal coverage for senior citizens 70+.",
+    "Contradiction: PMMY dataset asserted maxIncome: 1000000; official PMMY guidelines have zero personal income ceiling.",
+    "Outdated Claim: PMMY dataset asserted max loan ₹10 Lakh; Union Budget 2024 enhanced ceiling to ₹20 Lakh under Tarun Plus.",
+    "Verified Enhanced Scheme: UP Kanya Sumangala ₹25,000 grant and ₹3.00 Lakh income ceiling matches latest state gazette."
+  ],
+  "sources_used": [
+    {
+      "scheme_id": "pm-kisan",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985392",
+      "authority": "Press Information Bureau, Ministry of Agriculture & Farmers Welfare, GoI",
+      "tier": "primary_official"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "authority": "Press Information Bureau, Ministry of Finance, GoI",
+      "tier": "primary_official"
+    },
+    {
+      "scheme_id": "ayushman-bharat",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2053742",
+      "authority": "Press Information Bureau / National Health Authority, MoHFW, GoI",
+      "tier": "primary_official"
+    },
+    {
+      "scheme_id": "sukanya-samriddhi",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1991660",
+      "authority": "Press Information Bureau, Ministry of Finance, GoI",
+      "tier": "primary_official"
+    },
+    {
+      "scheme_id": "up-kanya-sumangala",
+      "source": "https://mksy.up.gov.in/",
+      "authority": "Department of Women and Child Development, Government of Uttar Pradesh",
+      "tier": "primary_official"
+    }
+  ]
+}

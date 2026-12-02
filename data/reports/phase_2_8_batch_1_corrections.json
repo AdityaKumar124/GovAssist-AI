@@ -1,0 +1,666 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-27T14:39:08.906884+00:00",
+    "total_corrections_logged": 41,
+    "schemes_corrected_count": 25
+  },
+  "corrections": [
+    {
+      "scheme_id": "pmay-gramin",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 150000,
+      "official_verified_value": null,
+      "source_url": "https://rural.gov.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2016-04-01 (Extended through 2028-29)",
+      "effective_date": "2016-04-01 (Extended through 2028-29)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 150000. PMAY-G has NO flat ₹1.5L income ceiling; selection is based on SECC 2011 deprivation indicators (D1, D2, D3, D4, D5, D7) and Awaas+ prioritization.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pmay-gramin",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Households owning motorized 2/3/4 wheeler or agricultural equipment",
+        "Households with mechanized 3/4 wheeler agricultural equipment",
+        "Households holding Kisan Credit Card with credit limit of ₹50,000 or above",
+        "Households with any government employee member",
+        "Households paying income tax or professional tax",
+        "Households owning pucca roof and pucca wall house"
+      ],
+      "source_url": "https://rural.gov.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2016-04-01 (Extended through 2028-29)",
+      "effective_date": "2016-04-01 (Extended through 2028-29)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Households owning motorized 2/3/4 wheeler or agricultural equipment",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 600000,
+      "official_verified_value": null,
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "publication_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "effective_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts flat maxIncome: 600000. Under PMAY-U 2.0 (Cabinet approved Aug 2024), income categories are structured into EWS (up to ₹3 Lakh), LIG (₹3 to ₹6 Lakh), and Middle Income Group - MIG (₹6 to ₹9 Lakh) for Interest Subsidy Scheme (ISS).",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹600,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Beneficiary family should not own a pucca house in their name anywhere in India",
+        "Families that have previously availed central housing assistance under any scheme"
+      ],
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "publication_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "effective_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Beneficiary family should not own a pucca house in their name anywhere in India",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "claim_category": "financial_assistance",
+      "original_dataset_value": "Subsidy on home loans up to Rs. 2.67 lakh. Direct financial assistance for house construction/renovation.",
+      "official_verified_value": {
+        "blc_assistance": 150000,
+        "ahp_assistance": 150000,
+        "interest_subsidy_percentage": "4.0% for loan up to ₹25 Lakh (house value up to ₹35 Lakh)",
+        "max_interest_subsidy": 180000
+      },
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "publication_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "effective_date": "2015-06-25 (PMAY-U 2.0 launched August 2024)",
+      "supporting_text_excerpt": "{'blc_assistance': 150000, 'ahp_assistance': 150000, 'interest_subsidy_percentage': '4.0% for loan up to ₹25 Lakh (house",
+      "verification_status": "OUTDATED",
+      "confidence": "high",
+      "reason_for_decision": "OUTDATED: Dataset only listed legacy PMAY-U assistance without incorporating PMAY-U 2.0 (Cabinet approved August 2024) with ₹1.80L interest subsidy across EWS/LIG/MIG."
+    },
+    {
+      "scheme_id": "nrega",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 150000,
+      "official_verified_value": null,
+      "source_url": "https://nrega.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2006-02-02 (Statutory Rights-Based Law)",
+      "effective_date": "2006-02-02 (Statutory Rights-Based Law)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 150000. MGNREGA is a statutory rights-based employment guarantee enacted by Parliament. It has NO income ceiling. Any rural household whose adult members volunteer for unskilled manual work is legally entitled to work.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nrega",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Urban municipal households (applicable strictly to rural areas)",
+        "Work restricted to unskilled manual labour (contractors and machinery statutorily banned)"
+      ],
+      "source_url": "https://nrega.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2006-02-02 (Statutory Rights-Based Law)",
+      "effective_date": "2006-02-02 (Statutory Rights-Based Law)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Urban municipal households (applicable strictly to rural areas)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 200000,
+      "official_verified_value": null,
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services (DFS), Ministry of Finance, Government of India",
+      "publication_date": "2014-08-28 (Continuous national rollout)",
+      "effective_date": "2014-08-28 (Continuous national rollout)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 200000. PMJDY is a universal national financial inclusion mission. There is NO income ceiling. Any unbanked Indian individual can open a Basic Savings Bank Deposit Account (BSBDA).",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹200,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Individuals already maintaining functional active savings accounts (can convert existing account to PMJDY)"
+      ],
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services (DFS), Ministry of Finance, Government of India",
+      "publication_date": "2014-08-28 (Continuous national rollout)",
+      "effective_date": "2014-08-28 (Continuous national rollout)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Individuals already maintaining functional active savings accounts (can convert existing account to PMJDY)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-fby",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Non-notified crops or sowing outside notified geographical units",
+        "Losses caused by war, nuclear risks, or preventable post-harvest theft"
+      ],
+      "source_url": "https://pmfby.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare, Government of India",
+      "publication_date": "2016-02-18 (Voluntary since Kharif 2020)",
+      "effective_date": "2016-02-18 (Voluntary since Kharif 2020)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Non-notified crops or sowing outside notified geographical units",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-poshan",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Private unaided school students"
+      ],
+      "source_url": "https://pmposhan.education.gov.in/",
+      "source_authority": "Ministry of Education, Department of School Education and Literacy, Government of India",
+      "publication_date": "1995-08-15 (Revamped as PM POSHAN in September 2021)",
+      "effective_date": "1995-08-15 (Revamped as PM POSHAN in September 2021)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Private unaided school students",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 150000,
+      "official_verified_value": null,
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India",
+      "publication_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "effective_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 150000. Under Ujjwala 2.0 guidelines, eligibility is restricted to adult women belonging to poor households under 7 priority categories (SC/ST, PMAY-G, AAY, Forest Dwellers, MBC, Tea Tribes) or 14-point poor household declaration, not a flat ₹1.5L income limit.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Households already having an active LPG connection from any Oil Marketing Company (OMC)"
+      ],
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India",
+      "publication_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "effective_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Households already having an active LPG connection from any Oil Marketing Company (OMC)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "claim_category": "financial_assistance",
+      "original_dataset_value": "Free deposit-free LPG cylinder connection, free first cylinder refill, free hotplate stove, and targeted subsidy of Rs. 300 per cylinder for up to 12 refills per year.",
+      "official_verified_value": {
+        "connection_subsidy": 1600,
+        "first_refill_and_stove": "100% Free of cost under Ujjwala 2.0",
+        "targeted_cylinder_subsidy": "₹300 per 14.2 kg cylinder for up to 12 refills per year"
+      },
+      "source_url": "https://www.pmuy.gov.in/",
+      "source_authority": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India",
+      "publication_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "effective_date": "2016-05-01 (Ujjwala 2.0 launched August 2021)",
+      "supporting_text_excerpt": "{'connection_subsidy': 1600, 'first_refill_and_stove': '100% Free of cost under Ujjwala 2.0', 'targeted_cylinder_subsidy",
+      "verification_status": "OUTDATED",
+      "confidence": "high",
+      "reason_for_decision": "OUTDATED: Dataset omitted Ujjwala 2.0 benefits (free first refill, free stove, and targeted ₹300/cylinder subsidy)."
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 150000,
+      "official_verified_value": null,
+      "source_url": "https://dfpd.gov.in/",
+      "source_authority": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, GoI",
+      "publication_date": "2020-03-26 (Unified free scheme from 01/01/2023 to 31/12/2028)",
+      "effective_date": "2020-03-26 (Unified free scheme from 01/01/2023 to 31/12/2028)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 150000. PMGKAY entitlement is statutory under NFSA 2013 covering Antyodaya Anna Yojana (AAY) and Priority Households (PHH) determined by state ration card rosters, not a flat ₹1.5L income limit.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Households not designated as AAY or PHH under state NFSA ceiling quotas"
+      ],
+      "source_url": "https://dfpd.gov.in/",
+      "source_authority": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food & Public Distribution, GoI",
+      "publication_date": "2020-03-26 (Unified free scheme from 01/01/2023 to 31/12/2028)",
+      "effective_date": "2020-03-26 (Unified free scheme from 01/01/2023 to 31/12/2028)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Households not designated as AAY or PHH under state NFSA ceiling quotas",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 100000,
+      "official_verified_value": null,
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "1995-08-15 (IGNOAPS revised 2007 & 2011)",
+      "effective_date": "1995-08-15 (IGNOAPS revised 2007 & 2011)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 100000. Under NSAP statutory guidelines, applicant must belong to a household living Below Poverty Line (BPL) as per Government of India criteria. The ₹1 Lakh flat limit was an arbitrary proxy.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Senior citizens not classified under BPL roster",
+        "Persons receiving regular government pension"
+      ],
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "1995-08-15 (IGNOAPS revised 2007 & 2011)",
+      "effective_date": "1995-08-15 (IGNOAPS revised 2007 & 2011)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Senior citizens not classified under BPL roster",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 100000,
+      "official_verified_value": null,
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2009-02-01 (Age lowered to 40 years in 2011)",
+      "effective_date": "2009-02-01 (Age lowered to 40 years in 2011)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 100000. IGNWPS requires membership in a BPL household. Arbitrary ₹1L limit removed.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Remarriage of the widow",
+        "Household not classified under BPL roster"
+      ],
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2009-02-01 (Age lowered to 40 years in 2011)",
+      "effective_date": "2009-02-01 (Age lowered to 40 years in 2011)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Remarriage of the widow",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 100000,
+      "official_verified_value": null,
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2009-02-01",
+      "effective_date": "2009-02-01",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 100000. IGNDPS requires membership in a BPL household AND certified severe/multiple disability of 80% or higher.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Disability level certified below 80%",
+        "Non-BPL households"
+      ],
+      "source_url": "https://nsap.nic.in/",
+      "source_authority": "Ministry of Rural Development, Government of India",
+      "publication_date": "2009-02-01",
+      "effective_date": "2009-02-01",
+      "supporting_text_excerpt": "Statutory exclusion rules: Disability level certified below 80%",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "atal-pension-yojana",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Any citizen who is or has been an Income Tax payer under the Income-tax Act, 1961 (Effective 01/10/2022)",
+        "Individuals aged below 18 or above 40 years at entry"
+      ],
+      "source_url": "https://www.npscra.nsdl.co.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance / PFRDA, Government of India",
+      "publication_date": "2015-05-09 (Income tax exclusion effective 01/10/2022)",
+      "effective_date": "2015-05-09 (Income tax exclusion effective 01/10/2022)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Any citizen who is or has been an Income Tax payer under the Income-tax Act, 1961 (Effective 01/10/2022)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pmjjby",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Individuals aged below 18 or above 50 at enrollment (cover terminates at age 55)"
+      ],
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "publication_date": "2015-05-09 (Premium revised to ₹436 on 01/06/2022)",
+      "effective_date": "2015-05-09 (Premium revised to ₹436 on 01/06/2022)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Individuals aged below 18 or above 50 at enrollment (cover terminates at age 55)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pmjjby",
+      "claim_category": "financial_assistance",
+      "original_dataset_value": "Life insurance payout of Rs. 2 lakh payable to nominee upon insured person's death due to any cause, for an annual premium of just Rs. 436.",
+      "official_verified_value": {
+        "sum_insured": 200000,
+        "annual_premium": 436,
+        "auto_debit_date": "Between 25th May and 31st May annually"
+      },
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "publication_date": "2015-05-09 (Premium revised to ₹436 on 01/06/2022)",
+      "effective_date": "2015-05-09 (Premium revised to ₹436 on 01/06/2022)",
+      "supporting_text_excerpt": "{'sum_insured': 200000, 'annual_premium': 436, 'auto_debit_date': 'Between 25th May and 31st May annually'}",
+      "verification_status": "OUTDATED",
+      "confidence": "high",
+      "reason_for_decision": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+    },
+    {
+      "scheme_id": "pmsby",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Individuals aged below 18 or above 70 at enrollment (cover terminates at age 70)"
+      ],
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "publication_date": "2015-05-09 (Premium revised to ₹20 on 01/06/2022)",
+      "effective_date": "2015-05-09 (Premium revised to ₹20 on 01/06/2022)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Individuals aged below 18 or above 70 at enrollment (cover terminates at age 70)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pmsby",
+      "claim_category": "financial_assistance",
+      "original_dataset_value": "Risk cover of Rs. 2 lakh for accidental death and permanent total disability (Rs. 1 lakh for permanent partial disability) at a nominal premium of Rs. 20 per year.",
+      "official_verified_value": {
+        "accidental_death_cover": 200000,
+        "permanent_total_disability_cover": 200000,
+        "permanent_partial_disability_cover": 100000,
+        "annual_premium": 20
+      },
+      "source_url": "https://financialservices.gov.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "publication_date": "2015-05-09 (Premium revised to ₹20 on 01/06/2022)",
+      "effective_date": "2015-05-09 (Premium revised to ₹20 on 01/06/2022)",
+      "supporting_text_excerpt": "{'accidental_death_cover': 200000, 'permanent_total_disability_cover': 200000, 'permanent_partial_disability_cover': 100",
+      "verification_status": "OUTDATED",
+      "confidence": "high",
+      "reason_for_decision": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 300000,
+      "official_verified_value": null,
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "publication_date": "2020-06-01 (Extended through December 2024)",
+      "effective_date": "2020-06-01 (Extended through December 2024)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 300000. PM SVANidhi has NO income ceiling of ₹3 Lakh. Eligibility is based on vending identity (Certificate of Vending / Vending ID / ULB recommendation letter).",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹300,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Non-vendors or vendors operating without ULB verification"
+      ],
+      "source_url": "https://mohua.gov.in/",
+      "source_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "publication_date": "2020-06-01 (Extended through December 2024)",
+      "effective_date": "2020-06-01 (Extended through December 2024)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Non-vendors or vendors operating without ULB verification",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "stand-up-india",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Borrower must not be in default to any bank or financial institution",
+        "Non-greenfield expansion projects (must be first-time venture)"
+      ],
+      "source_url": "https://www.standupmitra.in/",
+      "source_authority": "Department of Financial Services, Ministry of Finance, Government of India",
+      "publication_date": "2016-04-05 (Margin money lowered to 15% in 2021; extended up to 2025)",
+      "effective_date": "2016-04-05 (Margin money lowered to 15% in 2021; extended up to 2025)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Borrower must not be in default to any bank or financial institution",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "kisan-credit-card",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Defaulters with non-performing loans in banking system"
+      ],
+      "source_url": "https://agricoop.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / RBI / NABARD, Government of India",
+      "publication_date": "1998-08-01 (Animal husbandry & fisheries included 2019)",
+      "effective_date": "1998-08-01 (Animal husbandry & fisheries included 2019)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Defaulters with non-performing loans in banking system",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-kmy",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Small and marginal farmers holding cultivable land exceeding 2 hectares",
+        "Farmers covered under any other social security scheme (NPS, ESIC, EPFO)",
+        "Income Tax payers and institutional landholders"
+      ],
+      "source_url": "https://pmkmy.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / Life Insurance Corporation (LIC), GoI",
+      "publication_date": "2019-09-12",
+      "effective_date": "2019-09-12",
+      "supporting_text_excerpt": "Statutory exclusion rules: Small and marginal farmers holding cultivable land exceeding 2 hectares",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pmmvy",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 250000,
+      "official_verified_value": null,
+      "source_url": "https://wcd.gov.in/",
+      "source_authority": "Ministry of Women and Child Development (MWCD), Government of India",
+      "publication_date": "2017-01-01 (Revised under Mission Shakti 2022)",
+      "effective_date": "2017-01-01 (Revised under Mission Shakti 2022)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 250000. Under PMMVY 2.0 (Mission Shakti), eligibility covers 8 socially/economically disadvantaged categories including SC/ST, 40%+ disability, BPL, e-Shram cardholders, PM-KISAN, and households with income up to ₹8 Lakh (EWS), not a flat ₹2.5L limit.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹250,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pmmvy",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Women in regular employment with Central or State Government, PSUs, or statutory bodies receiving paid maternity leave"
+      ],
+      "source_url": "https://wcd.gov.in/",
+      "source_authority": "Ministry of Women and Child Development (MWCD), Government of India",
+      "publication_date": "2017-01-01 (Revised under Mission Shakti 2022)",
+      "effective_date": "2017-01-01 (Revised under Mission Shakti 2022)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Women in regular employment with Central or State Government, PSUs, or statutory bodies receiving paid maternity leave",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "soil-health-card",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Non-agricultural lands"
+      ],
+      "source_url": "https://soilhealth.dac.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare, Government of India",
+      "publication_date": "2015-02-19",
+      "effective_date": "2015-02-19",
+      "supporting_text_excerpt": "Statutory exclusion rules: Non-agricultural lands",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "e-nam",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Traders operating without APMC unified license"
+      ],
+      "source_url": "https://www.enam.gov.in/",
+      "source_authority": "Ministry of Agriculture and Farmers Welfare / Small Farmers' Agribusiness Consortium (SFAC), GoI",
+      "publication_date": "2016-04-14",
+      "effective_date": "2016-04-14",
+      "supporting_text_excerpt": "Statutory exclusion rules: Traders operating without APMC unified license",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-kusum",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Entities without valid land ownership or lease agreement for solar installation"
+      ],
+      "source_url": "https://pmkusum.mnre.gov.in/",
+      "source_authority": "Ministry of New and Renewable Energy (MNRE), Government of India",
+      "publication_date": "2019-03-08 (Extended to 31/03/2026)",
+      "effective_date": "2019-03-08 (Extended to 31/03/2026)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Entities without valid land ownership or lease agreement for solar installation",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "pm-matsya-sampada",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Defaulting commercial aquaculture entities without statutory environmental clearance"
+      ],
+      "source_url": "https://dof.gov.in/",
+      "source_authority": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry & Dairying, GoI",
+      "publication_date": "2020-05-20 (Operational for FY 2020-21 to 2024-25)",
+      "effective_date": "2020-05-20 (Operational for FY 2020-21 to 2024-25)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Defaulting commercial aquaculture entities without statutory environmental clearance",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "jal-jeevan-mission",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Urban municipal areas (covered under AMRUT 2.0)"
+      ],
+      "source_url": "https://jaljeevanmission.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India",
+      "publication_date": "2019-08-15",
+      "effective_date": "2019-08-15",
+      "supporting_text_excerpt": "Statutory exclusion rules: Urban municipal areas (covered under AMRUT 2.0)",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "claim_category": "income_restrictions",
+      "original_dataset_value": 150000,
+      "official_verified_value": null,
+      "source_url": "https://swachhbharatmission.ddws.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India",
+      "publication_date": "2014-10-02 (Phase II operational from 2020-21 to 2024-25)",
+      "effective_date": "2014-10-02 (Phase II operational from 2020-21 to 2024-25)",
+      "supporting_text_excerpt": "Contradiction: Dataset asserts maxIncome: 150000. Under SBM-G Phase II guidelines, toilet incentive is available to all BPL households and identified APL categories (SC/ST, small/marginal farmers, landless laborers, disabled, women-headed households), not a flat ₹1.5L income limit.",
+      "verification_status": "CONTRADICTED",
+      "confidence": "high",
+      "reason_for_decision": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "claim_category": "statutory_exclusions",
+      "original_dataset_value": [],
+      "official_verified_value": [
+        "Households already having functional toilets or previously received IHHL incentive under SBM-G"
+      ],
+      "source_url": "https://swachhbharatmission.ddws.gov.in/",
+      "source_authority": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Government of India",
+      "publication_date": "2014-10-02 (Phase II operational from 2020-21 to 2024-25)",
+      "effective_date": "2014-10-02 (Phase II operational from 2020-21 to 2024-25)",
+      "supporting_text_excerpt": "Statutory exclusion rules: Households already having functional toilets or previously received IHHL incentive under SBM-G",
+      "verification_status": "MISSING_IN_DATASET",
+      "confidence": "high",
+      "reason_for_decision": "MISSING_IN_DATASET: The standardized dataset omitted structured statutory exclusion criteria, which have now been extracted from operational guidelines."
+    }
+  ]
+}

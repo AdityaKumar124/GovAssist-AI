@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:24:55.613653+00:00",
+    "total_quarantined": 3
+  },
+  "manual_reviews": [
+    {
+      "review_id": "REV-STATE-punjab-ashirwad-scheme",
+      "scheme_id": "punjab-ashirwad-scheme",
+      "state": "punjab",
+      "scheme_name": "Punjab Ashirwad Scheme (Shagun Scheme)",
+      "issue": "Very low statutory income ceiling (₹32790/yr); check for recent revision notifications.",
+      "priority": "MEDIUM"
+    },
+    {
+      "review_id": "REV-STATE-up-shadi-anudan",
+      "scheme_id": "up-shadi-anudan",
+      "state": "uttar pradesh",
+      "scheme_name": "Vivah Hetu Anudan Yojana (Uttar Pradesh)",
+      "issue": "Very low statutory income ceiling (₹56460/yr); check for recent revision notifications.",
+      "priority": "MEDIUM"
+    },
+    {
+      "review_id": "REV-STATE-uttarakhand-gaura-devi",
+      "scheme_id": "uttarakhand-gaura-devi",
+      "state": "uttarakhand",
+      "scheme_name": "Nanda Gaura Yojana (Uttarakhand)",
+      "issue": "Very low statutory income ceiling (₹72000/yr); check for recent revision notifications.",
+      "priority": "MEDIUM"
+    }
+  ]
+}

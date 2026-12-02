@@ -1,0 +1,347 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "description": "A Central Sector scheme that provides income support of Rs. 6,000 per year in three equal 4-monthly installments of Rs. 2,000 to all land-holding farmer families having cultivable landholding in their names.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "cultivator",
+        "farmer",
+        "agriculture"
+      ],
+      "gender": "any",
+      "landholding_required": true,
+      "land_title_required": "Must own cultivable land with ownership recorded in State/UT land records (Khasra/Khatauni/ROR)",
+      "tenant_farmers_included": false,
+      "agricultural_laborers_included": false
+    },
+    "statutory_exclusions": [
+      "Institutional landholders",
+      "Former and present holders of constitutional posts",
+      "Former and present Ministers, MP, MLA, MLC, Mayors, District Panchayat Chairpersons",
+      "All serving or retired officers and employees of Central/State Government Ministries, PSEs, and Autonomous Bodies (excluding Group D / Multi-Tasking Staff)",
+      "All superannuated/retired pensioners whose monthly pension is ₹10,000 or more (excluding Group D employees)",
+      "All persons who paid Income Tax in the last assessment year",
+      "Registered practicing professionals (Doctors, Engineers, Lawyers, Chartered Accountants, Architects)"
+    ],
+    "benefits": "Rs. 6,000 per year (Rs. 2,000 every 4 months) transferred directly through DBT into Aadhaar-seeded bank accounts.",
+    "financial_assistance": {
+      "annual_amount": 6000,
+      "installments": 3,
+      "amount_per_installment": 2000,
+      "disbursement_mode": "Direct Benefit Transfer (DBT)"
+    },
+    "applicationUrl": "https://pmkisan.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Ministry of Agriculture and Farmers Welfare, GoI (Revised Operational Guidelines)",
+    "documents": [
+      "Aadhaar Card (mandatory for e-KYC)",
+      "Land ownership documents (Khasra/Khatauni / Record of Rights)",
+      "Aadhaar-seeded active Bank Account Passbook",
+      "Active Mobile number for OTP verification"
+    ],
+    "keywords": [
+      "crop",
+      "farming",
+      "agriculture",
+      "pmkisan",
+      "farmer",
+      "dbt",
+      "rural",
+      "kisan",
+      "landholding"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.7.1 Revalidated",
+      "revalidated_at": "2026-11-27T14:29:02.868369+00:00",
+      "status": "factually_verified",
+      "policy_revisions_incorporated": "Removed spurious ₹2 Lakh income limit; ingested 7 statutory exclusion classes."
+    }
+  },
+  {
+    "id": "pm-mudra-yojana",
+    "name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+    "description": "Central initiative providing collateral-free institutional loans up to Rs. 20 lakh to non-corporate, non-farm small and micro enterprises to facilitate business establishment and expansion.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 65,
+      "maxIncome": null,
+      "occupations": [
+        "entrepreneur",
+        "self-employed",
+        "small business",
+        "shopkeeper",
+        "artisan",
+        "trader",
+        "manufacturer"
+      ],
+      "gender": "any",
+      "collateral_required": false,
+      "credit_guarantee": "Covered under Credit Guarantee Fund for Micro Units (CGFMU) operated by NCGTC"
+    },
+    "statutory_exclusions": [
+      "Corporate entities (Public/Private Limited Companies)",
+      "Large commercial agricultural farm activities (direct farming excluded; allied activities like dairy/poultry eligible)"
+    ],
+    "benefits": "Collateral-free institutional loans across 4 categories: Shishu (up to Rs. 50,000), Kishore (Rs. 50,001-5 lakh), Tarun (Rs. 5-10 lakh), and Tarun Plus (Rs. 10-20 lakh, enhanced in Union Budget 2024-25).",
+    "financial_assistance": {
+      "shishu_limit": 50000,
+      "kishore_limit": 500000,
+      "tarun_limit": 1000000,
+      "tarun_plus_limit": 2000000,
+      "tarun_plus_eligibility_condition": "Borrowers who have previously availed and successfully repaid loans under Tarun category"
+    },
+    "applicationUrl": "https://www.mudra.org.in",
+    "is_official_source": true,
+    "statutory_source": "Department of Financial Services, Ministry of Finance, GoI (DFS Notification Oct 2024)",
+    "documents": [
+      "Identity Proof (Aadhaar/Voter ID/PAN)",
+      "Proof of Residence",
+      "Business enterprise establishment and registration proof (Udyam Registration)",
+      "Bank statements (last 6 months)",
+      "Project report / Business proposal"
+    ],
+    "keywords": [
+      "mudra",
+      "loan",
+      "business",
+      "small enterprise",
+      "credit",
+      "tarun plus",
+      "shishu",
+      "kishore",
+      "entrepreneur"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.7.1 Revalidated",
+      "revalidated_at": "2026-11-27T14:29:02.868392+00:00",
+      "status": "factually_verified",
+      "policy_revisions_incorporated": "Enhanced loan ceiling to ₹20 Lakh (Tarun Plus); removed spurious ₹10 Lakh personal income cap."
+    }
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+    "description": "The world's largest government-funded health assurance scheme providing secondary and tertiary care hospitalization coverage of Rs. 5 lakh per family per year to vulnerable households and universal coverage for all senior citizens aged 70+.",
+    "category": "health",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "informal workers",
+        "vulnerable households",
+        "street vendors",
+        "construction workers",
+        "sanitation workers",
+        "senior citizens 70+"
+      ],
+      "gender": "any",
+      "entitlement_criteria": "Rural D1-D5, D7 deprivation indicators and 11 defined urban occupational worker categories of SECC 2011",
+      "senior_citizen_universal_coverage": {
+        "eligible_age": "70 years and above",
+        "income_limit": "None (Universal regardless of socio-economic status)",
+        "cover_amount": "Dedicated top-up of Rs. 5 Lakh per year on a family basis for senior citizens 70+"
+      }
+    },
+    "statutory_exclusions": [
+      "Households owning motorized 3 or 4 wheelers (SECC criteria)",
+      "Government employees and families covered under CGHS, ECHS, or Ayushman CAPF (unless electing to switch)"
+    ],
+    "benefits": "Cashless hospitalization coverage of Rs. 5 lakh per family per year across public and private empanelled hospitals nationwide. Senior citizens aged 70+ receive a separate Rs. 5 Lakh family cover/top-up.",
+    "financial_assistance": {
+      "general_family_cover": 500000,
+      "senior_citizen_70_plus_topup": 500000,
+      "pre_post_hospitalization_coverage": "3 days pre-hospitalization and 15 days post-hospitalization expenses including medicines"
+    },
+    "applicationUrl": "https://beneficiary.nha.gov.in",
+    "is_official_source": true,
+    "statutory_source": "National Health Authority, MoHFW, GoI (NHA Guidelines & Cabinet Decision 11/09/2024)",
+    "documents": [
+      "Aadhaar Card (mandatory for identity and e-KYC)",
+      "Ration Card / PM-JAY Family ID",
+      "Active Mobile number for OTP verification"
+    ],
+    "keywords": [
+      "health",
+      "hospitalization",
+      "insurance",
+      "ayushman",
+      "pmjay",
+      "cashless",
+      "medical",
+      "senior citizen 70+"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.7.1 Revalidated",
+      "revalidated_at": "2026-11-27T14:29:02.868397+00:00",
+      "status": "factually_verified",
+      "policy_revisions_incorporated": "Removed spurious ₹2.5 Lakh income cap; integrated universal 70+ senior citizen ₹5 Lakh coverage; updated registration portal URL."
+    }
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "description": "Small savings initiative under Beti Bachao Beti Padhao campaign offering 8.2% p.a. sovereign interest, EEE tax exemption under Section 80C, and dedicated capital accumulation for the education and marriage of girl children.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 10,
+      "maxIncome": null,
+      "occupations": [
+        "girl child"
+      ],
+      "gender": "female",
+      "family_account_limit": 2,
+      "twin_triplet_exception": "Permitted for third girl child if twin or triplet daughters are born in first or second delivery (supported by medical certificate)"
+    },
+    "statutory_exclusions": [
+      "Boys / male children",
+      "Girl child who has attained age 10 years at account opening",
+      "Non-resident Indian (NRI) girl children",
+      "Third daughter in a family (unless born as twins/triplets)"
+    ],
+    "benefits": "Sovereign interest rate of 8.2% p.a. compounded annually, complete EEE tax exemption (Section 80C deduction, tax-free interest, and tax-free maturity payout). Account matures after 21 years or upon marriage after age 18.",
+    "financial_assistance": {
+      "interest_rate_p_a": "8.2%",
+      "compounding_frequency": "Annual",
+      "minimum_annual_deposit": 250,
+      "maximum_annual_deposit": 150000,
+      "deposit_tenure_years": 15,
+      "maturity_years": 21,
+      "higher_education_withdrawal": "Up to 50% of preceding year balance after age 18 or passing 10th standard"
+    },
+    "applicationUrl": "https://www.indiapost.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Department of Economic Affairs, Ministry of Finance, GoI (Sukanya Samriddhi Account Rules, 2019)",
+    "documents": [
+      "Birth Certificate of the girl child (mandatory)",
+      "Identity proof of parent/guardian (Aadhaar/PAN/Passport)",
+      "Proof of residence of parent/guardian",
+      "Recent passport-sized photographs of child and guardian"
+    ],
+    "keywords": [
+      "girl child",
+      "savings",
+      "tax free",
+      "80c",
+      "sukanya",
+      "ssy",
+      "beti bachao",
+      "interest rate 8.2"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.7.1 Revalidated",
+      "revalidated_at": "2026-11-27T14:29:02.868402+00:00",
+      "status": "factually_verified",
+      "policy_revisions_incorporated": "Revalidated current 8.2% interest rate, statutory deposit bounds (₹250 - ₹1.5L), 15-year deposit window, and twin/triplet exception rules."
+    }
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+    "description": "Conditional cash transfer initiative implemented in Uttar Pradesh providing a financial grant of Rs. 25,000 across 6 developmental stages to support girl child health checkups, complete immunization, and formal education through degree enrollment.",
+    "category": "women_and_child",
+    "level": "state",
+    "state": "uttar pradesh",
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": 22,
+      "maxIncome": 300000,
+      "occupations": [
+        "student",
+        "girl child"
+      ],
+      "gender": "female",
+      "domicile_required": "Must be permanent resident and domicile of Uttar Pradesh",
+      "family_daughters_limit": 2,
+      "twin_exception": "If twin daughters are born in second delivery, the third daughter is also eligible"
+    },
+    "statutory_exclusions": [
+      "Families with annual income exceeding ₹3.00 Lakh",
+      "Third daughter in a family (unless born as twins in second delivery)",
+      "Non-residents of Uttar Pradesh"
+    ],
+    "benefits": "Total financial grant of Rs. 25,000 (enhanced from Rs. 15,000 effective April 1, 2024) disbursed across 6 developmental milestones directly via DBT.",
+    "financial_assistance": {
+      "total_grant_amount": 25000,
+      "six_payment_stages": [
+        {
+          "stage": 1,
+          "milestone": "Birth of girl child (born on/after 01/04/2019)",
+          "grant_amount": 5000,
+          "proof_required": "Birth Certificate (apply within 6 months)"
+        },
+        {
+          "stage": 2,
+          "milestone": "Complete 1-year immunization",
+          "grant_amount": 2000,
+          "proof_required": "Immunization Card / Certificate"
+        },
+        {
+          "stage": 3,
+          "milestone": "Admission in Class 1",
+          "grant_amount": 3000,
+          "proof_required": "Class 1 Admission Certificate"
+        },
+        {
+          "stage": 4,
+          "milestone": "Admission in Class 6",
+          "grant_amount": 3000,
+          "proof_required": "Class 6 Admission Certificate"
+        },
+        {
+          "stage": 5,
+          "milestone": "Admission in Class 9",
+          "grant_amount": 5000,
+          "proof_required": "Class 9 Admission Certificate"
+        },
+        {
+          "stage": 6,
+          "milestone": "Admission in minimum 2-year Degree/Diploma after Class 10/12",
+          "grant_amount": 7000,
+          "proof_required": "Degree/Diploma Admission Fee Receipt"
+        }
+      ]
+    },
+    "applicationUrl": "https://mksy.up.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Department of Women and Child Development, Government of Uttar Pradesh (GO No. 49/2024)",
+    "documents": [
+      "UP Domicile / Residence Certificate",
+      "Family Income Certificate (showing annual income <= ₹3.00 Lakh)",
+      "Birth Certificate of girl child",
+      "Active Bank Account Passbook of parent/guardian",
+      "School / College Admission Certificate corresponding to the application stage"
+    ],
+    "keywords": [
+      "girl child",
+      "uttar pradesh",
+      "sumangala",
+      "kanya",
+      "education grant",
+      "cash transfer",
+      "rs 25000",
+      "six stages"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.7.1 Revalidated",
+      "revalidated_at": "2026-11-27T14:29:02.868411+00:00",
+      "status": "factually_verified",
+      "policy_revisions_incorporated": "Documented all 6 developmental grant stages totaling ₹25,000 (effective 01/04/2024), verified ₹3.00 Lakh family income ceiling, and stage-specific proofs."
+    }
+  }
+]

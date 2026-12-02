@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-28T09:46:25.173776+00:00",
+    "test_suite": "tests/test_batch_1_policy_regression.py",
+    "phase": "Phase 2.8.1 - Automated Policy Regression & Evidence Testing",
+    "python_version": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+    "total_execution_duration_seconds": 0.0111
+  },
+  "summary": {
+    "total_tests": 19,
+    "passed": 19,
+    "failed": 0,
+    "errors": 0,
+    "success_rate_percentage": 100.0
+  },
+  "detailed_results": [
+    {
+      "test_name": "test_01_batch_1_count_and_scope",
+      "docstring": "Test 1: Verify exactly 25 schemes were processed and exclude pilot schemes.",
+      "status": "PASSED",
+      "duration_seconds": 0.0001,
+      "error": null
+    },
+    {
+      "test_name": "test_02_no_spurious_income_limits",
+      "docstring": "Test 2: Verify spurious flat income limits were removed from universal/SECC schemes.",
+      "status": "PASSED",
+      "duration_seconds": 0.0001,
+      "error": null
+    },
+    {
+      "test_name": "test_03_statutory_exclusions_presence",
+      "docstring": "Test 3: Verify all 25 schemes have explicit, non-empty statutory exclusions.",
+      "status": "PASSED",
+      "duration_seconds": 0.0001,
+      "error": null
+    },
+    {
+      "test_name": "test_04_apy_income_tax_exclusion",
+      "docstring": "Test 4: Verify APY explicitly documents October 2022 Income Tax payer exclusion.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_05_pmjjby_pmsby_revised_premiums",
+      "docstring": "Test 5: Verify PMJJBY (₹436) and PMSBY (₹20) revised premiums and ₹2L covers.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_06_pmay_gramin_statutory_grants",
+      "docstring": "Test 6: Verify PMAY-G financial assistance structure (₹1.20L plains, ₹1.30L hilly, MGNREGA labour, SBM toilet).",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_07_kcc_concessional_rates",
+      "docstring": "Test 7: Verify KCC 7% normal interest and 4% prompt repayment subvention rate.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_08_pmmvy_two_child_benefits",
+      "docstring": "Test 8: Verify PMMVY maternity benefits: ₹5,000 for 1st child and ₹6,000 for 2nd girl child.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_09_no_silent_unrestricted_defaults",
+      "docstring": "Test 9: Verify no scheme has unconstrained dummy values without documented eligibility.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_10_dataset_baseline_hashes_unmodified",
+      "docstring": "Test 10: Verify baseline datasets remain 100% byte-for-byte unmodified.",
+      "status": "PASSED",
+      "duration_seconds": 0.0023,
+      "error": null
+    },
+    {
+      "test_name": "test_11_source_evidence_mapping",
+      "docstring": "Test 11: Verify all 25 schemes map to authoritative government domains in applicationUrl.",
+      "status": "PASSED",
+      "duration_seconds": 0.0001,
+      "error": null
+    },
+    {
+      "test_name": "test_12_missing_evidence_detection",
+      "docstring": "Test 12: Detect and verify that exactly 10 schemes lacking local HTML snapshots are flagged.",
+      "status": "PASSED",
+      "duration_seconds": 0.0009,
+      "error": null
+    },
+    {
+      "test_name": "test_13_unsupported_corrections_detection",
+      "docstring": "Test 13: Detect unsupported corrections - ensure all applied corrections are backed by logged claims.",
+      "status": "PASSED",
+      "duration_seconds": 0.0002,
+      "error": null
+    },
+    {
+      "test_name": "test_14_mgnrega_statutory_rights",
+      "docstring": "Test 14: MGNREGA demand-driven statutory guarantee of 100 days unskilled manual work.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_15_pmgkay_free_foodgrain_extension_2028",
+      "docstring": "Test 15: PMGKAY NFSA entitlement (5kg PHH, 35kg AAY) extended to 2028.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_16_pmjdy_overdraft_criteria",
+      "docstring": "Test 16: PMJDY overdraft rules: age 18-65, up to ₹10,000.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_17_pmuy_ujjwala_2_0_subsidy_and_waiver",
+      "docstring": "Test 17: PMUY 2.0 deposit waiver of ₹1,600 and targeted subsidy of ₹300/cylinder.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_18_pmay_urban_2_0_income_brackets",
+      "docstring": "Test 18: PMAY-U 2.0 (Aug 2024 Cabinet) ₹1.80L interest subsidy and BLC ₹1.50L.",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    },
+    {
+      "test_name": "test_19_nsap_severe_disability_threshold",
+      "docstring": "Test 19: NSAP IGNDPS disability threshold (80% severe disability, age 18-79).",
+      "status": "PASSED",
+      "duration_seconds": 0.0,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ur">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1985392" /><meta property="og:description" content="پردھان منتری متسیا سمپدا یوجنا (پی ایم ایم ایس وائی)، حکومت ہند کی  ماہی پروری، مویشی پروری اور  ڈیری  وزارت کے  محکمہ ماہی پروری کے ذریعہ نافذ کی گئی  ہے، اس کا مقصد مچھلی کی پیداوار اور پیداواری صلا" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="gevv5tbrfszyu2yjsi5a-f-cc742c495-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":19,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"20854c60","ak.r":32708,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":53205,"ak.gh":"49.44.179.134","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1795789370","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==fTSvVfZxByKzLJvgATjnabU2+yZUI8IxhFheBHf5sGfsVJtxUIQ4fu7HJKTpbP0tClgoqnlwZT+I6daPnQBIwlJD+WVBhAzRTFhPKTxZJtfJfphPJ6AOvvQHmqBIS/NB6CnaGatpiWM95xlVDpQcBwR2zPod1H+5I3Y1Jg80Iz9R07XT4eMyQekMLozrPZV3vN5N8l4Xv5FOGLcmB006TWy3huq4ClFuJ1AvLGoaVpZNodhINpk8pwiDh8TGzAtUmGFHhYAgTf7VIqMt1rhiRTT0M/la2I1YE1QbSXmGNQ2kC/jh7HBNscR4FVWzfRwBmkJ3pezywIV+sfkPVlpkeUqduzvJEHMbMp1IbvxnIVSxAxhP1O+WIuwAuowyKANCEuuzuzToDfIsg10ezUvaXM2MrFA95DrW6FlgNfBn8C0=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1985392&amp;reg=48&amp;lang=2" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="KOn/xqpeBCqZrwAr2ARQxZPTTWJf6yxDtMjlZ6LIQqZGzlIN9309VQvQDRFmh3zy6rYmx2fuxop1C0SkVFMKs+f/siqG9h5WTsy9f+/yMqdk5v2wP2gdxqJvq9N5OlsPOv7c2wCpThZpRMScnLLi/nBdSoPJfDkxUmEKws9l6GN3bNHozp6KhiBM01M9IJ8zxSLBDK53RLRYewwNQwZ9v3gwT8GsywSTae8tmafxSyR2fNq9C2IK4oSMAmbwhpwqMg8Q07UXxZyOeiT8LMI7dE3tWXA=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1985392" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    وزارت ماہی پروری، مویشی پروری و ڈیری
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    پوسٹ کرنے کی تاریخ:
+                              12 DEC 2023 1:29PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;; font-size:16px">پردھان منتری متسیا سمپدا یوجنا (پی ایم ایم ایس وائی)، حکومت ہند کی &nbsp;ماہی پروری، مویشی پروری اور&nbsp; ڈیری&nbsp; وزارت کے &nbsp;محکمہ ماہی پروری کے ذریعہ نافذ کی گئی &nbsp;ہے، اس کا مقصد مچھلی کی پیداوار اور پیداواری صلاحیت کو بڑھانا اور بنیادی طور پر اندرون ملک ماہی گیری اور آبی زراعت کی پیداوار کو فروغ دینے کے لیے اٹھائے گئے اقدامات ہیں۔ اس میں آبی زراعت کی توسیع،&nbsp; فروغ، نسلوں کی تنوع، زیادہ پیداوار دینے والی نسلوں کا تعارف، ری سرکولیٹری ایکوا کلچر سسٹم (آر اے ایس)، بائیو فلوک اور کیج کلچر جیسی ٹیکنالوجی کے&nbsp; استعمال کو&nbsp; متعارف کرنا شامل ہے۔ یہ معیاری بیجوں کے &nbsp;بینکوں، ہیچریوں، بیج پالنے کے یونٹس، مچھلی کی بیماری اور مچھلی کے فارمس کے پانی کے معیار کے انتظام، مچھلی کے کاشتکاروں کو معیاری خوراک کی فراہمی، تربیت اور ہنر مندی کی ترقی کے ذریعے، بیماری سے پاک مچھلی کے بیجوں کی فراہمی پر بھی زور دیا جاتا ہے۔ پی ایم ایم ایس وائی کے تحت، پچھلے تین مالی سالوں (21-2020 سے 23-2022) اور موجودہ مالی سال (24-2023) کے دورن، اندرون ملک ماہی پروری اور آبی زراعت کے شعبے کی ترقی کے لیے، 7263.67 کروڑ &nbsp;&nbsp;روپے کے منصوبے کی منظوری دی گئی ہے، جس کا مقصد بنیادی طور پر مچھلی کی پیداوار میں اضافہ، اور ماہی گیروں، مچھلی &nbsp;کے کاشتکاروں اور دیگر متعلقہ فریقوں کے لئے روزگار کے مواقع پیدا کرنا &nbsp;اور اُن کی آمدنی میں اضافہ کرنا &nbsp;ہے۔</span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">پی ایم ایم ایس وائی تربیت، مہارت کی ترقی، مہارت کی اپ گریڈیشن اور تربیت، بیداری پیدا کرنے کے پروگراموں اور مختلف متعلقہ فریقین ، خاص طور پر ماہی گیروں، مچھلی کے کسانوں، ماہی گیری کے کارکنوں، مچھلی فروشوں، کاروباری افراد، عہدیداروں، فشریز کوآپریٹیو اور فش کے ممبران کے ایکسپوزر وزٹ کے ذریعے، &nbsp;تربیت اور &nbsp;ہنر مندی کی نشوونما پر خصوصی توجہ دیتی &nbsp;ہے۔ ماہی گیری، آبی زراعت اور فصل کی کٹائی کے بعد کی مختلف سرگرمیوں کے لیے، فارمر پروڈیوسر تنظیمیں، تربیت، بیداری، نمائش اور صلاحیت سازی کے پروگرام ،نیشنل فشریز ڈیولپمنٹ بورڈ (این ایف ڈی بی) کے ذریعے، &nbsp;ریاست/مرکز کے زیر انتظام علاقے کے &nbsp;ماہی پروری کے محکموں، &nbsp;زرعی تحقیقی کی&nbsp; ہندوستانی کونسل (آئی سی اے آر) کے اداروں ، کرشی وگیان کیندروں &nbsp;(کے وی کیز)، مرکزی اور پی ایم ایم ایس وائی کے تعاون کے ساتھ، ریاستی یونیورسٹیوں اور کالجوں اور فشریز ریسرچ مراکز میں&nbsp; منعقد کرتی ہیں۔</span></span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">یہ معلومات ماہی پروری، مویشی&nbsp; پروری اور ڈیری کے مرکزی وزیر جناب پرشوتم روپالا نے آج لوک سبھا میں ایک تحریری جواب میں &nbsp;فراہم کیں ۔</span></span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:center"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span></span></p>
+
+<p style="text-align:right">&nbsp;</p>
+
+<p style="text-align:right"><span style="font-size:16px"><span dir="RTL" lang="ER"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">(ش ح-ا ع - ق ر)</span></span></span></p>
+
+<p style="text-align:right"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">U-</span><span dir="RTL" lang="AR-SA" style="font-family:&quot;Arial&quot;,sans-serif">2240</span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(ریلیز آئی ڈی: 1985392)</span>
+                <span id="lblViews">وزیٹر کاؤنٹر : 130</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">یہ ریلیز پڑھیں: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1985342' target="_blank">
+                            English </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=1985389' target="_blank">
+                            हिन्दी </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1985392"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1985392"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1985392"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1985392"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1985392"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        وزارت ماہی پروری، مویشی پروری و ڈیری
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            پوسٹ کرنے کی تاریخ:
+                                          12 DEC 2023 1:29PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;; font-size:16px">پردھان منتری متسیا سمپدا یوجنا (پی ایم ایم ایس وائی)، حکومت ہند کی &nbsp;ماہی پروری، مویشی پروری اور&nbsp; ڈیری&nbsp; وزارت کے &nbsp;محکمہ ماہی پروری کے ذریعہ نافذ کی گئی &nbsp;ہے، اس کا مقصد مچھلی کی پیداوار اور پیداواری صلاحیت کو بڑھانا اور بنیادی طور پر اندرون ملک ماہی گیری اور آبی زراعت کی پیداوار کو فروغ دینے کے لیے اٹھائے گئے اقدامات ہیں۔ اس میں آبی زراعت کی توسیع،&nbsp; فروغ، نسلوں کی تنوع، زیادہ پیداوار دینے والی نسلوں کا تعارف، ری سرکولیٹری ایکوا کلچر سسٹم (آر اے ایس)، بائیو فلوک اور کیج کلچر جیسی ٹیکنالوجی کے&nbsp; استعمال کو&nbsp; متعارف کرنا شامل ہے۔ یہ معیاری بیجوں کے &nbsp;بینکوں، ہیچریوں، بیج پالنے کے یونٹس، مچھلی کی بیماری اور مچھلی کے فارمس کے پانی کے معیار کے انتظام، مچھلی کے کاشتکاروں کو معیاری خوراک کی فراہمی، تربیت اور ہنر مندی کی ترقی کے ذریعے، بیماری سے پاک مچھلی کے بیجوں کی فراہمی پر بھی زور دیا جاتا ہے۔ پی ایم ایم ایس وائی کے تحت، پچھلے تین مالی سالوں (21-2020 سے 23-2022) اور موجودہ مالی سال (24-2023) کے دورن، اندرون ملک ماہی پروری اور آبی زراعت کے شعبے کی ترقی کے لیے، 7263.67 کروڑ &nbsp;&nbsp;روپے کے منصوبے کی منظوری دی گئی ہے، جس کا مقصد بنیادی طور پر مچھلی کی پیداوار میں اضافہ، اور ماہی گیروں، مچھلی &nbsp;کے کاشتکاروں اور دیگر متعلقہ فریقوں کے لئے روزگار کے مواقع پیدا کرنا &nbsp;اور اُن کی آمدنی میں اضافہ کرنا &nbsp;ہے۔</span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">پی ایم ایم ایس وائی تربیت، مہارت کی ترقی، مہارت کی اپ گریڈیشن اور تربیت، بیداری پیدا کرنے کے پروگراموں اور مختلف متعلقہ فریقین ، خاص طور پر ماہی گیروں، مچھلی کے کسانوں، ماہی گیری کے کارکنوں، مچھلی فروشوں، کاروباری افراد، عہدیداروں، فشریز کوآپریٹیو اور فش کے ممبران کے ایکسپوزر وزٹ کے ذریعے، &nbsp;تربیت اور &nbsp;ہنر مندی کی نشوونما پر خصوصی توجہ دیتی &nbsp;ہے۔ ماہی گیری، آبی زراعت اور فصل کی کٹائی کے بعد کی مختلف سرگرمیوں کے لیے، فارمر پروڈیوسر تنظیمیں، تربیت، بیداری، نمائش اور صلاحیت سازی کے پروگرام ،نیشنل فشریز ڈیولپمنٹ بورڈ (این ایف ڈی بی) کے ذریعے، &nbsp;ریاست/مرکز کے زیر انتظام علاقے کے &nbsp;ماہی پروری کے محکموں، &nbsp;زرعی تحقیقی کی&nbsp; ہندوستانی کونسل (آئی سی اے آر) کے اداروں ، کرشی وگیان کیندروں &nbsp;(کے وی کیز)، مرکزی اور پی ایم ایم ایس وائی کے تعاون کے ساتھ، ریاستی یونیورسٹیوں اور کالجوں اور فشریز ریسرچ مراکز میں&nbsp; منعقد کرتی ہیں۔</span></span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:justify"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">یہ معلومات ماہی پروری، مویشی&nbsp; پروری اور ڈیری کے مرکزی وزیر جناب پرشوتم روپالا نے آج لوک سبھا میں ایک تحریری جواب میں &nbsp;فراہم کیں ۔</span></span></p>
+
+<p dir="RTL" style="margin-left:0in; margin-right:0in; text-align:center"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔</span></span></p>
+
+<p style="text-align:right">&nbsp;</p>
+
+<p style="text-align:right"><span style="font-size:16px"><span dir="RTL" lang="ER"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">(ش ح-ا ع - ق ر)</span></span></span></p>
+
+<p style="text-align:right"><span style="font-size:16px"><span style="font-family:&quot;Jameel Noori Nastaleeq&quot;">U-</span><span dir="RTL" lang="AR-SA" style="font-family:&quot;Arial&quot;,sans-serif">2240</span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (ریلیز آئی ڈی: 1985392)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&text=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&title=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&text=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1985392&title=ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="ماہی پروری اور آبی زراعت  کی اندرون ملک پیدا وار" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p dir=&quot;RTL&quot; style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;; font-size:16px&quot;>پردھان منتری متسیا سمپدا یوجنا (پی ایم ایم ایس وائی)، حکومت ہند کی &amp;nbsp;ماہی پروری، مویشی پروری اور&amp;nbsp; ڈیری&amp;nbsp; وزارت کے &amp;nbsp;محکمہ ماہی پروری کے ذریعہ نافذ کی گئی &amp;nbsp;ہے، اس کا مقصد مچھلی کی پیداوار اور پیداواری صلاحیت کو بڑھانا اور بنیادی طور پر اندرون ملک ماہی گیری اور آبی زراعت کی پیداوار کو فروغ دینے کے لیے اٹھائے گئے اقدامات ہیں۔ اس میں آبی زراعت کی توسیع،&amp;nbsp; فروغ، نسلوں کی تنوع، زیادہ پیداوار دینے والی نسلوں کا تعارف، ری سرکولیٹری ایکوا کلچر سسٹم (آر اے ایس)، بائیو فلوک اور کیج کلچر جیسی ٹیکنالوجی کے&amp;nbsp; استعمال کو&amp;nbsp; متعارف کرنا شامل ہے۔ یہ معیاری بیجوں کے &amp;nbsp;بینکوں، ہیچریوں، بیج پالنے کے یونٹس، مچھلی کی بیماری اور مچھلی کے فارمس کے پانی کے معیار کے انتظام، مچھلی کے کاشتکاروں کو معیاری خوراک کی فراہمی، تربیت اور ہنر مندی کی ترقی کے ذریعے، بیماری سے پاک مچھلی کے بیجوں کی فراہمی پر بھی زور دیا جاتا ہے۔ پی ایم ایم ایس وائی کے تحت، پچھلے تین مالی سالوں (21-2020 سے 23-2022) اور موجودہ مالی سال (24-2023) کے دورن، اندرون ملک ماہی پروری اور آبی زراعت کے شعبے کی ترقی کے لیے، 7263.67 کروڑ &amp;nbsp;&amp;nbsp;روپے کے منصوبے کی منظوری دی گئی ہے، جس کا مقصد بنیادی طور پر مچھلی کی پیداوار میں اضافہ، اور ماہی گیروں، مچھلی &amp;nbsp;کے کاشتکاروں اور دیگر متعلقہ فریقوں کے لئے روزگار کے مواقع پیدا کرنا &amp;nbsp;اور اُن کی آمدنی میں اضافہ کرنا &amp;nbsp;ہے۔&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;RTL&quot; style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;&quot;>پی ایم ایم ایس وائی تربیت، مہارت کی ترقی، مہارت کی اپ گریڈیشن اور تربیت، بیداری پیدا کرنے کے پروگراموں اور مختلف متعلقہ فریقین ، خاص طور پر ماہی گیروں، مچھلی کے کسانوں، ماہی گیری کے کارکنوں، مچھلی فروشوں، کاروباری افراد، عہدیداروں، فشریز کوآپریٹیو اور فش کے ممبران کے ایکسپوزر وزٹ کے ذریعے، &amp;nbsp;تربیت اور &amp;nbsp;ہنر مندی کی نشوونما پر خصوصی توجہ دیتی &amp;nbsp;ہے۔ ماہی گیری، آبی زراعت اور فصل کی کٹائی کے بعد کی مختلف سرگرمیوں کے لیے، فارمر پروڈیوسر تنظیمیں، تربیت، بیداری، نمائش اور صلاحیت سازی کے پروگرام ،نیشنل فشریز ڈیولپمنٹ بورڈ (این ایف ڈی بی) کے ذریعے، &amp;nbsp;ریاست/مرکز کے زیر انتظام علاقے کے &amp;nbsp;ماہی پروری کے محکموں، &amp;nbsp;زرعی تحقیقی کی&amp;nbsp; ہندوستانی کونسل (آئی سی اے آر) کے اداروں ، کرشی وگیان کیندروں &amp;nbsp;(کے وی کیز)، مرکزی اور پی ایم ایم ایس وائی کے تعاون کے ساتھ، ریاستی یونیورسٹیوں اور کالجوں اور فشریز ریسرچ مراکز میں&amp;nbsp; منعقد کرتی ہیں۔&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;RTL&quot; style=&quot;margin-left:0in; margin-right:0in; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;&quot;>یہ معلومات ماہی پروری، مویشی&amp;nbsp; پروری اور ڈیری کے مرکزی وزیر جناب پرشوتم روپالا نے آج لوک سبھا میں ایک تحریری جواب میں &amp;nbsp;فراہم کیں ۔&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p dir=&quot;RTL&quot; style=&quot;margin-left:0in; margin-right:0in; text-align:center&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;&quot;>۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:right&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:right&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span dir=&quot;RTL&quot; lang=&quot;ER&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;&quot;>(ش ح-ا ع - ق ر)&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:right&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;font-family:&amp;quot;Jameel Noori Nastaleeq&amp;quot;&quot;>U-&lt;/span>&lt;span dir=&quot;RTL&quot; lang=&quot;AR-SA&quot; style=&quot;font-family:&amp;quot;Arial&amp;quot;,sans-serif&quot;>2240&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+</form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"کوکی رضامندی","title":"اس ویب سائٹ پر کوکیز","body":"اس ویب سائٹ کو چلانے کے لیے ہم ضروری کوکیز استعمال کرتے ہیں۔ آپ کے آنے پر ہم تجزیاتی کوکیز بھی سیٹ کرتے ہیں تاکہ ہم دیکھ سکیں کہ سائٹ کس طرح استعمال ہو رہی ہے اور اسے بہتر بنا سکیں - آپ انہیں نیچے یا کسی بھی وقت کوکی پالیسی کے صفحے سے بند کر سکتے ہیں۔ سوشل میڈیا مواد کی کوکیز صرف آپ کی اجازت سے سیٹ ہوتی ہیں۔","policyLink":"ہماری کوکی پالیسی پڑھیں","accept":"سب قبول کریں","reject":"اختیاری مسترد کریں","customize":"حسب ضرورت بنائیں","prefsTitle":"کوکی ترجیحات","prefsIntro":"منتخب کریں کہ یہ ویب سائٹ کون سی کوکیز سیٹ کر سکتی ہے۔ ضروری کوکیز بند نہیں کی جا سکتیں کیونکہ ان کے بغیر سائٹ کام نہیں کرتی۔ تجزیاتی کوکیز اس وقت تک چالو رہتی ہیں جب تک آپ انہیں بند نہ کریں۔ سوشل میڈیا کوکیز اس وقت تک بند رہتی ہیں جب تک آپ اجازت نہ دیں۔ آپ یہ انتخاب کسی بھی وقت کوکی پالیسی کے صفحے سے تبدیل کر سکتے ہیں۔","essentialName":"ضروری کوکیز","essentialDesc":"سائٹ کے کام کرنے کے لیے ضروری۔ یہ آپ کا سیشن، آپ کی زبان اور علاقہ، آپ کے متن کا سائز اور رنگ تھیم یاد رکھتی ہیں، اور فارم کی سیکیورٹی جانچ کی تصدیق کرتی ہیں۔ یہ ہمیشہ چالو رہتی ہیں۔","analyticsName":"تجزیاتی کوکیز","analyticsDesc":"یہ ہمیں یہ سمجھنے میں مدد دیتی ہیں کہ ناظرین سائٹ کو کس طرح استعمال کرتے ہیں - کون سے صفحات پڑھے جاتے ہیں اور لوگ کتنی دیر رکتے ہیں - تاکہ اسے بہتر بنایا جا سکے۔ یہ معلومات ایسی شکل میں جمع کی جاتی ہیں جو براہ راست آپ کی شناخت نہیں کرتی۔ آپ کے آنے پر یہ چالو رہتی ہیں؛ انہیں یہاں بند کرنے پر یہ رک جاتی ہیں اور پہلے سے سیٹ کوکیز حذف ہو جاتی ہیں۔","socialName":"سوشل میڈیا کوکیز","socialDesc":"یہ X، فیس بک اور یوٹیوب سے ایمبیڈ کردہ مواد، جیسے ٹائم لائن اور ویڈیوز، سے سیٹ ہوتی ہیں۔ یہ پلیٹ فارم انہیں مختلف ویب سائٹس پر آپ کا سراغ لگانے کے لیے استعمال کر سکتے ہیں۔ یہ اس وقت تک بند رہتی ہیں جب تک آپ اجازت نہ دیں۔","save":"ترجیحات محفوظ کریں","cancel":"منسوخ کریں"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

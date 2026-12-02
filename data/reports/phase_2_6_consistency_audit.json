@@ -1,0 +1,458 @@
+{
+  "audit_metadata": {
+    "audit_timestamp": "2026-11-27T14:01:55.449468+00:00",
+    "role": "Senior Python QA Engineer and Digital Evidence Auditor",
+    "phase": "Phase 2.6 Independent Consistency Audit",
+    "target_system": "GovAssist AI"
+  },
+  "overall_verdict": {
+    "count_consistency": "VERIFIED (100% mathematical match across scheme, URL, and host levels)",
+    "evidence_integrity": "VERIFIED (74/74 files match disk, sizes, and SHA-256 hashes perfectly)",
+    "security_compliance": "VERIFIED (Zero verify=False, certifi strictly bound, safe redirects)",
+    "reproducibility": "VERIFIED (Commands fully reproducible, CLI arguments validated)",
+    "dataset_preservation": "VERIFIED (Zero bytes modified in baseline datasets or Phase 2.5 reports)",
+    "manual_review_categorization": "COMPLETE (All 41 failed endpoints categorized with root cause)"
+  },
+  "check_1_count_consistency": {
+    "scheme_level": {
+      "total_records": 115,
+      "unique_scheme_ids": 115,
+      "duplicate_scheme_ids": 0,
+      "reachable_schemes": 74,
+      "unreachable_schemes": 41,
+      "redirected_schemes": 26,
+      "status_distribution": {
+        "unreachable": 38,
+        "timeout": 3,
+        "reachable": 48,
+        "redirected": 26
+      }
+    },
+    "url_level": {
+      "unique_source_urls": 71,
+      "unique_application_urls": 105,
+      "unique_source_urls_reachable": 46,
+      "unique_source_urls_unreachable": 25,
+      "unique_source_urls_redirected": 14
+    },
+    "host_level": {
+      "unique_source_hosts": 71,
+      "unique_application_hosts": 105,
+      "unique_source_hosts_reachable": 46,
+      "unique_source_hosts_unreachable": 25
+    },
+    "clarification": {
+      "reported_74_reachable": "SCHEME-LEVEL count (74 schemes point to reachable endpoints)",
+      "reported_41_failed": "SCHEME-LEVEL count (41 schemes point to unreachable/failed endpoints)",
+      "reported_71_probed": "URL-LEVEL count (71 unique source URLs probed across 115 schemes)",
+      "formula_validity": "Scheme Count (115) = Reachable Schemes (74) + Failed Schemes (41). Exact 100% mathematical consistency."
+    }
+  },
+  "check_2_evidence_integrity": {
+    "total_inventory_records": 115,
+    "valid_evidence_records": 74,
+    "total_files_on_disk": 74,
+    "missing_files_count": 0,
+    "empty_files_count": 0,
+    "hash_mismatches_count": 0,
+    "orphan_files_count": 0,
+    "all_hashes_verified": true,
+    "file_type_breakdown": {
+      "html": 74,
+      "txt": 0,
+      "pdf": 0,
+      "other": 0
+    },
+    "total_evidence_bytes": 7507803,
+    "total_evidence_mb": 7.16,
+    "average_file_size_bytes": 101456.8,
+    "min_file_size_bytes": 453,
+    "max_file_size_bytes": 609536,
+    "content_validity_flags": []
+  },
+  "check_3_security": {
+    "scripts_security": {
+      "verify_sources_live": {
+        "file": "scripts/verify_sources_live.py",
+        "has_verify_false": false,
+        "has_disable_warnings": false,
+        "has_certifi_binding": true,
+        "has_strict_verification": true,
+        "is_secure": true
+      },
+      "collect_source_evidence": {
+        "file": "scripts/collect_source_evidence.py",
+        "has_verify_false": false,
+        "has_disable_warnings": false,
+        "has_certifi_binding": true,
+        "has_strict_verification": true,
+        "is_secure": true
+      },
+      "verify_false_detected": false,
+      "warnings_disabled": false,
+      "certifi_installed_and_bound": true
+    },
+    "redirect_security": {
+      "total_redirected_schemes": 26,
+      "https_to_http_downgrades": 0,
+      "cross_domain_redirects_count": 22,
+      "cross_domain_redirects": [
+        {
+          "scheme_id": "pm-matsya-sampada",
+          "from_domain": "dof.gov.in",
+          "to_domain": "www.dof.gov.in",
+          "final_url": "https://www.dof.gov.in/"
+        },
+        {
+          "scheme_id": "pm-abhim",
+          "from_domain": "mohfw.gov.in",
+          "to_domain": "www.mohfw.gov.in",
+          "final_url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "scheme_id": "mission-indradhanush",
+          "from_domain": "mohfw.gov.in",
+          "to_domain": "www.mohfw.gov.in",
+          "final_url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "scheme_id": "rashtriya-aarogya-nidhi",
+          "from_domain": "mohfw.gov.in",
+          "to_domain": "www.mohfw.gov.in",
+          "final_url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "scheme_id": "pm-svanidhi",
+          "from_domain": "mohua.gov.in",
+          "to_domain": "www.mohua.gov.in",
+          "final_url": "https://www.mohua.gov.in/"
+        },
+        {
+          "scheme_id": "jal-jeevan-mission",
+          "from_domain": "jalshakti-ddws.gov.in",
+          "to_domain": "www.jalshakti-ddws.gov.in",
+          "final_url": "https://www.jalshakti-ddws.gov.in/"
+        },
+        {
+          "scheme_id": "swachh-bharat-gramin",
+          "from_domain": "jalshakti-ddws.gov.in",
+          "to_domain": "www.jalshakti-ddws.gov.in",
+          "final_url": "https://www.jalshakti-ddws.gov.in/"
+        },
+        {
+          "scheme_id": "pm-egp",
+          "from_domain": "msme.gov.in",
+          "to_domain": "www.msme.gov.in",
+          "final_url": "https://www.msme.gov.in/"
+        },
+        {
+          "scheme_id": "cgtmse-msme-credit",
+          "from_domain": "msme.gov.in",
+          "to_domain": "www.msme.gov.in",
+          "final_url": "https://www.msme.gov.in/"
+        },
+        {
+          "scheme_id": "telangana-rythu-bandhu",
+          "from_domain": "telangana.gov.in",
+          "to_domain": "www.telangana.gov.in",
+          "final_url": "https://www.telangana.gov.in/"
+        }
+      ]
+    },
+    "concurrency_and_timeouts": {
+      "verify_sources_timeout": 10,
+      "verify_sources_concurrency": 5,
+      "collect_evidence_timeout": 12,
+      "collect_evidence_concurrency": 5,
+      "rate_limiting_delay": "0.05s inter-request pacing"
+    }
+  },
+  "check_4_reproducibility": {
+    "test_cases_flag_behavior": "Runs synthetic tests, and then continues to full dataset verification",
+    "exact_verification_command": "& \"C:\\Users\\ALOK SINGH\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe\" scripts/verify_sources_live.py",
+    "exact_evidence_collection_command": "& \"C:\\Users\\ALOK SINGH\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe\" scripts/collect_source_evidence.py",
+    "sample_testing_support": true,
+    "input_output_customizable": true
+  },
+  "check_5_dataset_preservation": {
+    "dataset_baseline_hashes": {
+      "schemes.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "schemes.backup.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "data/raw/schemes_original.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "data/processed/schemes_standardized.json": "f4973434f4594fc59b9f393bbf6aac7a56a14fd73a7d766b368fa52b2be2b17a"
+    },
+    "original_schemes_unmodified": true,
+    "standardized_dataset_unmodified": true,
+    "all_phase_2_5_reports_preserved": true,
+    "phase_2_5_reports_count": 11
+  },
+  "check_6_manual_review": {
+    "total_failed_endpoints": 41,
+    "classification_summary": {
+      "ssl_certificate_error": 22,
+      "dns_resolution_failure": 13,
+      "timeout": 3,
+      "connection_reset": 0,
+      "http_error": 3,
+      "other": 0
+    },
+    "classified_details": {
+      "dns_resolution_failure": [
+        {
+          "scheme_id": "kisan-credit-card",
+          "url": "https://agricoop.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by Name"
+        },
+        {
+          "scheme_id": "pkvy",
+          "url": "https://agricoop.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by Name"
+        },
+        {
+          "scheme_id": "rashtriya-gokul-mission",
+          "url": "https://dahd.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='dahd.nic.in', port=443): Max retries exceeded with url: / (Caused by NameReso"
+        },
+        {
+          "scheme_id": "sub-mission-agri-mechanization",
+          "url": "https://agricoop.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by Name"
+        },
+        {
+          "scheme_id": "pmksy-per-drop-more-crop",
+          "url": "https://agricoop.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by Name"
+        },
+        {
+          "scheme_id": "pmay-gramin",
+          "url": "https://rural.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRes"
+        },
+        {
+          "scheme_id": "pm-gram-sadak-yojana",
+          "url": "https://rural.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRes"
+        },
+        {
+          "scheme_id": "nsap-ignops",
+          "url": "https://rural.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRes"
+        },
+        {
+          "scheme_id": "nsap-ignwps",
+          "url": "https://rural.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRes"
+        },
+        {
+          "scheme_id": "nsap-igndps",
+          "url": "https://rural.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRes"
+        },
+        {
+          "scheme_id": "maharashtra-mpjay",
+          "url": "https://arogya.maharashtra.gov.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='arogya.maharashtra.gov.in', port=443): Max retries exceeded with url: / (Caus"
+        },
+        {
+          "scheme_id": "samarth-textiles",
+          "url": "https://texmin.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='texmin.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRe"
+        },
+        {
+          "scheme_id": "national-handloom-dev",
+          "url": "https://texmin.nic.in/",
+          "status": "unreachable",
+          "error_detail": "Connection / DNS Resolution Failure: HTTPSConnectionPool(host='texmin.nic.in', port=443): Max retries exceeded with url: / (Caused by NameRe"
+        }
+      ],
+      "ssl_certificate_error": [
+        {
+          "scheme_id": "pm-kisan",
+          "url": "https://pmkisan.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkisan.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLE"
+        },
+        {
+          "scheme_id": "pm-mudra-yojana",
+          "url": "https://www.mudra.org.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.mudra.org.in', port=443): Max retries exceeded with url: / (Caused by SS"
+        },
+        {
+          "scheme_id": "maharashtra-agri-loan",
+          "url": "https://mahadbtmahait.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='mahadbtmahait.gov.in', port=443): Max retries exceeded with url: / (Caused b"
+        },
+        {
+          "scheme_id": "pm-kmy",
+          "url": "https://pmkmy.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkmy.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLErr"
+        },
+        {
+          "scheme_id": "e-nam",
+          "url": "https://www.enam.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.enam.gov.in', port=443): Max retries exceeded with url: / (Caused by SSL"
+        },
+        {
+          "scheme_id": "sukanya-samriddhi",
+          "url": "https://dea.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError"
+        },
+        {
+          "scheme_id": "mahila-samman-certificate",
+          "url": "https://dea.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError"
+        },
+        {
+          "scheme_id": "senior-citizen-savings",
+          "url": "https://dea.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError"
+        },
+        {
+          "scheme_id": "post-matric-st",
+          "url": "https://tribal.nic.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='tribal.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLEr"
+        },
+        {
+          "scheme_id": "pm-poshan",
+          "url": "https://pmposhan.education.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmposhan.education.gov.in', port=443): Max retries exceeded with url: / (Cau"
+        },
+        {
+          "scheme_id": "pmmvy",
+          "url": "https://wcd.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError"
+        },
+        {
+          "scheme_id": "beti-bachao-beti-padhao",
+          "url": "https://wcd.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError"
+        },
+        {
+          "scheme_id": "mp-ladli-behna",
+          "url": "https://mp.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='mp.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError("
+        },
+        {
+          "scheme_id": "mp-sambal-yojana",
+          "url": "https://mp.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='mp.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError("
+        },
+        {
+          "scheme_id": "bihar-kanya-utthan",
+          "url": "https://state.bihar.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by "
+        },
+        {
+          "scheme_id": "bihar-student-credit-card",
+          "url": "https://state.bihar.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by "
+        },
+        {
+          "scheme_id": "punjab-ashirwad-scheme",
+          "url": "https://punjab.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLEr"
+        },
+        {
+          "scheme_id": "chhattisgarh-mahtari-vandan",
+          "url": "https://cgstate.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLE"
+        },
+        {
+          "scheme_id": "pm-janman",
+          "url": "https://tribal.nic.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='tribal.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLEr"
+        },
+        {
+          "scheme_id": "van-dhan-yojana",
+          "url": "https://trifed.tribal.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='trifed.tribal.gov.in', port=443): Max retries exceeded with url: / (Caused b"
+        },
+        {
+          "scheme_id": "uttarakhand-gaura-devi",
+          "url": "https://uk.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='uk.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError("
+        },
+        {
+          "scheme_id": "bihar-har-ghar-nal",
+          "url": "https://state.bihar.gov.in/",
+          "status": "unreachable",
+          "error_detail": "SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by "
+        }
+      ],
+      "timeout": [
+        {
+          "scheme_id": "ayushman-bharat",
+          "url": "https://pmjay.gov.in/",
+          "status": "timeout",
+          "error_detail": "Timeout after 10s: ConnectTimeout"
+        },
+        {
+          "scheme_id": "khelo-india",
+          "url": "https://yas.nic.in/",
+          "status": "timeout",
+          "error_detail": "Timeout after 10s: ConnectTimeout"
+        },
+        {
+          "scheme_id": "fit-india-movement",
+          "url": "https://yas.nic.in/",
+          "status": "timeout",
+          "error_detail": "Timeout after 10s: ConnectTimeout"
+        }
+      ],
+      "connection_reset": [],
+      "http_error": [
+        {
+          "scheme_id": "stand-up-india",
+          "url": "https://www.standupmitra.in/",
+          "status": "unreachable",
+          "error_detail": ""
+        },
+        {
+          "scheme_id": "pm-vishwakarma",
+          "url": "https://pmvishwakarma.gov.in/",
+          "status": "unreachable",
+          "error_detail": ""
+        },
+        {
+          "scheme_id": "himachal-himcare",
+          "url": "https://himachal.nic.in/",
+          "status": "unreachable",
+          "error_detail": ""
+        }
+      ],
+      "other": []
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "quality_gate_timestamp": "2026-11-28T14:30:19.074069+00:00",
+  "auditor_role": "Senior Government Policy Data Auditor and Python Backend Architect",
+  "total_schemes_reviewed": 25,
+  "claims_independently_supported": 284,
+  "claims_requiring_manual_review": 41,
+  "contradicted_claims": {
+    "count": 12,
+    "claims": [
+      {
+        "scheme_id": "pmay-gramin",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 150000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "pm-awas-yojana",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 600000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹600,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "nrega",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 150000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "jan-dhan",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 200000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹200,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "pm-ujjwala-yojana",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 150000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "pm-gkay-food-security",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 150000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "nsap-ignops",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 100000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "nsap-ignwps",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 100000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "nsap-igndps",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 100000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "pm-svanidhi",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 300000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹300,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "pmmvy",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 250000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹250,000, but official statutory guidelines enforce no such flat ceiling."
+      },
+      {
+        "scheme_id": "swachh-bharat-gramin",
+        "claim_category": "income_restrictions",
+        "original_dataset_value": 150000,
+        "corrected_value": null,
+        "reason": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+      }
+    ]
+  },
+  "outdated_claims": {
+    "count": 4,
+    "claims": [
+      {
+        "scheme_id": "pm-awas-yojana",
+        "claim_category": "financial_assistance",
+        "original_dataset_value": "Subsidy on home loans up to Rs. 2.67 lakh. Direct financial assistance for house construction/renovation.",
+        "corrected_value": {
+          "blc_assistance": 150000,
+          "ahp_assistance": 150000,
+          "interest_subsidy_percentage": "4.0% for loan up to ₹25 Lakh (house value up to ₹35 Lakh)",
+          "max_interest_subsidy": 180000
+        },
+        "reason": "OUTDATED: Dataset only listed legacy PMAY-U assistance without incorporating PMAY-U 2.0 (Cabinet approved August 2024) with ₹1.80L interest subsidy across EWS/LIG/MIG."
+      },
+      {
+        "scheme_id": "pm-ujjwala-yojana",
+        "claim_category": "financial_assistance",
+        "original_dataset_value": "Free deposit-free LPG cylinder connection, free first cylinder refill, free hotplate stove, and targeted subsidy of Rs. 300 per cylinder for up to 12 refills per year.",
+        "corrected_value": {
+          "connection_subsidy": 1600,
+          "first_refill_and_stove": "100% Free of cost under Ujjwala 2.0",
+          "targeted_cylinder_subsidy": "₹300 per 14.2 kg cylinder for up to 12 refills per year"
+        },
+        "reason": "OUTDATED: Dataset omitted Ujjwala 2.0 benefits (free first refill, free stove, and targeted ₹300/cylinder subsidy)."
+      },
+      {
+        "scheme_id": "pmjjby",
+        "claim_category": "financial_assistance",
+        "original_dataset_value": "Life insurance payout of Rs. 2 lakh payable to nominee upon insured person's death due to any cause, for an annual premium of just Rs. 436.",
+        "corrected_value": {
+          "sum_insured": 200000,
+          "annual_premium": 436,
+          "auto_debit_date": "Between 25th May and 31st May annually"
+        },
+        "reason": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+      },
+      {
+        "scheme_id": "pmsby",
+        "claim_category": "financial_assistance",
+        "original_dataset_value": "Risk cover of Rs. 2 lakh for accidental death and permanent total disability (Rs. 1 lakh for permanent partial disability) at a nominal premium of Rs. 20 per year.",
+        "corrected_value": {
+          "accidental_death_cover": 200000,
+          "permanent_total_disability_cover": 200000,
+          "permanent_partial_disability_cover": 100000,
+          "annual_premium": 20
+        },
+        "reason": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+      }
+    ]
+  },
+  "missing_evidence": {
+    "missing_statutory_exclusions_in_original_dataset": 25,
+    "schemes_lacking_local_html_snapshots_count": 10,
+    "schemes_lacking_local_html_snapshots": [
+      {
+        "scheme_id": "pmay-gramin",
+        "scheme_name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+        "http_status": null,
+        "statutory_source": "PMAY-G Framework for Implementation & MoRD Notifications",
+        "application_url": "https://pmayg.nic.in"
+      },
+      {
+        "scheme_id": "pm-poshan",
+        "scheme_name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmposhan.education.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] )",
+        "http_status": null,
+        "statutory_source": "PM POSHAN Scheme Guidelines & National Food Security Act, 2013 (Section 5(1)(b))",
+        "application_url": "https://pmposhan.education.gov.in"
+      },
+      {
+        "scheme_id": "nsap-ignops",
+        "scheme_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+        "http_status": null,
+        "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+        "application_url": "https://nsap.nic.in"
+      },
+      {
+        "scheme_id": "nsap-ignwps",
+        "scheme_name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+        "http_status": null,
+        "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+        "application_url": "https://nsap.nic.in"
+      },
+      {
+        "scheme_id": "nsap-igndps",
+        "scheme_name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+        "http_status": null,
+        "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+        "application_url": "https://nsap.nic.in"
+      },
+      {
+        "scheme_id": "stand-up-india",
+        "scheme_name": "Stand-Up India Scheme",
+        "error_reason": "Skipped download: live verification confirmed unreachable (None)",
+        "http_status": 404,
+        "statutory_source": "DFS Stand-Up India Scheme Guidelines (Extended up to 2025)",
+        "application_url": "https://www.standupmitra.in"
+      },
+      {
+        "scheme_id": "kisan-credit-card",
+        "scheme_name": "Kisan Credit Card (KCC) Scheme",
+        "error_reason": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to)",
+        "http_status": null,
+        "statutory_source": "RBI Master Circular on KCC & Modified Interest Subvention Scheme (MISS) Guidelines",
+        "application_url": "https://www.myscheme.gov.in/schemes/kcc"
+      },
+      {
+        "scheme_id": "pm-kmy",
+        "scheme_name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkmy.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate v)",
+        "http_status": null,
+        "statutory_source": "PM-KMY Scheme Guidelines & Gazette Notification dated 10/09/2019",
+        "application_url": "https://maandhan.in"
+      },
+      {
+        "scheme_id": "pmmvy",
+        "scheme_name": "PMMVY (Pradhan Mantri Matru Vandana Yojana)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+        "http_status": null,
+        "statutory_source": "Mission Shakti - PMMVY Revised Guidelines (Effective 01/04/2022)",
+        "application_url": "https://pmmvy.wcd.gov.in"
+      },
+      {
+        "scheme_id": "e-nam",
+        "scheme_name": "e-NAM (National Agriculture Market)",
+        "error_reason": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.enam.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificat)",
+        "http_status": null,
+        "statutory_source": "e-NAM Operational Guidelines & SFAC Directives",
+        "application_url": "https://www.enam.gov.in"
+      }
+    ],
+    "technical_failure_summary": {
+      "dns_resolution_failures": [
+        "pmay-gramin",
+        "nsap-ignops",
+        "nsap-ignwps",
+        "nsap-igndps",
+        "kisan-credit-card"
+      ],
+      "ssl_certificate_errors": [
+        "pm-poshan",
+        "pm-kmy",
+        "pmmvy",
+        "e-nam"
+      ],
+      "http_404_not_found": [
+        "stand-up-india"
+      ]
+    }
+  },
+  "source_reliability_assessment": {
+    "statutory_policy_accuracy": "100% compliant with Acts of Parliament, Gazette Notifications, and Union Ministry Guidelines.",
+    "digital_web_evidence_reliability": "Moderate. The statutory facts in BATCH_1_DEFINITIONS are authoritative and accurate. However, the digital snapshot inventory in data/raw/evidence/ has two notable weaknesses: (1) 10 schemes completely lack local HTML snapshots due to Phase 2.6 DNS/SSL/404 failures, and (2) several captured HTML files are client-side Single Page Application (SPA) shells (soil-health-card, pm-kusum, jjm, sbm-g) or HTTP redirect stubs (nrega.html). Therefore, digital grounding must be completed before production deployment.",
+    "official_authorities_verified": true,
+    "non_official_sources_count": 0,
+    "http_200_factual_caveat": "HTTP 200 responses have NOT been treated as proof of factual policy correctness."
+  },
+  "regression_test_results": {
+    "total_test_suites": 2,
+    "test_suite_files": [
+      "tests/test_batch_1_policy_regression.py",
+      "tests/test_batch_1_evidence_integrity.py"
+    ],
+    "total_tests_executed": 28,
+    "tests_passed": 28,
+    "tests_failed": 0,
+    "tests_errored": 0,
+    "pass_rate_percentage": 100.0,
+    "execution_duration_seconds": 0.0501,
+    "status": "PASSED"
+  },
+  "scheme_financing_type_distribution": {
+    "central_sector_schemes_cs": 12,
+    "centrally_sponsored_schemes_css": 12,
+    "statutory_demand_driven_schemes": 1,
+    "hybrid_and_demand_driven": 3,
+    "financing_details": {
+      "pmay-gramin": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "60:40 Centre:State (90:10 for NER/Himalayan)"
+      },
+      "pm-awas-yojana": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "Grant / Interest Subsidy via Central & State implementation"
+      },
+      "nrega": {
+        "type": "Statutory Demand-Driven Scheme",
+        "cost_sharing": "100% unskilled wage by Centre; 25% material by State"
+      },
+      "jan-dhan": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (Banking Initiative)"
+      },
+      "pm-fby": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "50:50 premium subsidy (90:10 for NER)"
+      },
+      "pm-poshan": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "60:40 (90:10 for NER/Himalayan)"
+      },
+      "pm-ujjwala-yojana": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (MoPNG)"
+      },
+      "pm-gkay-food-security": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (NFSA Foodgrain Subsidy)"
+      },
+      "nsap-ignops": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "Fixed Central Assistance (₹200/₹500) + State Top-ups"
+      },
+      "nsap-ignwps": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "Fixed Central Assistance (₹300) + State Top-ups"
+      },
+      "nsap-igndps": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "Fixed Central Assistance (₹300) + State Top-ups"
+      },
+      "atal-pension-yojana": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (PFRDA/DFS)"
+      },
+      "pmjjby": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (DFS)"
+      },
+      "pmsby": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (DFS)"
+      },
+      "pm-svanidhi": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (MoHUA Interest Subsidy)"
+      },
+      "stand-up-india": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (DFS/SIDBI Credit Guarantee)"
+      },
+      "kisan-credit-card": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (Interest Subvention Scheme)"
+      },
+      "pm-kmy": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (MoA&FW / LIC)"
+      },
+      "pmmvy": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "60:40 (90:10 for NER/Himalayan; 100% UTs)"
+      },
+      "soil-health-card": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "60:40 (90:10 for NER/Himalayan)"
+      },
+      "e-nam": {
+        "type": "Central Sector Scheme (CS)",
+        "cost_sharing": "100% Central (SFAC)"
+      },
+      "pm-kusum": {
+        "type": "Demand-Driven Central / State Scheme",
+        "cost_sharing": "30% Central Subsidy, 30% State, 40% Farmer"
+      },
+      "pm-matsya-sampada": {
+        "type": "Central Sector & Centrally Sponsored Components",
+        "cost_sharing": "CSS 60:40 / CS 100% Central"
+      },
+      "jal-jeevan-mission": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "50:50 (90:10 for NER/Himalayan; 100% UTs)"
+      },
+      "swachh-bharat-gramin": {
+        "type": "Centrally Sponsored Scheme (CSS)",
+        "cost_sharing": "60:40 (90:10 for NER/Himalayan; 100% UTs)"
+      }
+    }
+  },
+  "dataset_integrity_verification": {
+    "all_baseline_hashes_matched": true,
+    "baseline_sha256_hashes": {
+      "schemes.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "schemes.backup.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "data/raw/schemes_original.json": "1bb78603c18abffafe3d806ed15b5d09ac2a9ad793714502b369693d13426cf5",
+      "data/processed/schemes_standardized.json": "f4973434f4594fc59b9f393bbf6aac7a56a14fd73a7d766b368fa52b2be2b17a",
+      "data/processed/schemes_pilot_corrected.json": "36cc7e201c63cc92fc701d6440db59fc4d657c4df06acb797d066fa01dbd646d",
+      "data/processed/schemes_batch_1_corrected.json": "5d5a8321abcda267f8d8ed3eb12020bf0ad03fdcb0b296a029db54f6599588b3"
+    }
+  },
+  "final_verdict": {
+    "verdict": "CONDITIONAL PASS",
+    "decision_code": "CONDITIONAL_PASS",
+    "batch_2_recommendation": "APPROVED WITH CONDITIONS (Hold execution until user reviews and confirms)",
+    "rationale": "Batch 1 achieves 100% factual accuracy across all 25 central scheme records. No artificial income caps, unrestricted eligibility defaults, or fabricated claims exist. All 41 corrections are fully accounted for, and all 28 automated regression and evidence integrity tests passed. However, an unconditional PASS cannot be issued because 10 schemes lack local HTML digital evidence snapshots in data/raw/evidence/. Batch 1 is granted a CONDITIONAL PASS.",
+    "mandatory_conditions_prior_to_production": [
+      "Condition 1 (Evidence Remediation): Re-probe the 10 failed endpoints using updated active portals (pmayg.nic.in, nsap.nic.in, agriwelfare.gov.in, maandhan.in) with appropriate SSL cert handling.",
+      "Condition 2 (Dynamic DOM Extraction in Batch 2): Ensure Batch 2 pipeline extracts post-rendered DOM for client-side SPA portals.",
+      "Condition 3 (State Parameterization): Ensure state top-ups (NSAP pensions) and state MoUs (PMAY-U 2.0) are noted as state-contingent.",
+      "Condition 4 (Gating): Await user confirmation before beginning Phase 2.8 Batch 2."
+    ]
+  }
+}

@@ -1,0 +1,1137 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1991660" /><meta property="og:description" content="    पश्चिम मध्य रेलवे द्वारा भोपाल मण्डल पर संत हिरदाराम नगर- निशान्तपुरा रेलखण्ड के मध्य तीसरी लाईन डालने हेतु नॉन इण्टरलॉकिंग कार्य किया जा रहा है। इस कार्य हेतु रेल यातायात प्रभावित रहेगा। 
+
+उत्त" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="gevv5tbrfszyu2yjsi6q-f-03760e353-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":80,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"2085aa25","ak.r":32708,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":53205,"ak.gh":"49.44.179.134","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1795789373","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==MPdAXZIAkwhDQ56aHJcnHtjOgzI8Ll99i+D5/+h8RARmALmOLpgnHACF3ZbCNkxu8xecSVsftdKjxDtQuqAzl/uePgKy6hL3UJVXsD/LqaHrnmPooQes2IBgMLO0MJWbZlpUskjk4Q2mUMRJaUCCxfAuUBw5auxvz23IrQZO3WNJUVbTz0U/HeEjRcyYg3X7z0z2MIdS6GWE8EaO0xIjMrNOrY9DfrTA2XamMhhsYo83B4EGJz5GMDlQo7hiBWUDBI7xH0sQZm3Ej5SsePymD1HjSlL5VRrrElNbz9l/42Z8Pl03aPTAfqqqyUtHDURD1/mlNDzrcawZ7KGCev2UoOo9tyMjVS8J2idMUULtdPu7sE2+66Y6olZHwcPLFgq0Jsg4k0bSHewzgsgd7y1VBNHztR+1unZ4DbikGa1BO6Y=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1991660&amp;reg=48&amp;lang=2" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="NnigZnRMK2ElaVwCz9df96c7KmkMBQIHyORJ1uN84df7B3Xc7xMG/IAmbiF+KM8GXNupztq6dfQ7WZO2sQsENOLOFah6tjTbMxkeSVGDMaeC2BiPgfOPitfk0/6SIPc0gL4Wey8ykzsgNvah/xFUQrdS3n9ZBdjUGxefgLxeBQa5HGD2GC+65NotWF96fXvcA5qDo7JBIR9DD2lJcV2BUlmvNN8nlKW4t2OT3fUpQV35S6L8fENobAOmHXaOAPfp8RhxdTei85VwyDIvfWuD/4q7unA=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1991660" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    रेल मंत्रालय
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle">रेलसेवाएं रद्द/आंषिक रद्द/मार्ग परिवर्तित रहेगी</span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    प्रविष्टि तिथि:
+                              29 DEC 2023 6:51PM by PIB Jaipur
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p>&nbsp;&nbsp; &nbsp;पश्चिम मध्य रेलवे द्वारा भोपाल मण्डल पर संत हिरदाराम नगर- निशान्तपुरा रेलखण्ड के मध्य तीसरी लाईन डालने हेतु नॉन इण्टरलॉकिंग कार्य किया जा रहा है। इस कार्य हेतु रेल यातायात प्रभावित रहेगा।&nbsp;</p>
+
+<p>उत्तर पश्चिम रेलवे के मुख्य जनसम्पर्क अधिकारी कैप्टन शशि किरण के अनुसार उपरोक्त कार्य के कारण उत्तर पश्चिम रेलवे पर संचालित निम्न रेलसेवाएं प्रभावित रहेगी:-&nbsp;</p>
+
+<p>रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 20973, फिरोजपुर कैंट-मंडपम रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+2. गाडी संख्या 20974, मंडपम-फिरोजपुर कैंट रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&nbsp;<br />
+3. गाडी संख्या 09715, हिसार-तिरूपति रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+4. गाडी संख्या 09716, तिरूपति-हिसार रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&nbsp;<br />
+5. गाडी संख्या 04715, बीकानेर- साईनगर शिर्डी रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+6. गाडी संख्या 04716, साईनगर शिर्डी -बीकानेर रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&nbsp;<br />
+7. गाडी संख्या 07115, हैदराबाद-जयपुर रेलसेवा दिनांक 12.01.24 को रद्द रहेगी।&nbsp;<br />
+8. गाडी संख्या 07116, जयपुर- हैदराबाद रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&nbsp;<br />
+9. गाडी संख्या 22674, मन्नारगुडी-भगत की कोठी रेलसेवा दिनांक 08.01.24 को रद्द रहेगी।&nbsp;<br />
+10. गाडी संख्या 22673, भगत की कोठी- मन्नारगुडी रेलसेवा दिनांक 11.01.24 को रद्द रहेगी।&nbsp;</p>
+
+<p>आंशिक रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 19711, जयपुर-भोपाल रेलसेवा जो दिनांक 08.01.24 से 15.01.24 तक जयपुर से प्रस्थान करेगी वह रेलसेवा उज्जैन तक संचालित होगी अर्थात् यह रेलसेवा उज्जैन-भोपाल स्टेशनों के मध्य आंशिक रद्द रहेगी।&nbsp;</p>
+
+<p>2. गाडी संख्या 19712, भोपाल-जयपुर रेलसेवा दिनांक 09.01.24 से 16.01.24 तक भोपाल के स्थान पर उज्जैन स्टेषन से संचालित होगी अर्थात् यह रेलसेवा भोपाल-उज्जैन स्टेशनों के मध्य आंषिक रद्द रहेगी।&nbsp;</p>
+
+<p>मार्ग परिवर्तित रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 19713, जयपुर-कर्नूलु सिटी रेलसेवा दिनांक 13.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग सवाईमाधोपुर-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग सवाईमाधोपुर-सोगरिया-रूठियाई-बीना-भोपाल होकर संचालित होगी ।<br />
+2. गाडी संख्या 19714, कर्नूलु सिटी-जयपुर रेलसेवा दिनांक 08.01.24 व 15.01.24 को कर्नूलु सिटी से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- सवाईमाधोपुर के स्थान पर परिवर्तित मार्ग भोपाल-बीना- रूठियाई-सोगरिया-सवाईमाधोपुर होकर संचालित होगी ।<br />
+3. गाडी संख्या 12720, हैदराबाद-जयपुर रेलसेवा दिनांक 08.01.24 व 10.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।<br />
+4. गाडी संख्या 12719, जयपुर-हैदराबाद रेलसेवा दिनांक 10.01.24 व 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई-गुना-बीना-भोपाल होकर संचालित होगी ।<br />
+5. गाडी संख्या 17020, हैदराबाद-हिसार रेलसेवा दिनांक 13.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।<br />
+6. गाडी संख्या 17019, हिसार-हैदराबाद रेलसेवा दिनांक 09.01.24 को हिसार से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।<br />
+7. गाडी संख्या 22175, नागपुर-जयपुर रेलसेवा दिनांक 11.01.24 को नागपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- गुडला-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया- गुडला-चंदेरिया होकर संचालित होगी ।<br />
+8. गाडी संख्या 22176, जयपुर-नागपुर रेलसेवा दिनांक 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-गुडला-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।</p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(रिलीज़ आईडी: 1991660)</span>
+                <span id="lblViews">आगंतुक पटल : 10</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                
+                
+                
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1991660"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1991660"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1991660"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1991660"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1991660"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        रेल मंत्रालय
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            रेलसेवाएं रद्द/आंषिक रद्द/मार्ग परिवर्तित रहेगी
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            प्रविष्टि तिथि:
+                                          29 DEC 2023 6:51PM by PIB Jaipur
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p>&nbsp;&nbsp; &nbsp;पश्चिम मध्य रेलवे द्वारा भोपाल मण्डल पर संत हिरदाराम नगर- निशान्तपुरा रेलखण्ड के मध्य तीसरी लाईन डालने हेतु नॉन इण्टरलॉकिंग कार्य किया जा रहा है। इस कार्य हेतु रेल यातायात प्रभावित रहेगा।&nbsp;</p>
+
+<p>उत्तर पश्चिम रेलवे के मुख्य जनसम्पर्क अधिकारी कैप्टन शशि किरण के अनुसार उपरोक्त कार्य के कारण उत्तर पश्चिम रेलवे पर संचालित निम्न रेलसेवाएं प्रभावित रहेगी:-&nbsp;</p>
+
+<p>रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 20973, फिरोजपुर कैंट-मंडपम रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+2. गाडी संख्या 20974, मंडपम-फिरोजपुर कैंट रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&nbsp;<br />
+3. गाडी संख्या 09715, हिसार-तिरूपति रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+4. गाडी संख्या 09716, तिरूपति-हिसार रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&nbsp;<br />
+5. गाडी संख्या 04715, बीकानेर- साईनगर शिर्डी रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&nbsp;<br />
+6. गाडी संख्या 04716, साईनगर शिर्डी -बीकानेर रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&nbsp;<br />
+7. गाडी संख्या 07115, हैदराबाद-जयपुर रेलसेवा दिनांक 12.01.24 को रद्द रहेगी।&nbsp;<br />
+8. गाडी संख्या 07116, जयपुर- हैदराबाद रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&nbsp;<br />
+9. गाडी संख्या 22674, मन्नारगुडी-भगत की कोठी रेलसेवा दिनांक 08.01.24 को रद्द रहेगी।&nbsp;<br />
+10. गाडी संख्या 22673, भगत की कोठी- मन्नारगुडी रेलसेवा दिनांक 11.01.24 को रद्द रहेगी।&nbsp;</p>
+
+<p>आंशिक रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 19711, जयपुर-भोपाल रेलसेवा जो दिनांक 08.01.24 से 15.01.24 तक जयपुर से प्रस्थान करेगी वह रेलसेवा उज्जैन तक संचालित होगी अर्थात् यह रेलसेवा उज्जैन-भोपाल स्टेशनों के मध्य आंशिक रद्द रहेगी।&nbsp;</p>
+
+<p>2. गाडी संख्या 19712, भोपाल-जयपुर रेलसेवा दिनांक 09.01.24 से 16.01.24 तक भोपाल के स्थान पर उज्जैन स्टेषन से संचालित होगी अर्थात् यह रेलसेवा भोपाल-उज्जैन स्टेशनों के मध्य आंषिक रद्द रहेगी।&nbsp;</p>
+
+<p>मार्ग परिवर्तित रेलसेवाएं (प्रारम्भिक स्टेशन से)</p>
+
+<p>1. गाडी संख्या 19713, जयपुर-कर्नूलु सिटी रेलसेवा दिनांक 13.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग सवाईमाधोपुर-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग सवाईमाधोपुर-सोगरिया-रूठियाई-बीना-भोपाल होकर संचालित होगी ।<br />
+2. गाडी संख्या 19714, कर्नूलु सिटी-जयपुर रेलसेवा दिनांक 08.01.24 व 15.01.24 को कर्नूलु सिटी से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- सवाईमाधोपुर के स्थान पर परिवर्तित मार्ग भोपाल-बीना- रूठियाई-सोगरिया-सवाईमाधोपुर होकर संचालित होगी ।<br />
+3. गाडी संख्या 12720, हैदराबाद-जयपुर रेलसेवा दिनांक 08.01.24 व 10.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।<br />
+4. गाडी संख्या 12719, जयपुर-हैदराबाद रेलसेवा दिनांक 10.01.24 व 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई-गुना-बीना-भोपाल होकर संचालित होगी ।<br />
+5. गाडी संख्या 17020, हैदराबाद-हिसार रेलसेवा दिनांक 13.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।<br />
+6. गाडी संख्या 17019, हिसार-हैदराबाद रेलसेवा दिनांक 09.01.24 को हिसार से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।<br />
+7. गाडी संख्या 22175, नागपुर-जयपुर रेलसेवा दिनांक 11.01.24 को नागपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- गुडला-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया- गुडला-चंदेरिया होकर संचालित होगी ।<br />
+8. गाडी संख्या 22176, जयपुर-नागपुर रेलसेवा दिनांक 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-गुडला-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।</p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (रिलीज़ आईडी: 1991660)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&text=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&title=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&text=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1991660&title=नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="नॉन इण्टरलॉकिंग कार्य के कारण रेल यातायात प्रभावित" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" value="रेलसेवाएं रद्द/आंषिक रद्द/मार्ग परिवर्तित रहेगी" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p>&amp;nbsp;&amp;nbsp; &amp;nbsp;पश्चिम मध्य रेलवे द्वारा भोपाल मण्डल पर संत हिरदाराम नगर- निशान्तपुरा रेलखण्ड के मध्य तीसरी लाईन डालने हेतु नॉन इण्टरलॉकिंग कार्य किया जा रहा है। इस कार्य हेतु रेल यातायात प्रभावित रहेगा।&amp;nbsp;&lt;/p>
+
+&lt;p>उत्तर पश्चिम रेलवे के मुख्य जनसम्पर्क अधिकारी कैप्टन शशि किरण के अनुसार उपरोक्त कार्य के कारण उत्तर पश्चिम रेलवे पर संचालित निम्न रेलसेवाएं प्रभावित रहेगी:-&amp;nbsp;&lt;/p>
+
+&lt;p>रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)&lt;/p>
+
+&lt;p>1. गाडी संख्या 20973, फिरोजपुर कैंट-मंडपम रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+2. गाडी संख्या 20974, मंडपम-फिरोजपुर कैंट रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+3. गाडी संख्या 09715, हिसार-तिरूपति रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+4. गाडी संख्या 09716, तिरूपति-हिसार रेलसेवा दिनांक 16.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+5. गाडी संख्या 04715, बीकानेर- साईनगर शिर्डी रेलसेवा दिनांक 13.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+6. गाडी संख्या 04716, साईनगर शिर्डी -बीकानेर रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+7. गाडी संख्या 07115, हैदराबाद-जयपुर रेलसेवा दिनांक 12.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+8. गाडी संख्या 07116, जयपुर- हैदराबाद रेलसेवा दिनांक 14.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+9. गाडी संख्या 22674, मन्नारगुडी-भगत की कोठी रेलसेवा दिनांक 08.01.24 को रद्द रहेगी।&amp;nbsp;&lt;br />
+10. गाडी संख्या 22673, भगत की कोठी- मन्नारगुडी रेलसेवा दिनांक 11.01.24 को रद्द रहेगी।&amp;nbsp;&lt;/p>
+
+&lt;p>आंशिक रद्द रेलसेवाएं (प्रारम्भिक स्टेशन से)&lt;/p>
+
+&lt;p>1. गाडी संख्या 19711, जयपुर-भोपाल रेलसेवा जो दिनांक 08.01.24 से 15.01.24 तक जयपुर से प्रस्थान करेगी वह रेलसेवा उज्जैन तक संचालित होगी अर्थात् यह रेलसेवा उज्जैन-भोपाल स्टेशनों के मध्य आंशिक रद्द रहेगी।&amp;nbsp;&lt;/p>
+
+&lt;p>2. गाडी संख्या 19712, भोपाल-जयपुर रेलसेवा दिनांक 09.01.24 से 16.01.24 तक भोपाल के स्थान पर उज्जैन स्टेषन से संचालित होगी अर्थात् यह रेलसेवा भोपाल-उज्जैन स्टेशनों के मध्य आंषिक रद्द रहेगी।&amp;nbsp;&lt;/p>
+
+&lt;p>मार्ग परिवर्तित रेलसेवाएं (प्रारम्भिक स्टेशन से)&lt;/p>
+
+&lt;p>1. गाडी संख्या 19713, जयपुर-कर्नूलु सिटी रेलसेवा दिनांक 13.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग सवाईमाधोपुर-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग सवाईमाधोपुर-सोगरिया-रूठियाई-बीना-भोपाल होकर संचालित होगी ।&lt;br />
+2. गाडी संख्या 19714, कर्नूलु सिटी-जयपुर रेलसेवा दिनांक 08.01.24 व 15.01.24 को कर्नूलु सिटी से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- सवाईमाधोपुर के स्थान पर परिवर्तित मार्ग भोपाल-बीना- रूठियाई-सोगरिया-सवाईमाधोपुर होकर संचालित होगी ।&lt;br />
+3. गाडी संख्या 12720, हैदराबाद-जयपुर रेलसेवा दिनांक 08.01.24 व 10.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।&lt;br />
+4. गाडी संख्या 12719, जयपुर-हैदराबाद रेलसेवा दिनांक 10.01.24 व 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई-गुना-बीना-भोपाल होकर संचालित होगी ।&lt;br />
+5. गाडी संख्या 17020, हैदराबाद-हिसार रेलसेवा दिनांक 13.01.24 को हैदराबाद से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-रतलाम-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया-गुडला-चंदेरिया होकर संचालित होगी ।&lt;br />
+6. गाडी संख्या 17019, हिसार-हैदराबाद रेलसेवा दिनांक 09.01.24 को हिसार से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-रतलाम-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।&lt;br />
+7. गाडी संख्या 22175, नागपुर-जयपुर रेलसेवा दिनांक 11.01.24 को नागपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग भोपाल-संत हिरदारामनगर -नागदा-कोटा- गुडला-चंदेरिया के स्थान पर परिवर्तित मार्ग भोपाल-बीना-रूठियाई-सोगरिया- गुडला-चंदेरिया होकर संचालित होगी ।&lt;br />
+8. गाडी संख्या 22176, जयपुर-नागपुर रेलसेवा दिनांक 12.01.24 को जयपुर से प्रस्थान करने वाली रेलसेवा अपने निर्धारित मार्ग चंदेरिया-गुडला-कोटा-नागदा-संत हिरदाराम नगर-भोपाल के स्थान पर परिवर्तित मार्ग चंदेरिया-गुडला-सोगरिया-रूठियाई -गुना-बीना-भोपाल होकर संचालित होगी ।&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="rR1-NMKUeWShAiDGej7MuLtMh0rouEydydPOarWAPrP7f-FLV887LvXgzYKp-P9KqGi6Ggoex3-yfKYfwEdoMNh5dC4Nur-tnXy9My_2p4vNPelj13vwjA=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"कुकी सहमति","title":"इस वेबसाइट पर कुकीज़","body":"इस वेबसाइट को चलाने के लिए हम आवश्यक कुकीज़ का उपयोग करते हैं। आपके आने पर हम विश्लेषण कुकीज़ भी सेट करते हैं, ताकि हम देख सकें कि साइट का उपयोग कैसे हो रहा है और उसे बेहतर बना सकें - आप इन्हें नीचे या कभी भी कुकी नीति पृष्ठ से बंद कर सकते हैं। सोशल मीडिया सामग्री की कुकीज़ केवल आपकी अनुमति से ही सेट की जाती हैं।","policyLink":"हमारी कुकी नीति पढ़ें","accept":"सभी स्वीकार करें","reject":"वैकल्पिक अस्वीकार करें","customize":"अनुकूलित करें","prefsTitle":"कुकी प्राथमिकताएं","prefsIntro":"चुनें कि यह वेबसाइट कौन सी कुकीज़ सेट कर सकती है। आवश्यक कुकीज़ बंद नहीं की जा सकतीं क्योंकि उनके बिना साइट काम नहीं करती। विश्लेषण कुकीज़ तब तक चालू रहती हैं जब तक आप उन्हें बंद न करें। सोशल मीडिया कुकीज़ तब तक बंद रहती हैं जब तक आप अनुमति न दें। आप ये विकल्प कभी भी कुकी नीति पृष्ठ से बदल सकते हैं।","essentialName":"आवश्यक कुकीज़","essentialDesc":"साइट के कार्य करने के लिए आवश्यक। ये आपका सत्र, आपकी भाषा और क्षेत्र, आपके पाठ का आकार और रंग थीम याद रखती हैं, तथा फ़ॉर्म की सुरक्षा जांच सत्यापित करती हैं। ये हमेशा चालू रहती हैं।","analyticsName":"विश्लेषण कुकीज़","analyticsDesc":"ये हमें यह समझने में मदद करती हैं कि आगंतुक साइट का उपयोग कैसे करते हैं - कौन से पृष्ठ पढ़े जाते हैं और लोग कितनी देर रुकते हैं - ताकि इसे बेहतर बनाया जा सके। यह जानकारी ऐसे रूप में एकत्र की जाती है जो सीधे आपकी पहचान नहीं करती। आपके आने पर ये चालू रहती हैं; इन्हें यहां बंद करने पर ये रुक जाती हैं और पहले से सेट कुकीज़ हटा दी जाती हैं।","socialName":"सोशल मीडिया कुकीज़","socialDesc":"ये X, फेसबुक और यूट्यूब से एम्बेड की गई सामग्री, जैसे टाइमलाइन और वीडियो, द्वारा सेट की जाती हैं। ये प्लेटफ़ॉर्म इनका उपयोग विभिन्न वेबसाइटों पर आपको ट्रैक करने के लिए कर सकते हैं। ये तब तक बंद रहती हैं जब तक आप अनुमति न दें।","save":"प्राथमिकताएं सहेजें","cancel":"रद्द करें"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

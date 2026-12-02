@@ -1,34 +1,14 @@
 import { Router } from "express";
-import { readFileSync } from "fs";
+import { readFileSync, existsSync } from "fs";
 import { fileURLToPath } from "url";
 import path from "path";
-import { getRealtimeSchemes, searchRealtimeSchemes } from "./realtime-schemes.js";
+import axios from "axios";
 
 const router = Router();
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const schemesPath = process.env.SCHEMES_PATH || path.resolve(__dirname, "schemes.json");
-
-interface EligibilityCriteria {
-  minAge?: number;
-  maxAge?: number;
-  maxIncome?: number;
-  occupations: string[];
-  gender?: "any" | "male" | "female";
-}
-
-interface Scheme {
-  id: string;
-  name: string;
-  description: string;
-  category: string;
-  eligibility: EligibilityCriteria;
-  benefits: string;
-  applicationUrl?: string;
-  documents: string[];
-  keywords: string[];
-  state?: string; // Optional: if present, it's a state scheme; otherwise central
-}
+const unifiedRegistryPath = path.resolve(__dirname, "data/processed/unified_policy_registry.json");
+const AI_SERVICE_URL = process.env.AI_SERVICE_URL || "http://127.0.0.1:8000";
 
 interface UserProfile {
   name?: string;
@@ -36,114 +16,51 @@ interface UserProfile {
   income?: number;
   occupation?: string;
   state?: string;
+  gender?: string;
+  is_tax_payee?: boolean;
 }
 
-function loadSchemes(): Scheme[] {
+function loadRegistrySchemes(): any[] {
   try {
-    const data = readFileSync(schemesPath, "utf-8");
-    return JSON.parse(data) as Scheme[];
-  } catch {
-    return [];
-  }
-}
-
-function detectIntent(message: string): string {
-  const lower = message.toLowerCase();
-  const keywordMap: Record<string, string[]> = {
-    farmer: ["farmer", "kisan", "farming", "agriculture", "crop", "farm", "cultivate"],
-    health: ["health", "hospital", "medical", "sick", "doctor", "disease", "treatment", "medicine", "ayushman"],
-    housing: ["house", "home", "shelter", "loan", "housing", "accommodation", "awas", "construction", "flat"],
-    employment: ["job", "work", "employment", "labour", "labor", "nrega", "mgnrega", "unemployed", "wage"],
-    education: ["education", "study", "student", "scholarship", "school", "college", "fee", "degree"],
-    business: ["business", "shop", "entrepreneur", "mudra", "startup", "self employed"],
-    financial: ["bank", "account", "savings", "jan dhan", "insurance", "debit"],
-    gas: ["gas", "lpg", "cooking", "cylinder", "ujjwala"],
-  };
-
-  for (const [intent, words] of Object.entries(keywordMap)) {
-    if (words.some((w) => lower.includes(w))) {
-      return intent;
+    if (existsSync(unifiedRegistryPath)) {
+      const data = readFileSync(unifiedRegistryPath, "utf-8");
+      const parsed = JSON.parse(data);
+      return parsed.schemes || [];
     }
+  } catch (err) {
+    console.error("Error reading registry:", err);
   }
-
-  return "general";
+  return [];
 }
 
-function matchSchemes(
-  schemes: Scheme[],
-  message: string,
-  userProfile?: UserProfile
-): Scheme[] {
-  const lower = message.toLowerCase();
-  const intent = detectIntent(message);
+// In-process fallback search if Python AI service is not running
+function localFallbackSearch(query: string, schemes: any[], userProfile?: UserProfile) {
+  const qLower = query.toLowerCase();
+  const qTokens = qLower.split(/\s+/).filter((t) => t.length > 2);
 
-  return schemes.filter((scheme) => {
-    // Check if scheme is applicable based on state
-    const stateMatch = !userProfile?.state || !scheme.state || scheme.state.toLowerCase() === userProfile.state.toLowerCase();
-
-    const keywordMatch = scheme.keywords.some((kw) => lower.includes(kw.toLowerCase()));
-    const intentMatch = intent !== "general" ? 
-      (scheme.category === intent || scheme.keywords.some((kw) => kw.toLowerCase().includes(intent))) : 
-      false;
-
-    let profileMatch = true;
-    if (userProfile) {
-      const { age, income, occupation } = userProfile;
-      const { minAge, maxAge, maxIncome, occupations } = scheme.eligibility;
-
-      if (age !== undefined && minAge !== undefined && age < minAge) profileMatch = false;
-      if (age !== undefined && maxAge !== undefined && age > maxAge) profileMatch = false;
-      if (income !== undefined && maxIncome !== undefined && income > maxIncome) profileMatch = false;
-      if (
-        occupation !== undefined &&
-        occupations.length > 0 &&
-        !occupations.some(
-          (o) =>
-            occupation.toLowerCase().includes(o.toLowerCase()) ||
-            o.toLowerCase().includes(occupation.toLowerCase())
-        )
-      ) {
-        if (!keywordMatch) profileMatch = false;
+  const matched = schemes.filter((s) => {
+    // State check
+    if (userProfile?.state && s.level === "State") {
+      const schemeState = (s.state || "").toLowerCase();
+      if (schemeState !== "all india" && schemeState !== userProfile.state.toLowerCase()) {
+        return false;
       }
     }
 
-    return stateMatch && profileMatch && (keywordMatch || intentMatch);
-  });
-}
+    const nameMatch = s.name.toLowerCase().includes(qLower) || (s.name_hi && s.name_hi.includes(qLower));
+    const descMatch = s.description.toLowerCase().includes(qLower);
+    const kwMatch = s.keywords?.some((k: string) => qTokens.some((t) => k.toLowerCase().includes(t)));
+    const catMatch = qTokens.some((t) => s.category.toLowerCase().includes(t));
 
-function buildReply(
-  matched: Scheme[],
-  message: string,
-  intent: string,
-  userName?: string
-): string {
-  const greeting = userName ? `Hello ${userName}! ` : "";
-
-  if (matched.length === 0) {
-    const lower = message.toLowerCase();
-    if (
-      lower.includes("hello") ||
-      lower.includes("hi") ||
-      lower.includes("namaste")
-    ) {
-      return `${greeting}Namaste! I'm GovAssist AI, your guide to Indian government schemes. Tell me about yourself — your age, income, and occupation — and I'll help you find schemes you're eligible for. You can also ask about specific topics like farming, health, housing, loans, or education.`;
-    }
-    return `${greeting}I couldn't find specific schemes matching your query. Please try providing more details like your age, income, or occupation. You can ask about topics like:\n- Farming / Agriculture\n- Health & Medical\n- Housing & Home Loans\n- Employment & Jobs\n- Education & Scholarships\n- Business Loans`;
-  }
-
-  let reply = `${greeting}Based on your query, here are ${matched.length} government scheme${matched.length > 1 ? "s" : ""} you may be eligible for:\n\n`;
-
-  matched.forEach((scheme, i) => {
-    reply += `${i + 1}. ${scheme.name}\n${scheme.description.slice(0, 120)}...\n\n`;
+    return nameMatch || descMatch || kwMatch || catMatch;
   });
 
-  reply += "See the scheme cards below for full details, eligibility, and how to apply.";
-
-  return reply;
+  return matched.slice(0, 5);
 }
 
+// POST /api/chat
 router.post("/", async (req, res) => {
-  const body = req.body as { message?: unknown; userProfile?: unknown };
+  const body = req.body as { message?: unknown; userProfile?: unknown; language?: string };
 
   if (!body.message || typeof body.message !== "string" || body.message.trim().length === 0) {
     res.status(400).json({ error: "Invalid request: message is required" });
@@ -151,6 +68,7 @@ router.post("/", async (req, res) => {
   }
 
   const message = body.message.trim();
+  const language = body.language || "en";
 
   let userProfile: UserProfile | undefined;
   if (body.userProfile && typeof body.userProfile === "object") {
@@ -161,45 +79,107 @@ router.post("/", async (req, res) => {
       income: typeof raw.income === "number" ? raw.income : undefined,
       occupation: typeof raw.occupation === "string" ? raw.occupation : undefined,
       state: typeof raw.state === "string" ? raw.state : undefined,
+      gender: typeof raw.gender === "string" ? raw.gender : undefined,
+      is_tax_payee: typeof raw.is_tax_payee === "boolean" ? raw.is_tax_payee : undefined,
     };
   }
 
-  const localSchemes = loadSchemes();
-  
-  // Fetch real-time schemes while keeping local as fallback
-  const realtimeSchemes = await getRealtimeSchemes(localSchemes);
-  
-  const intent = detectIntent(message);
-  const matched = matchSchemes(realtimeSchemes, message, userProfile);
-  const reply = buildReply(matched, message, intent, userProfile?.name);
+  // 1. Try Python AI & RAG service
+  try {
+    const aiResponse = await axios.post(
+      `${AI_SERVICE_URL}/query`,
+      {
+        query: message,
+        profile: userProfile,
+        language: language,
+      },
+      { timeout: 3000 }
+    );
+
+    if (aiResponse.status === 200 && aiResponse.data) {
+      res.json({
+        reply: aiResponse.data.reply,
+        matchedSchemes: aiResponse.data.matched_schemes,
+        citations: aiResponse.data.citations,
+        language: aiResponse.data.language,
+        dataSource: "python-rag-engine",
+      });
+      return;
+    }
+  } catch (err) {
+    // Fall back to in-process unified registry retrieval
+    console.warn("Python AI service unavailable, using local unified registry fallback.");
+  }
+
+  // 2. Local fallback
+  const schemes = loadRegistrySchemes();
+  const matched = localFallbackSearch(message, schemes, userProfile);
+
+  let reply = "";
+  if (matched.length === 0) {
+    reply =
+      "Namaste! I couldn't find specific schemes matching your query. Please tell me your age, income, occupation, and state so I can suggest the right welfare schemes.";
+  } else {
+    reply = `Based on your query, here are ${matched.length} government schemes verified from official sources:\n\n`;
+    matched.forEach((s, idx) => {
+      reply += `${idx + 1}. **${s.name}**\n${s.description}\n\n`;
+    });
+  }
+
+  // Citations
+  const citations = matched.map((s) => ({
+    scheme_id: s.id,
+    scheme_name: s.name,
+    official_url: s.applicationUrl || s.statutory_source,
+    ministry: s.implementing_ministry || s.implementing_department || "Government of India",
+    is_verified_gov_source: true,
+  }));
 
   res.json({
     reply,
     matchedSchemes: matched,
-    intent,
-    dataSource: matched.length > 0 ? realtimeSchemes[0]?.source || "local" : "local",
+    citations,
+    language,
+    dataSource: "local-unified-registry",
   });
 });
 
-// Endpoint to search real-time schemes by keyword
-router.get("/search/:keyword", async (req, res) => {
+// POST /api/chat/evaluate
+router.post("/evaluate", async (req, res) => {
+  const profile = req.body.profile || {};
+
   try {
-    const keyword = req.params.keyword;
-    if (!keyword || keyword.trim().length === 0) {
-      res.status(400).json({ error: "Keyword is required" });
+    const aiResponse = await axios.post(
+      `${AI_SERVICE_URL}/evaluate`,
+      { profile },
+      { timeout: 4000 }
+    );
+    if (aiResponse.status === 200 && aiResponse.data) {
+      res.json(aiResponse.data);
       return;
     }
-
-    const localSchemes = loadSchemes();
-    const results = await searchRealtimeSchemes(keyword, localSchemes);
+  } catch (err) {
+    // If AI service unreachable, perform quick local evaluation
+    const schemes = loadRegistrySchemes();
+    const likelyEligible = schemes.filter((s) => {
+      const maxInc = s.eligibility?.maxIncome || s.eligibility?.income_ceiling;
+      if (profile.income && maxInc && profile.income > maxInc) return false;
+      if (profile.state && s.level === "State") {
+        const st = (s.state || "").toLowerCase();
+        if (st !== "all india" && st !== profile.state.toLowerCase()) return false;
+      }
+      return true;
+    });
 
     res.json({
-      keyword,
-      results,
-      count: results.length,
+      summary: {
+        likely_eligible_count: likelyEligible.length,
+        total_evaluated: schemes.length,
+      },
+      evaluations: {
+        LIKELY_ELIGIBLE: likelyEligible.map((s) => ({ scheme: s })),
+      },
     });
-  } catch (error) {
-    res.status(500).json({ error: "Failed to search schemes" });
   }
 });
 

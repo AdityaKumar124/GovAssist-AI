@@ -1,201 +1,795 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GovAssist AI</title>
+    <title>GovAssist AI — Intelligent Welfare Scheme Discovery & Eligibility</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
+    <a href="#mainContent" class="skip-link">Skip to main content</a>
 
-    <!-- Header -->
-    <header class="header">
-      <div class="header-left">
-        <button class="btn btn-icon" id="historyToggleBtn" aria-label="Toggle history sidebar">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" role="banner">
+      <div class="nav-inner">
+        <button class="nav-brand" data-nav="home" aria-label="GovAssist AI Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-i18n="brand.name">GovAssist AI</span>
+            <span class="brand-tag" data-i18n="brand.tagline">Civic Benefits Intelligence</span>
+          </span>
         </button>
-      </div>
-      <div class="header-brand">
-        <span class="header-dot"></span>
-        <div>
-          <h1 class="header-title">GovAssist AI</h1>
-          <p class="header-subtitle">Your Indian Government Schemes Guide</p>
-        </div>
-      </div>
-      <div class="header-right">
-        <button class="btn btn-icon" id="themeToggleBtn" aria-label="Toggle dark mode">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sun-icon"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <div class="language-selector">
-          <button class="btn btn-outline btn-language" id="languageToggleBtn" aria-label="Toggle language">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
-            <span id="languageLabel">EN</span>
-          </button>
-          <div class="language-dropdown" id="languageDropdown">
-            <button class="language-option" data-lang="en">English</button>
-            <button class="language-option" data-lang="hi">हिंदी</button>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <button class="nav-link active" data-nav="home" data-i18n="nav.home">Home</button>
+          <button class="nav-link" data-nav="assistant" data-i18n="nav.assistant">AI Assistant</button>
+          <button class="nav-link" data-nav="explore" data-i18n="nav.explore">Explore Schemes</button>
+          <button class="nav-link" data-nav="eligibility" data-i18n="nav.eligibility">Check Eligibility</button>
+        </nav>
+
+        <div class="nav-controls">
+          <div class="lang-switch" role="group" aria-label="Language selector">
+            <button class="lang-pill active" id="langEnBtn" data-lang="en">EN</button>
+            <button class="lang-pill" id="langHiBtn" data-lang="hi">हिन्दी</button>
           </div>
+
+          <button class="ctrl-btn ctrl-btn-icon" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+
+          <button class="ctrl-btn profile-trigger" id="profileBtn" aria-label="Open Citizen Profile">
+            <span class="profile-avatar-dot" id="profileAvatarDot">C</span>
+            <span id="profileTriggerText" data-i18n="nav.profile">Profile</span>
+          </button>
         </div>
-        <button class="btn btn-outline btn-new-chat" id="newChatBtn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          <span class="btn-text" data-i18n="header.newChat">New Chat</span>
-        </button>
-        <button class="btn btn-outline" id="profileBtn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
-          <span class="btn-text" data-i18n="header.profile">Profile</span>
-        </button>
       </div>
     </header>
 
-    <!-- History Sidebar -->
-    <div class="history-sidebar" id="historySidebar">
-      <div class="history-header">
-        <div class="history-header-top">
-          <h2 class="history-title" data-i18n="history.title">Chat History</h2>
-          <button class="close-btn" id="closeHistorySidebar" aria-label="Close history sidebar">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    <!-- Main Application Workspace -->
+    <main class="app-main" id="mainContent">
+      <!-- ====================================================
+           VIEW 1: HOME LANDING EXPERIENCE
+           ==================================================== -->
+      <section class="view-section active" id="viewHome" aria-labelledby="heroHeading">
+        <div class="hero-wrapper">
+          <div class="hero-grid-bg" aria-hidden="true"></div>
+          <div class="container">
+            <div class="hero-content">
+              <div class="hero-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.eyebrow">AI-Powered Scheme Discovery & Eligibility</span>
+              </div>
+
+              <h1 class="hero-title" id="heroHeading">
+                <span data-i18n="hero.titleLine1">Government Benefits,</span><br />
+                <span class="hero-title-accent" data-i18n="hero.titleLine2">Made Simple.</span>
+              </h1>
+
+              <p class="hero-subtitle" data-i18n="hero.subtitle">
+                Discover government schemes, understand your eligibility and find the benefits you deserve — all through one intelligent assistant.
+              </p>
+
+              <!-- Primary Perplexity-style Search Composer -->
+              <form class="hero-search-form" id="heroSearchForm" role="search">
+                <span class="hero-search-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                </span>
+                <label for="heroSearchInput" class="sr-only">Ask anything about government schemes</label>
+                <input
+                  id="heroSearchInput"
+                  class="hero-search-input"
+                  type="text"
+                  data-i18n-placeholder="hero.searchPlaceholder"
+                  placeholder="Ask anything about government schemes..."
+                  autocomplete="off"
+                />
+                <button type="button" class="hero-mic-btn" id="heroMicBtn" aria-label="Voice search" title="Voice input" style="display:none;">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                    <line x1="12" x2="12" y1="19" y2="22" />
+                  </svg>
+                </button>
+                <button type="submit" class="btn btn-primary" id="heroSearchSubmit">
+                  <span data-i18n="hero.searchBtn">Ask AI</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </form>
+
+              <div class="hero-examples">
+                <span class="hero-examples-label" data-i18n="hero.examplesLabel">Try an example:</span>
+                <button type="button" class="example-chip" data-example-key="hero.ex1" data-query="Find scholarships for students.">Find scholarships for students.</button>
+                <button type="button" class="example-chip" data-example-key="hero.ex2" data-query="Government schemes for farmers.">Government schemes for farmers.</button>
+                <button type="button" class="example-chip" data-example-key="hero.ex3" data-query="Housing assistance for low-income families.">Housing assistance for low-income families.</button>
+                <button type="button" class="example-chip" data-example-key="hero.ex4" data-query="Women empowerment schemes.">Women empowerment schemes.</button>
+                <button type="button" class="example-chip" data-example-key="hero.ex5" data-query="Health insurance benefits.">Health insurance benefits.</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Trust & Statistics Band -->
+        <div class="trust-section">
+          <div class="container">
+            <div class="stats-grid" aria-label="Registry Statistics">
+              <div class="stat-tile">
+                <div class="stat-value" id="statTotalSchemes">—</div>
+                <div class="stat-label" data-i18n="trust.totalSchemes">Verified Schemes</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value" id="statCentralSchemes">—</div>
+                <div class="stat-label" data-i18n="trust.centralSchemes">Central Schemes</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value" id="statStateSchemes">—</div>
+                <div class="stat-label" data-i18n="trust.stateSchemes">State Schemes</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value" id="statStatesCovered">—</div>
+                <div class="stat-label" data-i18n="trust.statesCovered">States & UTs Covered</div>
+              </div>
+            </div>
+
+            <div class="transparency-callout">
+              <div class="transparency-text-wrap">
+                <span class="transparency-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </span>
+                <p class="transparency-copy" data-i18n="trust.transparencyBanner">
+                  GovAssist AI is an independent AI public-service assistant and is not an official Government of India portal. All scheme details and links are compiled from official statutory guidelines and government portals (.gov.in / .nic.in).
+                </p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" data-nav="transparency" data-i18n="trust.viewAuditBtn">
+                View Data Sources & Policy Audit
+              </button>
+            </div>
+
+            <!-- Primary Workflow Shortcuts -->
+            <div class="capabilities-grid">
+              <button type="button" class="capability-card" data-nav="assistant">
+                <span class="capability-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </span>
+                <span class="capability-title" data-i18n="nav.assistant">AI Assistant</span>
+                <span class="capability-desc">Ask in English, Hindi, or Hinglish and get grounded policy summaries with statutory citations.</span>
+              </button>
+
+              <button type="button" class="capability-card" data-nav="explore">
+                <span class="capability-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="7" height="7" x="3" y="3" rx="1" />
+                    <rect width="7" height="7" x="14" y="3" rx="1" />
+                    <rect width="7" height="7" x="14" y="14" rx="1" />
+                    <rect width="7" height="7" x="3" y="14" rx="1" />
+                  </svg>
+                </span>
+                <span class="capability-title" data-i18n="nav.explore">Explore Schemes</span>
+                <span class="capability-desc">Filter Central and State schemes by category, residence, and eligibility limits.</span>
+              </button>
+
+              <button type="button" class="capability-card" data-nav="eligibility">
+                <span class="capability-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </span>
+                <span class="capability-title" data-i18n="nav.eligibility">Check Eligibility</span>
+                <span class="capability-desc">Run a 4-step deterministic evaluation across the full policy registry with clear criteria feedback.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           VIEW 2: AI SCHEME ASSISTANT (Two-Column Workspace)
+           ==================================================== -->
+      <section class="view-section" id="viewAssistant" aria-label="AI Scheme Assistant">
+        <div class="assistant-shell">
+          <!-- Left Conversations Sidebar -->
+          <aside class="chat-sidebar" id="chatSidebar" aria-label="Conversation History">
+            <div class="sidebar-top">
+              <div class="sidebar-header-row">
+                <button class="btn btn-primary" id="newChatBtn" style="flex:1;">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                  <span data-i18n="assistant.newChat">New conversation</span>
+                </button>
+                <button class="ctrl-btn ctrl-btn-icon" id="sidebarCollapseBtn" aria-label="Collapse sidebar" title="Collapse sidebar">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="18" height="18" x="3" y="3" rx="2" />
+                    <path d="M9 3v18" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="sidebar-list-wrap" id="sidebarSessionsList">
+              <!-- Populated dynamically: Saved & Recent chats -->
+            </div>
+
+            <div class="sidebar-footer">
+              <button class="btn btn-ghost btn-sm" id="clearHistoryBtn" style="width:100%; justify-content:flex-start; color:var(--error);">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+                </svg>
+                <span data-i18n="assistant.clearAll">Clear conversations</span>
+              </button>
+            </div>
+          </aside>
+
+          <!-- Main Chat Workspace -->
+          <div class="chat-main">
+            <div class="chat-topbar">
+              <div class="chat-topbar-left">
+                <button class="ctrl-btn ctrl-btn-icon" id="sidebarExpandBtn" aria-label="Toggle conversations sidebar" title="Conversations">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" x2="21" y1="6" y2="6" />
+                    <line x1="3" x2="21" y1="12" y2="12" />
+                    <line x1="3" x2="21" y1="18" y2="18" />
+                  </svg>
+                </button>
+                <span class="badge badge-neutral" id="assistantProfileChip">All India · Any Profile</span>
+              </div>
+              <span class="badge badge-info" id="assistantEngineBadge">Hybrid RAG + Guardrails</span>
+            </div>
+
+            <div class="chat-scroll-area" id="chatScrollArea">
+              <div class="chat-thread-container">
+                <!-- Welcome Screen -->
+                <div class="assistant-welcome" id="assistantWelcome">
+                  <h2 class="welcome-title" data-i18n="assistant.welcomeTitle">Hello! How can I help you today?</h2>
+                  <p class="welcome-subtitle" data-i18n="assistant.welcomeSubtitle">
+                    Explore government benefits with intelligent, personalized assistance.
+                  </p>
+
+                  <div class="welcome-cards-grid">
+                    <button type="button" class="welcome-card" data-prompt="What education and scholarship schemes are available for students?">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        <span data-i18n="assistant.catEducation">Education & Scholarships</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catEducationDesc">Post-matric grants, fellowships & student loans</span>
+                    </button>
+
+                    <button type="button" class="welcome-card" data-prompt="What government schemes are available for farmers and agriculture?">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+                        <span data-i18n="assistant.catAgriculture">Agriculture & Farmers</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catAgricultureDesc">Direct income support, crop insurance & credit</span>
+                    </button>
+
+                    <button type="button" class="welcome-card" data-prompt="Tell me about women and child welfare schemes and financial savings certificates.">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <span data-i18n="assistant.catWomen">Women & Child Welfare</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catWomenDesc">Maternity support, savings & girl child schemes</span>
+                    </button>
+
+                    <button type="button" class="welcome-card" data-prompt="What healthcare and medical insurance schemes cover hospital treatment?">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--error)" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        <span data-i18n="assistant.catHealth">Healthcare</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catHealthDesc">Cashless hospitalization, dialysis & generic meds</span>
+                    </button>
+
+                    <button type="button" class="welcome-card" data-prompt="Explain PMAY-U 2.0 home loan interest subsidy and rural housing schemes.">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--info)" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        <span data-i18n="assistant.catHousing">Housing</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catHousingDesc">Urban interest subsidy & rural housing grants</span>
+                    </button>
+
+                    <button type="button" class="welcome-card" data-prompt="What employment, skill training, and artisan support schemes exist?">
+                      <span class="welcome-card-title">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        <span data-i18n="assistant.catEmployment">Employment & Skills</span>
+                      </span>
+                      <span class="welcome-card-desc" data-i18n="assistant.catEmploymentDesc">Skill training, artisan credit & guaranteed wages</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Messages Thread -->
+                <div class="messages-list" id="messagesList" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <!-- Floating Input Composer -->
+            <div class="composer-dock">
+              <div class="composer-box">
+                <label for="chatComposerInput" class="sr-only">Message GovAssist AI</label>
+                <textarea
+                  id="chatComposerInput"
+                  class="composer-textarea"
+                  rows="1"
+                  data-i18n-placeholder="assistant.inputPlaceholder"
+                  placeholder="Ask about eligibility, financial assistance, or how to apply... (Enter to send, Shift+Enter for new line)"
+                ></textarea>
+                <div class="composer-toolbar">
+                  <div class="composer-hints" id="composerTopicHints">
+                    <span>Enter to send · Shift+Enter for new line</span>
+                  </div>
+                  <div class="composer-buttons">
+                    <button type="button" class="ctrl-btn ctrl-btn-icon" id="chatMicBtn" aria-label="Voice input" title="Voice input" style="display:none;">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+                    </button>
+                    <button type="button" class="btn btn-primary btn-sm" id="chatSendBtn" disabled>
+                      <span>Send</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           VIEW 3: EXPLORE SCHEMES
+           ==================================================== -->
+      <section class="view-section" id="viewExplore" aria-labelledby="exploreHeading">
+        <div class="page-section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h1 class="section-title" id="exploreHeading" data-i18n="explorer.title">Explore Government Schemes</h1>
+                <p class="section-subtitle" data-i18n="explorer.subtitle">
+                  Discover welfare programs and government benefits designed for citizens across India.
+                </p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="mobileFilterToggleBtn" style="display:none;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                <span data-i18n="explorer.filtersBtn">Filters</span>
+              </button>
+            </div>
+
+            <!-- Filter Toolbar -->
+            <div class="explorer-toolbar">
+              <div class="explorer-top-row">
+                <div class="search-input-wrap">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <label for="explorerSearchInput" class="sr-only">Search schemes</label>
+                  <input
+                    id="explorerSearchInput"
+                    type="text"
+                    class="input"
+                    data-i18n-placeholder="explorer.searchPlaceholder"
+                    placeholder="Search schemes in English or Hindi (e.g., PM-KISAN, आवास)..."
+                  />
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="explorerClearBtn" data-i18n="explorer.clearFilters">
+                  Clear all filters
+                </button>
+              </div>
+
+              <div class="explorer-filters-row" id="explorerFiltersRow">
+                <select id="filterCategory" class="select" aria-label="Filter by category">
+                  <option value="" data-i18n="explorer.allCategories">All Categories</option>
+                  <option value="agriculture">Agriculture & Farming</option>
+                  <option value="health">Health & Medical</option>
+                  <option value="housing">Housing & Urban/Rural</option>
+                  <option value="education">Education & Scholarships</option>
+                  <option value="women_and_child">Women & Child Welfare</option>
+                  <option value="social_welfare">Social Welfare & Pensions</option>
+                  <option value="finance">Finance & Credit</option>
+                  <option value="skills_and_training">Skills & Training</option>
+                  <option value="employment">Employment & Labour</option>
+                </select>
+
+                <select id="filterLevel" class="select" aria-label="Filter by government level">
+                  <option value="" data-i18n="explorer.allLevels">All Levels</option>
+                  <option value="Central" data-i18n="explorer.centralOnly">Central Government</option>
+                  <option value="State" data-i18n="explorer.stateOnly">State Government</option>
+                </select>
+
+                <select id="filterState" class="select" aria-label="Filter by state">
+                  <option value="" data-i18n="explorer.allStates">All States & UTs</option>
+                </select>
+
+                <select id="filterEligibility" class="select" aria-label="Filter by eligibility criteria">
+                  <option value="" data-i18n="explorer.allEligibility">All Eligibility Rules</option>
+                  <option value="no_income_cap" data-i18n="explorer.noIncomeCap">No Flat Income Cap</option>
+                  <option value="income_3l" data-i18n="explorer.incomeUnder3L">Income Limit ≤ ₹3,00,000</option>
+                  <option value="income_8l" data-i18n="explorer.incomeUnder8L">Income Limit ≤ ₹8,00,000</option>
+                  <option value="women_only" data-i18n="explorer.womenFocused">Women-Focused</option>
+                </select>
+
+                <select id="filterSort" class="select" aria-label="Sort schemes">
+                  <option value="default" data-i18n="explorer.sortDefault">Sort: Default</option>
+                  <option value="name_asc" data-i18n="explorer.sortNameAsc">Sort: Name (A–Z)</option>
+                  <option value="central_first" data-i18n="explorer.sortCentralFirst">Sort: Central First</option>
+                  <option value="state_first" data-i18n="explorer.sortStateFirst">Sort: State First</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="explorer-meta-bar">
+              <div class="active-chips-row" id="activeFilterChips"></div>
+              <div class="field-hint" id="explorerResultCount" style="font-weight:600;"></div>
+            </div>
+
+            <div class="explorer-grid" id="explorerGrid">
+              <!-- Populated dynamically with skeleton loading then cards -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           VIEW 4: MULTI-STEP ELIGIBILITY CHECKER
+           ==================================================== -->
+      <section class="view-section" id="viewEligibility" aria-labelledby="eligibilityHeading">
+        <div class="page-section">
+          <div class="container eligibility-container">
+            <div class="section-header">
+              <div>
+                <h1 class="section-title" id="eligibilityHeading" data-i18n="eligibility.title">Guided Eligibility Checker</h1>
+                <p class="section-subtitle" data-i18n="eligibility.subtitle">
+                  Answer a few questions to screen your profile across verified Central and State schemes.
+                </p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="loadProfileIntoEvalBtn" data-i18n="eligibility.loadSavedBtn">
+                Fill from Saved Profile
+              </button>
+            </div>
+
+            <div class="stepper-card">
+              <!-- 4-Step Progress Bar -->
+              <div class="stepper-track" role="tablist" aria-label="Eligibility Steps">
+                <button type="button" class="step-node active" data-step="1" role="tab" aria-selected="true">
+                  <span class="step-num">1</span>
+                  <span class="step-label" data-i18n="eligibility.step1">Personal Info</span>
+                </button>
+                <button type="button" class="step-node" data-step="2" role="tab" aria-selected="false">
+                  <span class="step-num">2</span>
+                  <span class="step-label" data-i18n="eligibility.step2">Financial Info</span>
+                </button>
+                <button type="button" class="step-node" data-step="3" role="tab" aria-selected="false">
+                  <span class="step-num">3</span>
+                  <span class="step-label" data-i18n="eligibility.step3">Occupation</span>
+                </button>
+                <button type="button" class="step-node" data-step="4" role="tab" aria-selected="false">
+                  <span class="step-num">4</span>
+                  <span class="step-label" data-i18n="eligibility.step4">Review & Check</span>
+                </button>
+              </div>
+
+              <!-- Step 1: Personal Info -->
+              <div class="step-pane active" data-step-pane="1">
+                <div class="form-grid-2">
+                  <div class="field-group">
+                    <label class="field-label" for="evalAgeInput" data-i18n="eligibility.ageLabel">Age (Years)</label>
+                    <input class="input" id="evalAgeInput" type="number" min="0" max="120" placeholder="e.g. 34" />
+                    <span class="field-hint" data-i18n="eligibility.ageHint">Enter your age between 0 and 120.</span>
+                    <span class="field-error" id="evalAgeError"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="evalGenderSelect" data-i18n="eligibility.genderLabel">Gender</label>
+                    <select class="select" id="evalGenderSelect">
+                      <option value="">Prefer not to specify / Any</option>
+                      <option value="female">Female</option>
+                      <option value="male">Male</option>
+                    </select>
+                  </div>
+
+                  <div class="field-group" style="grid-column: 1 / -1;">
+                    <label class="field-label" for="evalStateSelect" data-i18n="eligibility.stateLabel">State / UT of Residence</label>
+                    <select class="select" id="evalStateSelect">
+                      <option value="">All India / Not Specified</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2: Financial Info -->
+              <div class="step-pane" data-step-pane="2">
+                <div class="form-grid-2">
+                  <div class="field-group">
+                    <label class="field-label" for="evalIncomeInput" data-i18n="eligibility.incomeLabel">Annual Household Income (₹)</label>
+                    <input class="input" id="evalIncomeInput" type="number" min="0" placeholder="e.g. 180000" />
+                    <span class="field-hint" data-i18n="eligibility.incomeHint">Enter approximate gross annual household income in INR.</span>
+                    <span class="field-error" id="evalIncomeError"></span>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="evalTaxSelect" data-i18n="eligibility.taxLabel">Income Tax Payee Status</label>
+                    <select class="select" id="evalTaxSelect">
+                      <option value="false" data-i18n="eligibility.taxNo">No — Not an income tax payee</option>
+                      <option value="true" data-i18n="eligibility.taxYes">Yes — Income tax payee</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Occupation -->
+              <div class="step-pane" data-step-pane="3">
+                <p class="field-label" style="margin-bottom: 12px;" data-i18n="eligibility.occLabel">Select Primary Occupation</p>
+                <div class="occupation-grid" id="evalOccupationGrid">
+                  <button type="button" class="occ-card" data-occ="farmer">
+                    <span class="occ-title">Farmer / Cultivator</span>
+                    <span class="occ-sub">Agriculture, dairy & allied</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="student">
+                    <span class="occ-title">Student / Researcher</span>
+                    <span class="occ-sub">School, college & doctoral</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="business">
+                    <span class="occ-title">Business Owner</span>
+                    <span class="occ-sub">MSME, trader & self-employed</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="salaried">
+                    <span class="occ-title">Salaried Employee</span>
+                    <span class="occ-sub">Formal private / public jobs</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="laborer">
+                    <span class="occ-title">Construction / Unorganized Worker</span>
+                    <span class="occ-sub">Daily wage & rural labour</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="artisan">
+                    <span class="occ-title">Artisan / Street Vendor</span>
+                    <span class="occ-sub">Traditional crafts & hawkers</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="unemployed">
+                    <span class="occ-title">Unemployed / Job Seeker</span>
+                    <span class="occ-sub">Skilling & apprenticeship</span>
+                  </button>
+                  <button type="button" class="occ-card" data-occ="">
+                    <span class="occ-title">Other / Prefer Not to Specify</span>
+                    <span class="occ-sub">General evaluation</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 4: Review & Submit -->
+              <div class="step-pane" data-step-pane="4">
+                <h2 style="font-size: 1.05rem; font-weight: 700;" data-i18n="eligibility.reviewTitle">Review Your Profile</h2>
+                <div class="review-grid" id="evalReviewGrid"></div>
+              </div>
+
+              <!-- Stepper Controls -->
+              <div class="stepper-footer">
+                <button type="button" class="btn btn-secondary" id="evalBackBtn" style="visibility:hidden;" data-i18n="eligibility.backBtn">Back</button>
+                <div style="display:flex; gap:10px;">
+                  <button type="button" class="btn btn-primary" id="evalNextBtn" data-i18n="eligibility.nextBtn">Continue</button>
+                  <button type="button" class="btn btn-primary" id="evalSubmitBtn" style="display:none;" data-i18n="eligibility.submitBtn">Run Eligibility Check</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Results Dashboard -->
+            <div class="results-shell" id="evalResultsShell" style="display:none;">
+              <div class="disclaimer-box" role="note">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--warning)" stroke-width="2" style="flex-shrink:0; margin-top:2px;">
+                  <circle cx="12" cy="12" r="10" /><line x1="12" y1="8" x2="12" y2="12" /><line x1="12" y1="16" x2="12.01" y2="16" />
+                </svg>
+                <span data-i18n="eligibility.disclaimer">
+                  Disclaimer: Results below are deterministic pre-screening estimates based on compiled statutory rules. 'Likely Eligible' does not guarantee approval—final eligibility is verified and determined solely by the implementing government authority.
+                </span>
+              </div>
+
+              <div class="status-tabs" role="tablist" id="evalStatusTabs">
+                <button type="button" class="status-tab active" data-eval-tab="LIKELY_ELIGIBLE">
+                  <span data-i18n="eligibility.tabEligible">Likely Eligible</span>
+                  <span class="badge badge-success" id="countEligible">0</span>
+                </button>
+                <button type="button" class="status-tab" data-eval-tab="NEEDS_MORE_INFORMATION">
+                  <span data-i18n="eligibility.tabNeedsInfo">Needs More Info</span>
+                  <span class="badge badge-warning" id="countNeedsInfo">0</span>
+                </button>
+                <button type="button" class="status-tab" data-eval-tab="MANUAL_VERIFICATION_REQUIRED">
+                  <span data-i18n="eligibility.tabManual">Manual Verification Required</span>
+                  <span class="badge badge-info" id="countManual">0</span>
+                </button>
+                <button type="button" class="status-tab" data-eval-tab="LIKELY_INELIGIBLE">
+                  <span data-i18n="eligibility.tabIneligible">Likely Ineligible</span>
+                  <span class="badge badge-error" id="countIneligible">0</span>
+                </button>
+              </div>
+
+              <div class="eval-results-grid" id="evalResultsGrid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================
+           VIEW 5: DATA & TRANSPARENCY (Audit Dashboard)
+           ==================================================== -->
+      <section class="view-section" id="viewTransparency" aria-labelledby="transparencyHeading">
+        <div class="page-section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h1 class="section-title" id="transparencyHeading" data-i18n="transparency.title">Dataset & Policy Transparency</h1>
+                <p class="section-subtitle" data-i18n="transparency.subtitle">
+                  Inspect dataset coverage, official-source reconciliation notes, and verification boundaries.
+                </p>
+              </div>
+              <span class="badge badge-neutral" id="auditRegistryVersionBadge">Registry Loading...</span>
+            </div>
+
+            <div class="disclaimer-box" role="note" style="background:var(--info-bg); border-color:var(--info-border);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--info)" stroke-width="2" style="flex-shrink:0; margin-top:2px;">
+                <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
+              </svg>
+              <span data-i18n="transparency.disclaimer">
+                All verification indicators below describe internal data-quality checks against public government documents and do not constitute official government certification.
+              </span>
+            </div>
+
+            <div class="stats-grid" id="auditMetricsGrid">
+              <!-- Hydrated dynamically -->
+            </div>
+
+            <div class="audit-grid-2" id="auditPanelsContainer">
+              <!-- Hydrated dynamically: PMAY-U 2.0, PMUY Reconciliation, Quarantined Schemes, Baseline Technical Details -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal SaaS Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <span>GovAssist AI · Independent public-service scheme assistant using statutory portals (.gov.in / .nic.in).</span>
+        <div class="footer-links">
+          <button type="button" class="footer-link-btn" data-nav="assistant" data-i18n="nav.assistant">AI Assistant</button>
+          <button type="button" class="footer-link-btn" data-nav="explore" data-i18n="nav.explore">Explore Schemes</button>
+          <button type="button" class="footer-link-btn" data-nav="eligibility" data-i18n="nav.eligibility">Check Eligibility</button>
+          <button type="button" class="footer-link-btn" data-nav="transparency" data-i18n="nav.transparency">Data & Transparency</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+      <button type="button" class="mobile-nav-btn active" data-nav="home">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span data-i18n="nav.home">Home</span>
+      </button>
+      <button type="button" class="mobile-nav-btn" data-nav="assistant">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span data-i18n="nav.assistant">AI Assistant</span>
+      </button>
+      <button type="button" class="mobile-nav-btn" data-nav="explore">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+        <span data-i18n="nav.explore">Explore</span>
+      </button>
+      <button type="button" class="mobile-nav-btn" data-nav="eligibility">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span data-i18n="nav.eligibility">Eligibility</span>
+      </button>
+    </nav>
+
+    <!-- Shared Backdrop -->
+    <div class="backdrop" id="modalBackdrop"></div>
+
+    <!-- Scheme Details Modal -->
+    <div class="modal" id="schemeDetailsModal" role="dialog" aria-modal="true" aria-labelledby="modalSchemeTitle">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <div class="scheme-card-badges" id="modalSchemeBadges" style="margin-bottom:6px;"></div>
+            <h2 id="modalSchemeTitle" style="font-size:1.25rem; font-weight:800; line-height:1.25;"></h2>
+            <p id="modalSchemeHiTitle" class="scheme-card-hi" style="margin-top:3px;"></p>
+          </div>
+          <button type="button" class="ctrl-btn ctrl-btn-icon" id="closeSchemeModalBtn" aria-label="Close scheme details">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
           </button>
         </div>
-        <button class="btn btn-small btn-danger" id="deleteAllHistoryBtn" data-i18n="history.deleteAll" style="margin-top: 8px; width: 100%;">Delete All</button>
-      </div>
-      <div class="history-list" id="historyList">
-        <p class="history-empty" data-i18n="history.empty">No chat history yet</p>
+        <div class="modal-body" id="modalSchemeBody"></div>
+        <div class="modal-footer" id="modalSchemeFooter"></div>
       </div>
     </div>
 
-    <!-- History Overlay (for mobile) -->
-    <div class="history-overlay" id="historyOverlay"></div>
-
-    <!-- Chat Window -->
-    <div class="chat-window" id="chatWindow">
-      <!-- Empty State -->
-      <div class="empty-state" id="emptyState">
-        <div class="empty-state-icon">🏛️</div>
-        <h2 class="empty-state-title" data-i18n="chat.emptyTitle">Welcome to GovAssist AI</h2>
-        <p class="empty-state-subtitle" data-i18n="chat.emptySubtitle">Your smart guide to Indian government schemes</p>
-        <div class="suggested-questions">
-          <p class="suggested-label" data-i18n="chat.tryAsking">Try asking:</p>
-          <button class="suggestion-btn" data-question-key="chat.farmerSchemes" data-question="What schemes are available for farmers?">🌾 Schemes for farmers</button>
-          <button class="suggestion-btn" data-question-key="chat.healthSchemes" data-question="What health benefits am I eligible for?">💊 Health schemes</button>
-          <button class="suggestion-btn" data-question-key="chat.housingAssistance" data-question="Tell me about housing schemes">🏠 Housing assistance</button>
-          <button class="suggestion-btn" data-question-key="chat.educationSupport" data-question="What education schemes are available?">📚 Education support</button>
+    <!-- Citizen Profile Slide-Over Drawer -->
+    <aside class="drawer" id="profileDrawer" role="dialog" aria-modal="true" aria-labelledby="profileDrawerTitle">
+      <div class="drawer-header">
+        <div>
+          <h2 id="profileDrawerTitle" style="font-size:1.1rem; font-weight:700;" data-i18n="profile.title">Citizen Profile</h2>
+          <p class="field-hint" data-i18n="profile.subtitle">Save your details locally to personalize AI answers and pre-fill eligibility checks.</p>
         </div>
-      </div>
-      <div class="messages" id="messages"></div>
-    </div>
-
-    <!-- Input Area -->
-    <div class="input-area">
-      <div class="input-area-inner">
-        <div class="topic-chips" id="topicChips"></div>
-        <div class="input-row">
-          <input
-            type="text"
-            class="chat-input"
-            id="chatInput"
-            placeholder="Ask about schemes, eligibility, or benefits..."
-            autocomplete="off"
-            data-i18n="chat.placeholder"
-          />
-          <button class="btn btn-mic" id="micBtn" aria-label="Start speech recognition" title="Click to speak">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v12a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
-          </button>
-          <button class="btn btn-send" id="sendBtn" aria-label="Send message">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          </button>
-        </div>
-        <p class="disclaimer" data-i18n="chat.disclaimer">GovAssist AI can make mistakes. Always verify information on official government websites.</p>
-      </div>
-    </div>
-
-    <!-- Profile Panel (Sidebar) -->
-    <div class="overlay" id="overlay"></div>
-    <div class="profile-panel" id="profilePanel">
-      <div class="profile-header">
-        <h2 class="profile-title" data-i18n="profile.title">Your Profile</h2>
-        <button class="close-btn" id="closeProfile" aria-label="Close profile panel">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <button type="button" class="ctrl-btn ctrl-btn-icon" id="closeProfileDrawerBtn" aria-label="Close profile drawer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
-      <p class="profile-desc" data-i18n="profile.description">Providing your details helps GovAssist AI find schemes you're eligible for more accurately.</p>
-      <div class="form-group">
-        <label class="form-label" for="profileName" data-i18n="profile.name">Full Name</label>
-        <input class="form-input" type="text" id="profileName" placeholder="e.g. Ramesh Kumar" data-i18n="profile.namePlaceholder" />
+
+      <div class="drawer-body">
+        <div class="field-group">
+          <label class="field-label" for="profNameInput" data-i18n="profile.name">Full Name</label>
+          <input class="input" id="profNameInput" type="text" placeholder="e.g. Ananya Sharma" disabled />
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="profAgeInput" data-i18n="profile.age">Age</label>
+          <input class="input" id="profAgeInput" type="number" min="0" max="120" placeholder="e.g. 32" disabled />
+          <span class="field-error" id="profAgeError"></span>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="profStateSelect" data-i18n="profile.state">State / UT</label>
+          <select class="select" id="profStateSelect" disabled>
+            <option value="">All India / Not Specified</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="profOccupationSelect" data-i18n="profile.occupation">Occupation</label>
+          <select class="select" id="profOccupationSelect" disabled>
+            <option value="">Select occupation</option>
+            <option value="farmer">Farmer / Agriculture</option>
+            <option value="student">Student / Researcher</option>
+            <option value="business">Business Owner / Self-Employed</option>
+            <option value="salaried">Salaried Employee</option>
+            <option value="laborer">Construction / Unorganized Worker</option>
+            <option value="artisan">Artisan / Street Vendor</option>
+            <option value="unemployed">Unemployed / Job Seeker</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="profIncomeInput" data-i18n="profile.income">Annual Household Income (₹)</label>
+          <input class="input" id="profIncomeInput" type="number" min="0" placeholder="e.g. 240000" disabled />
+          <span class="field-error" id="profIncomeError"></span>
+        </div>
+
+        <button type="button" class="btn btn-secondary btn-sm" id="profileUseInCheckerBtn" data-i18n="profile.useInChecker" style="margin-top:4px;">
+          Use in Eligibility Checker
+        </button>
       </div>
-      <div class="form-group">
-        <label class="form-label" for="profileAge" data-i18n="profile.age">Age</label>
-        <input class="form-input" type="number" id="profileAge" placeholder="e.g. 35" min="0" max="120" data-i18n="profile.agePlaceholder" />
+
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="profileClearBtn" style="margin-right:auto; color:var(--error);" data-i18n="profile.clearBtn">Clear</button>
+        <button type="button" class="btn btn-secondary" id="profileCancelBtn" style="display:none;" data-i18n="profile.cancelBtn">Cancel</button>
+        <button type="button" class="btn btn-primary" id="profileEditBtn" data-i18n="profile.editBtn">Edit Profile</button>
+        <button type="button" class="btn btn-primary" id="profileSaveBtn" style="display:none;" data-i18n="profile.saveBtn">Save Changes</button>
       </div>
-      <div class="form-group">
-        <label class="form-label" for="profileIncome" data-i18n="profile.income">Annual Income (&#8377;)</label>
-        <input class="form-input" type="number" id="profileIncome" placeholder="e.g. 150000" min="0" data-i18n="profile.incomePlaceholder" />
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="profileOccupation" data-i18n="profile.occupation">Occupation</label>
-        <select class="form-input" id="profileOccupation">
-          <option value="" data-i18n="profile.occupationPlaceholder">Select occupation</option>
-          <option value="farmer" data-i18n="profile.farmer">Farmer / Agriculture</option>
-          <option value="laborer" data-i18n="profile.laborer">Laborer / Daily Wage</option>
-          <option value="student" data-i18n="profile.student">Student</option>
-          <option value="salaried" data-i18n="profile.salaried">Salaried Employee</option>
-          <option value="business" data-i18n="profile.business">Self-Employed / Business</option>
-          <option value="unemployed" data-i18n="profile.unemployed">Unemployed</option>
-          <option value="other" data-i18n="profile.other">Other</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label class="form-label" for="profileState">State</label>
-        <select class="form-input" id="profileState">
-          <option value="">Select state</option>
-          <option value="andhra pradesh">Andhra Pradesh</option>
-          <option value="arunachal pradesh">Arunachal Pradesh</option>
-          <option value="assam">Assam</option>
-          <option value="bihar">Bihar</option>
-          <option value="chhattisgarh">Chhattisgarh</option>
-          <option value="goa">Goa</option>
-          <option value="gujarat">Gujarat</option>
-          <option value="haryana">Haryana</option>
-          <option value="himachal pradesh">Himachal Pradesh</option>
-          <option value="jharkhand">Jharkhand</option>
-          <option value="karnataka">Karnataka</option>
-          <option value="kerala">Kerala</option>
-          <option value="madhya pradesh">Madhya Pradesh</option>
-          <option value="maharashtra">Maharashtra</option>
-          <option value="manipur">Manipur</option>
-          <option value="meghalaya">Meghalaya</option>
-          <option value="mizoram">Mizoram</option>
-          <option value="nagaland">Nagaland</option>
-          <option value="odisha">Odisha</option>
-          <option value="punjab">Punjab</option>
-          <option value="rajasthan">Rajasthan</option>
-          <option value="sikkim">Sikkim</option>
-          <option value="tamil nadu">Tamil Nadu</option>
-          <option value="telangana">Telangana</option>
-          <option value="tripura">Tripura</option>
-          <option value="uttar pradesh">Uttar Pradesh</option>
-          <option value="uttarakhand">Uttarakhand</option>
-          <option value="west bengal">West Bengal</option>
-          <option value="delhi">Delhi</option>
-          <option value="jammu and kashmir">Jammu and Kashmir</option>
-          <option value="ladakh">Ladakh</option>
-          <option value="puducherry">Puducherry</option>
-          <option value="chandigarh">Chandigarh</option>
-          <option value="andaman and nicobar islands">Andaman and Nicobar Islands</option>
-          <option value="dadra and nagar haveli and daman and diu">Dadra and Nagar Haveli and Daman and Diu</option>
-          <option value="lakshadweep">Lakshadweep</option>
-        </select>
-      </div>
-      <button class="btn btn-primary btn-full" id="saveProfile" data-i18n="profile.saveBtn">Save &amp; Continue</button>
-    </div>
+    </aside>
 
     <!-- Toast Notification -->
-    <div class="toast" id="toast">
-      <span id="toastMessage"></span>
-    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="/translations.js"></script>
     <script src="/script.js"></script>

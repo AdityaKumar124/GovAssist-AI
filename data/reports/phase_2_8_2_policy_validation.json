@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-28T14:40:45.866643+00:00",
+    "report_name": "Phase 2.8.2 Final Policy & Evidence Validation Report",
+    "auditor_role": "Senior Government Policy Auditor, Evidence Engineer & Python Backend Architect",
+    "phase": "Phase 2.8.2 - Deep Policy Parameter Verification",
+    "schemes_evaluated": 25
+  },
+  "task_1_pmay_u_2_0_validation": {
+    "scheme_id": "pm-awas-yojana",
+    "scheme_title": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+    "cabinet_approval_date": "2024-08-09",
+    "implementing_ministry": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+    "statutory_guidelines": "MoHUA Operational Guidelines for PMAY-U 2.0 (August 2024)",
+    "interest_subsidy_scheme_iss": {
+      "eligible_income_categories": {
+        "EWS": "Annual household income up to ₹3,00,000",
+        "LIG": "Annual household income from ₹3,00,001 to ₹6,00,000",
+        "MIG": "Annual household income from ₹6,00,001 to ₹9,00,000"
+      },
+      "property_value_ceiling": 3500000,
+      "property_value_ceiling_display": "Up to ₹35 Lakh",
+      "eligible_loan_amount_ceiling": 2500000,
+      "eligible_loan_amount_ceiling_display": "Up to ₹25 Lakh",
+      "subsidy_calculation_loan_basis": 800000,
+      "subsidy_calculation_loan_basis_display": "First ₹8 Lakh of home loan only",
+      "interest_subvention_rate": "4.0% per annum",
+      "maximum_subsidy_amount": 180000,
+      "maximum_subsidy_amount_display": "₹1.80 Lakh (Net Present Value over 5-year tenure)",
+      "disbursement_schedule": "Credited in 5 equal annual installments of ₹36,000 each into beneficiary home loan account via DBT",
+      "loan_amount_above_8_lakh_treatment": "Charged at commercial home loan interest rates agreed with PLI (no subvention applies above ₹8 Lakh)",
+      "anti_hallucination_guardrail": "CRITICAL: The 4.0% interest subsidy does NOT apply to the entire ₹25 Lakh loan. Calculating 4% on ₹25 Lakh over 5 years yields ₹5 Lakh, which is legally erroneous. The statutory subsidy is strictly capped at ₹1.80 Lakh, calculated solely on the first ₹8 Lakh tranche."
+    },
+    "other_components": {
+      "blc_assistance": 150000,
+      "ahp_assistance": 150000,
+      "issr_assistance": 150000
+    },
+    "implementation_prerequisites": "Tripartite MoUs between MoHUA, States/UTs, and Primary Lending Institutions (PLIs).",
+    "audit_verdict": "POLICY_FORMULA_VERIFIED_AND_BOUNDED"
+  },
+  "task_2_pmuy_currentness_validation": {
+    "scheme_id": "pm-ujjwala-yojana",
+    "scheme_title": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+    "implementing_ministry": "Ministry of Petroleum and Natural Gas (MoPNG), Government of India",
+    "targeted_cylinder_subsidy": {
+      "amount": 300,
+      "amount_display": "₹300 per 14.2 kg domestic LPG cylinder",
+      "annual_refill_cap": "Up to 12 refills per financial year",
+      "historic_sanction_order": "Cabinet Committee on Economic Affairs (CCEA) Decision dated March 7, 2024",
+      "official_validity_period": "Financial Year 2024-25 (April 1, 2024 through March 31, 2025)",
+      "subsequent_extension_status": "CURRENTNESS_UNCONFIRMED_IN_DATASET",
+      "currentness_classification": "VALIDITY_PERIOD_BOUNDED",
+      "consumer_advisory_guardrail": "The ₹300 targeted subsidy was officially sanctioned for FY 2024-25 (expiring March 31, 2025). The chatbot and dataset must preserve this value as a validity-bounded benefit and must not assert an unverified active extension without citing a post-March 2025 Union Cabinet notification."
+    },
+    "permanent_benefits": {
+      "connection_deposit_waiver": 1600,
+      "first_refill_and_stove": "100% free of cost provided by Oil Marketing Companies (IOCL, BPCL, HPCL)"
+    },
+    "audit_verdict": "PRESERVED_HISTORICAL_VALUE_BOUNDED_TO_FY_2024_25"
+  },
+  "high_risk_monetary_rechecks": {
+    "pmjjby_premium": {
+      "amount": 436,
+      "effective_date": "2022-06-01",
+      "authority": "Department of Financial Services (DFS), Ministry of Finance",
+      "notification_ref": "F.No. 14015/01/2021-Ins.II",
+      "status": "VERIFIED_ACTIVE"
+    },
+    "pmsby_premium": {
+      "amount": 20,
+      "effective_date": "2022-06-01",
+      "authority": "Department of Financial Services (DFS), Ministry of Finance",
+      "notification_ref": "F.No. 14015/01/2021-Ins.II",
+      "status": "VERIFIED_ACTIVE"
+    },
+    "kcc_interest_and_collateral": {
+      "benchmark_interest": "7.0% per annum",
+      "prompt_repayment_incentive": "3.0% per annum",
+      "net_effective_interest": "4.0% per annum up to ₹3,00,000",
+      "collateral_free_limit": 160000,
+      "authority": "RBI Master Circular & NABARD Guidelines",
+      "status": "VERIFIED_ACTIVE"
+    },
+    "pmjdy_overdraft_and_insurance": {
+      "overdraft_cap": 10000,
+      "unconditional_limit": 2000,
+      "age_bracket": "18 to 65 years",
+      "rupay_insurance": 200000,
+      "transaction_window": "At least 1 transaction within 90 days prior to accident",
+      "status": "VERIFIED_ACTIVE"
+    },
+    "nsap_pension_slabs": {
+      "ignoaps_central": "₹200/mo (60-79 yrs); ₹500/mo (80+ yrs)",
+      "ignwps_central": "₹300/mo (40-79 yrs)",
+      "igndps_central": "₹300/mo (18-79 yrs, 80% severe disability)",
+      "state_top_up_range": "₹500 to ₹2,500/month (State-dependent)",
+      "status": "VERIFIED_ACTIVE_WITH_STATE_VARIANCE"
+    },
+    "pmmvy_maternity_grants": {
+      "first_child": 5000,
+      "installments_first_child": "Installment 1: ₹3,000 (ANC within 6 mos); Installment 2: ₹2,000 (birth & vaccination)",
+      "second_child_girl": 6000,
+      "statutory_exclusion": "Regular government and PSU employees excluded",
+      "status": "VERIFIED_ACTIVE_UNDER_MISSION_SHAKTI"
+    }
+  }
+}

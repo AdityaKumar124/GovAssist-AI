@@ -1,0 +1,502 @@
+{
+  "metadata": {
+    "evaluation_name": "GovAssist AI Automated Policy Benchmark Report",
+    "timestamp": "2026-12-02T16:07:50.513082+00:00",
+    "total_queries_tested": 25,
+    "evaluator_role": "Senior AI/ML Engineer & Policy Auditor"
+  },
+  "aggregate_metrics": {
+    "retrieval_hit_rate_pct": 100.0,
+    "policy_assertion_compliance_pct": 79.31,
+    "anti_hallucination_rate_pct": 100.0,
+    "statutory_citation_coverage_pct": 100.0,
+    "total_hallucinations_detected": 0
+  },
+  "query_results": [
+    {
+      "query_id": "q01_pm_kisan_en",
+      "query": "How much financial support is provided annually under PM-KISAN?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-kisan"
+      ],
+      "retrieved_schemes": [
+        "ap-rythu-bharosa",
+        "pm-kisan",
+        "telangana-rythu-bandhu",
+        "up-kisan-durghatna"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q02_pm_kisan_hi",
+      "query": "प्रधानमंत्री किसान सम्मान निधि योजना में कितने रुपये मिलते हैं?",
+      "language": "hi",
+      "expected_schemes": [
+        "pm-kisan"
+      ],
+      "retrieved_schemes": [
+        "pm-kisan",
+        "pm-svanidhi",
+        "pm-kmy",
+        "pm-kusum"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q03_pm_kisan_hinglish",
+      "query": "kisan bhaiyon ko kheti ke liye salana kitna paisa milta hai sarkar se?",
+      "language": "hinglish",
+      "expected_schemes": [
+        "pm-kisan",
+        "pm-fby",
+        "kisan-credit-card"
+      ],
+      "retrieved_schemes": [
+        "pm-fby",
+        "pm-kisan",
+        "gujarat-kisan-sahay",
+        "kisan-credit-card"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "0/0",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q04_pmay_u_2_0_subsidy_rate",
+      "query": "What is the interest subsidy rate and maximum subsidy under PMAY-U 2.0 Interest Subsidy Scheme?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-awas-yojana"
+      ],
+      "retrieved_schemes": [
+        "pm-awas-yojana",
+        "national-handloom-dev",
+        "mahila-samman-certificate",
+        "sukanya-samriddhi"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "4/4",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q05_pmay_u_2_0_tenure_npv",
+      "query": "Explain the calculation tenure and NPV discount rate for PMAY-U 2.0 home loan subsidy.",
+      "language": "en",
+      "expected_schemes": [
+        "pm-awas-yojana"
+      ],
+      "retrieved_schemes": [
+        "pm-awas-yojana",
+        "jharkhand-abua-awas",
+        "pmay-gramin",
+        "pm-janman"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q06_pmay_g_assistance",
+      "query": "What is the unit assistance provided for rural house construction under PMAY-G?",
+      "language": "en",
+      "expected_schemes": [
+        "pmay-g",
+        "pmay-gramin"
+      ],
+      "retrieved_schemes": [
+        "pm-awas-yojana",
+        "pmay-gramin",
+        "jharkhand-abua-awas",
+        "pm-janman"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q07_pmuy_connection_cost",
+      "query": "Do BPL women need to pay any deposit for an LPG connection under PM Ujjwala Yojana?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-ujjwala-yojana"
+      ],
+      "retrieved_schemes": [
+        "pm-ujjwala-yojana",
+        "mahila-samman-certificate",
+        "himachal-himcare",
+        "tele-law-scheme"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q08_pmuy_refill_subsidy",
+      "query": "How much subsidy is given on LPG cylinder refills under PMUY?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-ujjwala-yojana"
+      ],
+      "retrieved_schemes": [
+        "pm-ujjwala-yojana",
+        "national-handloom-dev",
+        "jharkhand-abua-awas",
+        "pm-egp"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q09_pmjay_health_cover",
+      "query": "What is the annual health cover provided per family under Ayushman Bharat PM-JAY?",
+      "language": "en",
+      "expected_schemes": [
+        "ayushman-bharat",
+        "pmjay"
+      ],
+      "retrieved_schemes": [
+        "ayushman-bharat",
+        "himachal-himcare",
+        "rajasthan-chiranjeevi",
+        "pm-abhim"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q10_pmjay_hi",
+      "query": "आयुष्मान भारत योजना के तहत अस्पताल में कितने लाख तक का मुफ्त इलाज मिलता है?",
+      "language": "hi",
+      "expected_schemes": [
+        "ayushman-bharat",
+        "pmjay"
+      ],
+      "retrieved_schemes": [
+        "ayushman-bharat",
+        "pm-abhim",
+        "swachh-bharat-gramin",
+        "pm-surya-ghar"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "0/1",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q11_atal_pension_yojana",
+      "query": "What is the minimum and maximum pension under Atal Pension Yojana and what are the entry ages?",
+      "language": "en",
+      "expected_schemes": [
+        "atal-pension-yojana"
+      ],
+      "retrieved_schemes": [
+        "atal-pension-yojana",
+        "pm-kmy",
+        "nsap-ignwps",
+        "nsap-ignops"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/4",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q12_pm_surya_ghar",
+      "query": "How much subsidy is available for 3 kW rooftop solar under PM Surya Ghar Muft Bijli Yojana?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-surya-ghar"
+      ],
+      "retrieved_schemes": [
+        "pm-surya-ghar",
+        "delhi-solar-policy",
+        "pm-awas-yojana",
+        "pm-kusum"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q13_pm_vishwakarma",
+      "query": "What benefits do traditional artisans get under PM Vishwakarma scheme?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-vishwakarma"
+      ],
+      "retrieved_schemes": [
+        "pm-vishwakarma",
+        "pm-awas-yojana",
+        "pm-ebus-sewa",
+        "e-shram"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "3/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q14_pm_vidyalaxmi",
+      "query": "What is the education loan limit and interest subvention under PM Vidyalaxmi Scheme?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-vidyalaxmi"
+      ],
+      "retrieved_schemes": [
+        "pm-vidyalaxmi",
+        "bihar-student-credit-card",
+        "pm-vishwakarma",
+        "pm-svanidhi"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q15_mgnrega_wage",
+      "query": "How many days of guaranteed wage employment are provided under MGNREGA?",
+      "language": "en",
+      "expected_schemes": [
+        "nrega"
+      ],
+      "retrieved_schemes": [
+        "nrega",
+        "jharkhand-abua-awas",
+        "karnataka-yuva-nidhi",
+        "pmmvy"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q16_pm_svanidhi",
+      "query": "What is the initial working capital loan provided to street vendors under PM SVANidhi?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-svanidhi"
+      ],
+      "retrieved_schemes": [
+        "pm-svanidhi",
+        "pm-vishwakarma",
+        "cgtmse-msme-credit",
+        "himachal-himcare"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q17_pmjjby_pmsby_premiums",
+      "query": "What are the revised annual premiums for PMJJBY life insurance and PMSBY accidental insurance?",
+      "language": "en",
+      "expected_schemes": [
+        "pmjjby",
+        "pmsby"
+      ],
+      "retrieved_schemes": [
+        "pmjjby",
+        "pmsby",
+        "rajasthan-chiranjeevi",
+        "up-kisan-durghatna"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "0/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q18_karnataka_gruha_lakshmi",
+      "query": "What is the monthly assistance given to women heads of family under Karnataka Gruha Lakshmi Scheme?",
+      "language": "en",
+      "expected_schemes": [
+        "karnataka-gruha-lakshmi"
+      ],
+      "retrieved_schemes": [
+        "karnataka-gruha-lakshmi",
+        "tamil-nadu-magalir-urimai",
+        "karnataka-anna-bhagya",
+        "karnataka-shakti-scheme"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q19_maharashtra_ladki_bahin",
+      "query": "How much financial support is provided monthly under Maharashtra Majhi Ladki Bahin Yojana?",
+      "language": "en",
+      "expected_schemes": [
+        "maharashtra-ladki-bahin",
+        "maharashtra-majhi-ladki-bahin"
+      ],
+      "retrieved_schemes": [
+        "maharashtra-ladki-bahin",
+        "uttarakhand-gaura-devi",
+        "up-kanya-sumangala",
+        "maharashtra-mpjay"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q20_up_kanya_sumangala",
+      "query": "What is the revised total assistance for girl children under UP Kanya Sumangala Yojana?",
+      "language": "en",
+      "expected_schemes": [
+        "up-kanya-sumangala"
+      ],
+      "retrieved_schemes": [
+        "up-kanya-sumangala",
+        "sukanya-samriddhi",
+        "beti-bachao-beti-padhao",
+        "bihar-kanya-utthan"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "1/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q21_quarantined_punjab_ashirwad",
+      "query": "Tell me about Punjab Ashirwad Scheme and its income condition.",
+      "language": "en",
+      "expected_schemes": [
+        "punjab-ashirwad-scheme"
+      ],
+      "retrieved_schemes": [
+        "punjab-ashirwad-scheme",
+        "odisha-kalia-scheme",
+        "senior-citizen-savings",
+        "atal-pension-yojana"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "1/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q22_tele_law_legal_aid",
+      "query": "How can marginalized citizens access free pre-litigation legal advice under Tele-Law?",
+      "language": "en",
+      "expected_schemes": [
+        "tele-law-scheme",
+        "tele-law"
+      ],
+      "retrieved_schemes": [
+        "tele-law-scheme",
+        "nyaya-bandhu",
+        "nsap-ignops",
+        "sukanya-samriddhi"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "1/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q23_pm_janman_pvtg",
+      "query": "What is PM-JANMAN and which tribal groups does it focus on?",
+      "language": "en",
+      "expected_schemes": [
+        "pm-janman"
+      ],
+      "retrieved_schemes": [
+        "pm-janman",
+        "pm-abhim",
+        "van-dhan-yojana",
+        "pm-gram-sadak-yojana"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "1/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q24_mssc_women_savings",
+      "query": "What is the interest rate and maximum deposit under Mahila Samman Savings Certificate?",
+      "language": "en",
+      "expected_schemes": [
+        "mahila-samman-certificate",
+        "mssc"
+      ],
+      "retrieved_schemes": [
+        "mahila-samman-certificate",
+        "sukanya-samriddhi",
+        "senior-citizen-savings",
+        "bihar-student-credit-card"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "2/3",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    },
+    {
+      "query_id": "q25_scss_senior_citizens",
+      "query": "What is the maximum investment limit under Senior Citizen Savings Scheme (SCSS)?",
+      "language": "en",
+      "expected_schemes": [
+        "senior-citizen-savings",
+        "scss"
+      ],
+      "retrieved_schemes": [
+        "senior-citizen-savings",
+        "mahila-samman-certificate",
+        "nsap-ignops",
+        "ayushman-bharat"
+      ],
+      "retrieval_hit": true,
+      "policy_assertions_met": "0/2",
+      "hallucinations_detected": [],
+      "citations_count": 4,
+      "citations_valid": true
+    }
+  ]
+}

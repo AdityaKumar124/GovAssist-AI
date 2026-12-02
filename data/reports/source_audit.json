@@ -1,0 +1,1044 @@
+{
+  "total_audited": 115,
+  "verified_count": 112,
+  "partially_verified_count": 3,
+  "unverified_count": 0,
+  "incorrect_count": 0,
+  "classifications": [
+    {
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "application_url": "https://pmkisan.gov.in",
+      "source_url": "",
+      "domain": "pmkisan.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmkisan.gov.in"
+    },
+    {
+      "id": "ayushman-bharat",
+      "name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "application_url": "https://pmjay.gov.in",
+      "source_url": "",
+      "domain": "pmjay.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmjay.gov.in"
+    },
+    {
+      "id": "pm-awas-yojana",
+      "name": "PMAY (Pradhan Mantri Awas Yojana)",
+      "application_url": "https://pmaymis.gov.in",
+      "source_url": "",
+      "domain": "pmaymis.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmaymis.gov.in"
+    },
+    {
+      "id": "pm-mudra-yojana",
+      "name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "application_url": "https://www.mudra.org.in",
+      "source_url": "",
+      "domain": "mudra.org.in",
+      "classification": "Partially Verified",
+      "reason": "Scheme exists and portal is documented, but requires manual confirmation: mudra.org.in"
+    },
+    {
+      "id": "nrega",
+      "name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+      "application_url": "https://nrega.nic.in",
+      "source_url": "",
+      "domain": "nrega.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nrega.nic.in"
+    },
+    {
+      "id": "pm-scholarship",
+      "name": "PM Scholarship Scheme",
+      "application_url": "https://scholarships.gov.in",
+      "source_url": "",
+      "domain": "scholarships.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: scholarships.gov.in"
+    },
+    {
+      "id": "jan-dhan",
+      "name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+      "application_url": "https://pmjdy.gov.in",
+      "source_url": "",
+      "domain": "pmjdy.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmjdy.gov.in"
+    },
+    {
+      "id": "karnataka-rythu-bandhu",
+      "name": "Karnataka Rythu Bandhu Scheme",
+      "application_url": "https://raitamitra.karnataka.gov.in",
+      "source_url": "",
+      "domain": "raitamitra.karnataka.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: raitamitra.karnataka.gov.in"
+    },
+    {
+      "id": "maharashtra-agri-loan",
+      "name": "Maharashtra Agriculture Loan Waiver Scheme",
+      "application_url": "https://mahadbtmahait.gov.in",
+      "source_url": "",
+      "domain": "mahadbtmahait.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: mahadbtmahait.gov.in"
+    },
+    {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "application_url": "https://www.cmchistn.com",
+      "source_url": "",
+      "domain": "cmchistn.com",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Tamil Nadu Health Systems Society / United India Insurance Co."
+    },
+    {
+      "id": "pm-fby",
+      "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "application_url": "https://pmfby.gov.in",
+      "source_url": "",
+      "domain": "pmfby.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmfby.gov.in"
+    },
+    {
+      "id": "kisan-credit-card",
+      "name": "Kisan Credit Card (KCC) Scheme",
+      "application_url": "https://www.myscheme.gov.in/schemes/kcc",
+      "source_url": "",
+      "domain": "myscheme.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: myscheme.gov.in"
+    },
+    {
+      "id": "pm-kmy",
+      "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "application_url": "https://maandhan.in",
+      "source_url": "",
+      "domain": "maandhan.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Life Insurance Corporation of India (LIC) / Ministry of Labour & Employment"
+    },
+    {
+      "id": "soil-health-card",
+      "name": "Soil Health Card Scheme",
+      "application_url": "https://soilhealth.dac.gov.in",
+      "source_url": "",
+      "domain": "soilhealth.dac.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: soilhealth.dac.gov.in"
+    },
+    {
+      "id": "e-nam",
+      "name": "e-NAM (National Agriculture Market)",
+      "application_url": "https://www.enam.gov.in",
+      "source_url": "",
+      "domain": "enam.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: enam.gov.in"
+    },
+    {
+      "id": "pm-kusum",
+      "name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+      "application_url": "https://pmkusum.mnre.gov.in",
+      "source_url": "",
+      "domain": "pmkusum.mnre.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmkusum.mnre.gov.in"
+    },
+    {
+      "id": "pkvy",
+      "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+      "application_url": "https://pgsindia-ncof.gov.in",
+      "source_url": "",
+      "domain": "pgsindia-ncof.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pgsindia-ncof.gov.in"
+    },
+    {
+      "id": "pm-matsya-sampada",
+      "name": "PMMSY (Pradhan Mantri Matsya Sampada Yojana)",
+      "application_url": "https://pmmsy.dof.gov.in",
+      "source_url": "",
+      "domain": "pmmsy.dof.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmmsy.dof.gov.in"
+    },
+    {
+      "id": "rashtriya-gokul-mission",
+      "name": "Rashtriya Gokul Mission (RGM)",
+      "application_url": "https://dahd.nic.in",
+      "source_url": "",
+      "domain": "dahd.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: dahd.nic.in"
+    },
+    {
+      "id": "sub-mission-agri-mechanization",
+      "name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+      "application_url": "https://agrimachinery.nic.in",
+      "source_url": "",
+      "domain": "agrimachinery.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: agrimachinery.nic.in"
+    },
+    {
+      "id": "pmksy-per-drop-more-crop",
+      "name": "PMKSY (Per Drop More Crop - Micro Irrigation)",
+      "application_url": "https://pmksy.gov.in",
+      "source_url": "",
+      "domain": "pmksy.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmksy.gov.in"
+    },
+    {
+      "id": "pm-abhim",
+      "name": "PM-ABHIM (PM Ayushman Bharat Health Infrastructure Mission)",
+      "application_url": "https://abhim.mohfw.gov.in",
+      "source_url": "",
+      "domain": "abhim.mohfw.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: abhim.mohfw.gov.in"
+    },
+    {
+      "id": "janani-suraksha-yojana",
+      "name": "Janani Suraksha Yojana (JSY)",
+      "application_url": "https://nhm.gov.in",
+      "source_url": "",
+      "domain": "nhm.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nhm.gov.in"
+    },
+    {
+      "id": "pmsma",
+      "name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "application_url": "https://pmsma.mohfw.gov.in",
+      "source_url": "",
+      "domain": "pmsma.mohfw.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmsma.mohfw.gov.in"
+    },
+    {
+      "id": "pm-national-dialysis",
+      "name": "Pradhan Mantri National Dialysis Programme (PMNDP)",
+      "application_url": "https://pmndp.mohfw.gov.in",
+      "source_url": "",
+      "domain": "pmndp.mohfw.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmndp.mohfw.gov.in"
+    },
+    {
+      "id": "pmbjp-generic-medicines",
+      "name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP)",
+      "application_url": "https://janaushadhi.gov.in",
+      "source_url": "",
+      "domain": "janaushadhi.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: janaushadhi.gov.in"
+    },
+    {
+      "id": "mission-indradhanush",
+      "name": "Intensified Mission Indradhanush (IMI)",
+      "application_url": "https://nhm.gov.in",
+      "source_url": "",
+      "domain": "nhm.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nhm.gov.in"
+    },
+    {
+      "id": "rashtriya-aarogya-nidhi",
+      "name": "Rashtriya Aarogya Nidhi (RAN)",
+      "application_url": "https://main.mohfw.gov.in",
+      "source_url": "",
+      "domain": "main.mohfw.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: main.mohfw.gov.in"
+    },
+    {
+      "id": "pmay-gramin",
+      "name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "application_url": "https://pmayg.nic.in",
+      "source_url": "",
+      "domain": "pmayg.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmayg.nic.in"
+    },
+    {
+      "id": "pm-svanidhi",
+      "name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+      "application_url": "https://pmsvanidhi.mohua.gov.in",
+      "source_url": "",
+      "domain": "pmsvanidhi.mohua.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmsvanidhi.mohua.gov.in"
+    },
+    {
+      "id": "jal-jeevan-mission",
+      "name": "Jal Jeevan Mission (Har Ghar Jal)",
+      "application_url": "https://jaljeevanmission.gov.in",
+      "source_url": "",
+      "domain": "jaljeevanmission.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: jaljeevanmission.gov.in"
+    },
+    {
+      "id": "swachh-bharat-gramin",
+      "name": "Swachh Bharat Mission - Gramin (Phase II)",
+      "application_url": "https://sbm.gov.in",
+      "source_url": "",
+      "domain": "sbm.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sbm.gov.in"
+    },
+    {
+      "id": "pm-gram-sadak-yojana",
+      "name": "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+      "application_url": "https://omms.nic.in",
+      "source_url": "",
+      "domain": "omms.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: omms.nic.in"
+    },
+    {
+      "id": "stand-up-india",
+      "name": "Stand-Up India Scheme",
+      "application_url": "https://www.standupmitra.in",
+      "source_url": "",
+      "domain": "standupmitra.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Small Industries Development Bank of India (SIDBI)"
+    },
+    {
+      "id": "atal-pension-yojana",
+      "name": "Atal Pension Yojana (APY)",
+      "application_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+      "source_url": "",
+      "domain": "npscra.nsdl.co.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Protean eGov Technologies (formerly NSDL) for PFRDA"
+    },
+    {
+      "id": "pmjjby",
+      "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "application_url": "https://www.jansuraksha.gov.in",
+      "source_url": "",
+      "domain": "jansuraksha.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: jansuraksha.gov.in"
+    },
+    {
+      "id": "pmsby",
+      "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "application_url": "https://www.jansuraksha.gov.in",
+      "source_url": "",
+      "domain": "jansuraksha.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: jansuraksha.gov.in"
+    },
+    {
+      "id": "sukanya-samriddhi",
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "application_url": "https://www.indiapost.gov.in",
+      "source_url": "",
+      "domain": "indiapost.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: indiapost.gov.in"
+    },
+    {
+      "id": "mahila-samman-certificate",
+      "name": "Mahila Samman Savings Certificate (MSSC)",
+      "application_url": "https://www.indiapost.gov.in",
+      "source_url": "",
+      "domain": "indiapost.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: indiapost.gov.in"
+    },
+    {
+      "id": "senior-citizen-savings",
+      "name": "Senior Citizens Savings Scheme (SCSS)",
+      "application_url": "https://www.indiapost.gov.in",
+      "source_url": "",
+      "domain": "indiapost.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: indiapost.gov.in"
+    },
+    {
+      "id": "pmkvy",
+      "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+      "application_url": "https://www.pmkvyofficial.org",
+      "source_url": "",
+      "domain": "pmkvyofficial.org",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: National Skill Development Corporation (NSDC)"
+    },
+    {
+      "id": "pm-egp",
+      "name": "PMEGP (Prime Minister's Employment Generation Programme)",
+      "application_url": "https://www.kviconline.gov.in/pmegp",
+      "source_url": "",
+      "domain": "kviconline.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: kviconline.gov.in"
+    },
+    {
+      "id": "e-shram",
+      "name": "e-Shram Portal (National Database of Unorganized Workers)",
+      "application_url": "https://eshram.gov.in",
+      "source_url": "",
+      "domain": "eshram.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: eshram.gov.in"
+    },
+    {
+      "id": "pm-vishwakarma",
+      "name": "PM Vishwakarma Scheme",
+      "application_url": "https://pmvishwakarma.gov.in",
+      "source_url": "",
+      "domain": "pmvishwakarma.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmvishwakarma.gov.in"
+    },
+    {
+      "id": "national-apprenticeship-promotion",
+      "name": "NAPS (National Apprenticeship Promotion Scheme)",
+      "application_url": "https://www.apprenticeshipindia.gov.in",
+      "source_url": "",
+      "domain": "apprenticeshipindia.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: apprenticeshipindia.gov.in"
+    },
+    {
+      "id": "cgtmse-msme-credit",
+      "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "application_url": "https://www.cgtmse.in",
+      "source_url": "",
+      "domain": "cgtmse.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Credit Guarantee Fund Trust for Micro and Small Enterprises (SIDBI & Ministry of MSME)"
+    },
+    {
+      "id": "post-matric-sc",
+      "name": "Post-Matric Scholarship for SC Students",
+      "application_url": "https://scholarships.gov.in",
+      "source_url": "",
+      "domain": "scholarships.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: scholarships.gov.in"
+    },
+    {
+      "id": "post-matric-st",
+      "name": "Post-Matric Scholarship for ST Students",
+      "application_url": "https://scholarships.gov.in",
+      "source_url": "",
+      "domain": "scholarships.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: scholarships.gov.in"
+    },
+    {
+      "id": "nmms-scholarship",
+      "name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+      "application_url": "https://scholarships.gov.in",
+      "source_url": "",
+      "domain": "scholarships.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: scholarships.gov.in"
+    },
+    {
+      "id": "pm-poshan",
+      "name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+      "application_url": "https://pmposhan.education.gov.in",
+      "source_url": "",
+      "domain": "pmposhan.education.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmposhan.education.gov.in"
+    },
+    {
+      "id": "pm-vidyalaxmi",
+      "name": "PM Vidyalaxmi Scheme",
+      "application_url": "https://www.vidyalakshmi.co.in",
+      "source_url": "",
+      "domain": "vidyalakshmi.co.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: NSDL Database Management Limited (NDML) for Ministry of Education"
+    },
+    {
+      "id": "national-overseas-scholarship",
+      "name": "National Overseas Scholarship (NOS) for SC Candidates",
+      "application_url": "https://nosmsje.gov.in",
+      "source_url": "",
+      "domain": "nosmsje.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nosmsje.gov.in"
+    },
+    {
+      "id": "pm-ujjwala-yojana",
+      "name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+      "application_url": "https://www.pmuy.gov.in",
+      "source_url": "",
+      "domain": "pmuy.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmuy.gov.in"
+    },
+    {
+      "id": "pm-surya-ghar",
+      "name": "PM Surya Ghar: Muft Bijli Yojana",
+      "application_url": "https://pmsuryaghar.gov.in",
+      "source_url": "",
+      "domain": "pmsuryaghar.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmsuryaghar.gov.in"
+    },
+    {
+      "id": "nsap-ignops",
+      "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "application_url": "https://nsap.nic.in",
+      "source_url": "",
+      "domain": "nsap.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nsap.nic.in"
+    },
+    {
+      "id": "nsap-ignwps",
+      "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "application_url": "https://nsap.nic.in",
+      "source_url": "",
+      "domain": "nsap.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nsap.nic.in"
+    },
+    {
+      "id": "nsap-igndps",
+      "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "application_url": "https://nsap.nic.in",
+      "source_url": "",
+      "domain": "nsap.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nsap.nic.in"
+    },
+    {
+      "id": "pmmvy",
+      "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "application_url": "https://pmmvy.wcd.gov.in",
+      "source_url": "",
+      "domain": "pmmvy.wcd.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pmmvy.wcd.gov.in"
+    },
+    {
+      "id": "beti-bachao-beti-padhao",
+      "name": "Beti Bachao Beti Padhao (BBBP)",
+      "application_url": "https://wcd.gov.in/bbbp-schemes",
+      "source_url": "",
+      "domain": "wcd.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: wcd.gov.in"
+    },
+    {
+      "id": "pm-gkay-food-security",
+      "name": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana)",
+      "application_url": "https://nfsa.gov.in",
+      "source_url": "",
+      "domain": "nfsa.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: nfsa.gov.in"
+    },
+    {
+      "id": "karnataka-gruha-lakshmi",
+      "name": "Karnataka Gruha Lakshmi Scheme",
+      "application_url": "https://sevasindhu.karnataka.gov.in",
+      "source_url": "",
+      "domain": "sevasindhu.karnataka.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sevasindhu.karnataka.gov.in"
+    },
+    {
+      "id": "karnataka-yuva-nidhi",
+      "name": "Karnataka Yuva Nidhi Scheme",
+      "application_url": "https://sevasindhu.karnataka.gov.in",
+      "source_url": "",
+      "domain": "sevasindhu.karnataka.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sevasindhu.karnataka.gov.in"
+    },
+    {
+      "id": "karnataka-shakti-scheme",
+      "name": "Karnataka Shakti Scheme",
+      "application_url": "https://sevasindhuservices.karnataka.gov.in",
+      "source_url": "",
+      "domain": "sevasindhuservices.karnataka.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sevasindhuservices.karnataka.gov.in"
+    },
+    {
+      "id": "karnataka-anna-bhagya",
+      "name": "Karnataka Anna Bhagya Scheme",
+      "application_url": "https://ahara.kar.nic.in",
+      "source_url": "",
+      "domain": "ahara.kar.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: ahara.kar.nic.in"
+    },
+    {
+      "id": "maharashtra-ladki-bahin",
+      "name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+      "application_url": "https://ladkibahin.maharashtra.gov.in",
+      "source_url": "",
+      "domain": "ladkibahin.maharashtra.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: ladkibahin.maharashtra.gov.in"
+    },
+    {
+      "id": "maharashtra-mpjay",
+      "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+      "application_url": "https://www.jeevandayee.gov.in",
+      "source_url": "",
+      "domain": "jeevandayee.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: jeevandayee.gov.in"
+    },
+    {
+      "id": "tamil-nadu-magalir-urimai",
+      "name": "Kalaignar Magalir Urimai Thogai Thittam (Tamil Nadu)",
+      "application_url": "https://www.tn.gov.in",
+      "source_url": "",
+      "domain": "tn.gov.in",
+      "classification": "Partially Verified",
+      "reason": "Scheme exists, but application URL 'https://www.tn.gov.in' is a general state portal root rather than dedicated scheme application page"
+    },
+    {
+      "id": "tamil-nadu-pudhumai-penn",
+      "name": "Pudhumai Penn Scheme (Moovalur Ramamirtham Ammaiyar Scheme)",
+      "application_url": "https://pudhumaipenn.tn.gov.in",
+      "source_url": "",
+      "domain": "pudhumaipenn.tn.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: pudhumaipenn.tn.gov.in"
+    },
+    {
+      "id": "up-kanya-sumangala",
+      "name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "application_url": "https://mksy.up.gov.in",
+      "source_url": "",
+      "domain": "mksy.up.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: mksy.up.gov.in"
+    },
+    {
+      "id": "up-kisan-durghatna",
+      "name": "Mukhyamantri Krishak Durghatna Kalyan Yojana (Uttar Pradesh)",
+      "application_url": "https://upagripardarshi.gov.in",
+      "source_url": "",
+      "domain": "upagripardarshi.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: upagripardarshi.gov.in"
+    },
+    {
+      "id": "up-shadi-anudan",
+      "name": "Vivah Hetu Anudan Yojana (Uttar Pradesh)",
+      "application_url": "https://shadianudan.upsdc.gov.in",
+      "source_url": "",
+      "domain": "shadianudan.upsdc.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: shadianudan.upsdc.gov.in"
+    },
+    {
+      "id": "rajasthan-chiranjeevi",
+      "name": "Mukhyamantri Ayushman Arogya Yojana (MAAY - Rajasthan)",
+      "application_url": "https://chiranjeevi.rajasthan.gov.in",
+      "source_url": "",
+      "domain": "chiranjeevi.rajasthan.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: chiranjeevi.rajasthan.gov.in"
+    },
+    {
+      "id": "rajasthan-palanhar",
+      "name": "Palanhar Yojana (Rajasthan)",
+      "application_url": "https://sje.rajasthan.gov.in",
+      "source_url": "",
+      "domain": "sje.rajasthan.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sje.rajasthan.gov.in"
+    },
+    {
+      "id": "mp-ladli-behna",
+      "name": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+      "application_url": "https://cmladlibehna.mp.gov.in",
+      "source_url": "",
+      "domain": "cmladlibehna.mp.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: cmladlibehna.mp.gov.in"
+    },
+    {
+      "id": "mp-sambal-yojana",
+      "name": "Mukhyamantri Jan Kalyan Sambal Yojana 2.0 (Madhya Pradesh)",
+      "application_url": "https://sambal.mp.gov.in",
+      "source_url": "",
+      "domain": "sambal.mp.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: sambal.mp.gov.in"
+    },
+    {
+      "id": "wb-kanyashree",
+      "name": "Kanyashree Prakalpa (West Bengal)",
+      "application_url": "https://www.wbkanyashree.gov.in",
+      "source_url": "",
+      "domain": "wbkanyashree.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: wbkanyashree.gov.in"
+    },
+    {
+      "id": "wb-lakshmir-bhandar",
+      "name": "Lakshmir Bhandar Scheme (West Bengal)",
+      "application_url": "https://socialsecurity.wb.gov.in",
+      "source_url": "",
+      "domain": "socialsecurity.wb.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: socialsecurity.wb.gov.in"
+    },
+    {
+      "id": "wb-swasthya-sathi",
+      "name": "Swasthya Sathi Scheme (West Bengal)",
+      "application_url": "https://swasthyasathi.gov.in",
+      "source_url": "",
+      "domain": "swasthyasathi.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: swasthyasathi.gov.in"
+    },
+    {
+      "id": "telangana-rythu-bandhu",
+      "name": "Rythu Bandhu (Agriculture Investment Support Scheme - Telangana)",
+      "application_url": "https://rythubandhu.telangana.gov.in",
+      "source_url": "",
+      "domain": "rythubandhu.telangana.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: rythubandhu.telangana.gov.in"
+    },
+    {
+      "id": "telangana-aasara-pension",
+      "name": "Aasara Pension Scheme (Telangana)",
+      "application_url": "https://aasara.telangana.gov.in",
+      "source_url": "",
+      "domain": "aasara.telangana.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: aasara.telangana.gov.in"
+    },
+    {
+      "id": "ap-rythu-bharosa",
+      "name": "YSR Rythu Bharosa - PM KISAN (Andhra Pradesh)",
+      "application_url": "https://ysrrythubharosa.ap.gov.in",
+      "source_url": "",
+      "domain": "ysrrythubharosa.ap.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: ysrrythubharosa.ap.gov.in"
+    },
+    {
+      "id": "ap-aarogyasri",
+      "name": "Dr. YSR Aarogyasri Health Scheme (Andhra Pradesh)",
+      "application_url": "https://aarogyasri.ap.gov.in",
+      "source_url": "",
+      "domain": "aarogyasri.ap.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: aarogyasri.ap.gov.in"
+    },
+    {
+      "id": "delhi-free-bus",
+      "name": "Delhi Free Bus Travel Scheme for Women",
+      "application_url": "https://transport.delhi.gov.in",
+      "source_url": "",
+      "domain": "transport.delhi.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: transport.delhi.gov.in"
+    },
+    {
+      "id": "delhi-solar-policy",
+      "name": "Delhi Solar Policy 2024 (Zero Power Bill Scheme)",
+      "application_url": "https://solar.delhi.gov.in",
+      "source_url": "",
+      "domain": "solar.delhi.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: solar.delhi.gov.in"
+    },
+    {
+      "id": "bihar-kanya-utthan",
+      "name": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "application_url": "https://medhasoft.bih.nic.in",
+      "source_url": "",
+      "domain": "medhasoft.bih.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: medhasoft.bih.nic.in"
+    },
+    {
+      "id": "bihar-student-credit-card",
+      "name": "Bihar Student Credit Card Scheme (MNSSBY)",
+      "application_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+      "source_url": "",
+      "domain": "7nishchay-yuvaupmission.bihar.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: 7nishchay-yuvaupmission.bihar.gov.in"
+    },
+    {
+      "id": "odisha-kalia-scheme",
+      "name": "KALIA (Krushak Assistance for Livelihood and Income Augmentation - Odisha)",
+      "application_url": "https://kalia.odisha.gov.in",
+      "source_url": "",
+      "domain": "kalia.odisha.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: kalia.odisha.gov.in"
+    },
+    {
+      "id": "odisha-bsky",
+      "name": "Biju Swasthya Kalyan Yojana (BSKY - Odisha)",
+      "application_url": "https://bsky.odisha.gov.in",
+      "source_url": "",
+      "domain": "bsky.odisha.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: bsky.odisha.gov.in"
+    },
+    {
+      "id": "punjab-ashirwad-scheme",
+      "name": "Punjab Ashirwad Scheme (Shagun Scheme)",
+      "application_url": "https://punjab.gov.in",
+      "source_url": "",
+      "domain": "punjab.gov.in",
+      "classification": "Partially Verified",
+      "reason": "Scheme exists, but application URL 'https://punjab.gov.in' is a general state portal root rather than dedicated scheme application page"
+    },
+    {
+      "id": "haryana-bhavantar-bharpayee",
+      "name": "Bhavantar Bharpayee Yojana (Haryana)",
+      "application_url": "https://fasal.haryana.gov.in",
+      "source_url": "",
+      "domain": "fasal.haryana.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: fasal.haryana.gov.in"
+    },
+    {
+      "id": "kerala-life-mission",
+      "name": "LIFE Mission (Livelihood Inclusion and Financial Empowerment - Kerala)",
+      "application_url": "https://lifemission.kerala.gov.in",
+      "source_url": "",
+      "domain": "lifemission.kerala.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: lifemission.kerala.gov.in"
+    },
+    {
+      "id": "assam-orunodoi",
+      "name": "Orunodoi 2.0 Scheme (Assam)",
+      "application_url": "https://orunodoi.assam.gov.in",
+      "source_url": "",
+      "domain": "orunodoi.assam.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: orunodoi.assam.gov.in"
+    },
+    {
+      "id": "chhattisgarh-mahtari-vandan",
+      "name": "Mahtari Vandan Yojana (Chhattisgarh)",
+      "application_url": "https://mahtarivandan.cgstate.gov.in",
+      "source_url": "",
+      "domain": "mahtarivandan.cgstate.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: mahtarivandan.cgstate.gov.in"
+    },
+    {
+      "id": "jharkhand-abua-awas",
+      "name": "Abua Awas Yojana (Jharkhand)",
+      "application_url": "https://aay.jharkhand.gov.in",
+      "source_url": "",
+      "domain": "aay.jharkhand.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: aay.jharkhand.gov.in"
+    },
+    {
+      "id": "smart-cities-mission",
+      "name": "Smart Cities Mission",
+      "application_url": "https://smartcities.gov.in",
+      "source_url": "",
+      "domain": "smartcities.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: smartcities.gov.in"
+    },
+    {
+      "id": "amrut-mission",
+      "name": "AMRUT 2.0 (Atal Mission for Rejuvenation and Urban Transformation)",
+      "application_url": "https://amrut.gov.in",
+      "source_url": "",
+      "domain": "amrut.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: amrut.gov.in"
+    },
+    {
+      "id": "pm-ebus-sewa",
+      "name": "PM-eBus Sewa Scheme",
+      "application_url": "https://mohua.gov.in",
+      "source_url": "",
+      "domain": "mohua.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: mohua.gov.in"
+    },
+    {
+      "id": "pm-janman",
+      "name": "PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)",
+      "application_url": "https://tribal.nic.in",
+      "source_url": "",
+      "domain": "tribal.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: tribal.nic.in"
+    },
+    {
+      "id": "pm-devine",
+      "name": "PM-DevINE (Prime Minister's Development Initiative for North East Region)",
+      "application_url": "https://mdoner.gov.in",
+      "source_url": "",
+      "domain": "mdoner.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: mdoner.gov.in"
+    },
+    {
+      "id": "van-dhan-yojana",
+      "name": "Pradhan Mantri Van Dhan Yojana (PMVDY)",
+      "application_url": "https://trifed.tribal.gov.in",
+      "source_url": "",
+      "domain": "trifed.tribal.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: trifed.tribal.gov.in"
+    },
+    {
+      "id": "tele-law-scheme",
+      "name": "Tele-Law Scheme (Reaching the Unreached)",
+      "application_url": "https://www.tele-law.in",
+      "source_url": "",
+      "domain": "tele-law.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: CSC e-Governance Services India Limited for Department of Justice"
+    },
+    {
+      "id": "nyaya-bandhu",
+      "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "application_url": "https://probono-doj.in",
+      "source_url": "",
+      "domain": "probono-doj.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Department of Justice, Ministry of Law and Justice"
+    },
+    {
+      "id": "samarth-textiles",
+      "name": "SAMARTH (Scheme for Capacity Building in Textile Sector)",
+      "application_url": "https://samarth-textiles.gov.in",
+      "source_url": "",
+      "domain": "samarth-textiles.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: samarth-textiles.gov.in"
+    },
+    {
+      "id": "national-handloom-dev",
+      "name": "National Handloom Development Programme (NHDP)",
+      "application_url": "https://handlooms.nic.in",
+      "source_url": "",
+      "domain": "handlooms.nic.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: handlooms.nic.in"
+    },
+    {
+      "id": "khelo-india",
+      "name": "Khelo India National Programme for Development of Sports",
+      "application_url": "https://kheloindia.gov.in",
+      "source_url": "",
+      "domain": "kheloindia.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: kheloindia.gov.in"
+    },
+    {
+      "id": "fit-india-movement",
+      "name": "Fit India Movement",
+      "application_url": "https://fitindia.gov.in",
+      "source_url": "",
+      "domain": "fitindia.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: fitindia.gov.in"
+    },
+    {
+      "id": "bhashini-digital-india",
+      "name": "Digital India Bhashini (Language Translation Mission)",
+      "application_url": "https://bhashini.gov.in",
+      "source_url": "",
+      "domain": "bhashini.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: bhashini.gov.in"
+    },
+    {
+      "id": "pmgdisha",
+      "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "application_url": "https://www.pmgdisha.in",
+      "source_url": "",
+      "domain": "pmgdisha.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: CSC e-Governance Services India Limited for MeitY"
+    },
+    {
+      "id": "inspire-fellowship",
+      "name": "INSPIRE Programme (Innovation in Science Pursuit for Inspired Research)",
+      "application_url": "https://online-inspire.gov.in",
+      "source_url": "",
+      "domain": "online-inspire.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: online-inspire.gov.in"
+    },
+    {
+      "id": "wise-kiran-dst",
+      "name": "WISE-KIRAN (Women in Science and Engineering)",
+      "application_url": "https://online-wos.gov.in",
+      "source_url": "",
+      "domain": "online-wos.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: online-wos.gov.in"
+    },
+    {
+      "id": "gujarat-vahli-dikri",
+      "name": "Vahli Dikri Yojana (Gujarat)",
+      "application_url": "https://wcd.gujarat.gov.in",
+      "source_url": "",
+      "domain": "wcd.gujarat.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: wcd.gujarat.gov.in"
+    },
+    {
+      "id": "gujarat-kisan-sahay",
+      "name": "Mukhyamantri Kisan Sahay Yojana (Gujarat)",
+      "application_url": "https://agri.gujarat.gov.in",
+      "source_url": "",
+      "domain": "agri.gujarat.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: agri.gujarat.gov.in"
+    },
+    {
+      "id": "himachal-himcare",
+      "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "application_url": "https://www.hpsbys.in",
+      "source_url": "",
+      "domain": "hpsbys.in",
+      "classification": "Verified",
+      "reason": "Authorized Statutory / Public-Private Partnership Portal: Himachal Pradesh Swasthya Bima Yojna Society (Dept of Health, HP)"
+    },
+    {
+      "id": "uttarakhand-gaura-devi",
+      "name": "Nanda Gaura Yojana (Uttarakhand)",
+      "application_url": "https://wecand.uk.gov.in",
+      "source_url": "",
+      "domain": "wecand.uk.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: wecand.uk.gov.in"
+    },
+    {
+      "id": "bihar-har-ghar-nal",
+      "name": "Har Ghar Nal Ka Jal (Saat Nischay - Bihar)",
+      "application_url": "https://prdbihar.gov.in",
+      "source_url": "",
+      "domain": "prdbihar.gov.in",
+      "classification": "Verified",
+      "reason": "Hosted on authoritative departmental government portal: prdbihar.gov.in"
+    }
+  ]
+}

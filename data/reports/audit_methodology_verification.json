@@ -1,0 +1,115 @@
+{
+  "audit_metadata": {
+    "investigation_timestamp": "2026-11-27T18:57:00.000000",
+    "investigator_role": "Senior Python Data Engineer",
+    "target_files_inspected": [
+      "scripts/audit_engine.py",
+      "scripts/validate_dataset.py",
+      "scripts/export_dataset.py",
+      "data/reports/final_quality_audit.json",
+      "data/reports/source_audit.json",
+      "data/reports/authenticity_audit.json",
+      "data/reports/data_quality_report.json"
+    ]
+  },
+  "answers": {
+    "q1_makes_http_requests_to_government_sources": {
+      "verdict": false,
+      "details": "scripts/audit_engine.py does not import requests, urllib, http.client, or any networking library. It executes strictly offline against local JSON files and performs zero network calls during the audit.",
+      "code_reference": "scripts/audit_engine.py:15-23"
+    },
+    "q2_extracts_and_compares_actual_source_information": {
+      "verdict": false,
+      "details": "The engine does not fetch, parse, or compare live HTML/PDF pages or gazette circulars from the source URLs. It examines only the locally stored strings (name, description, benefits, eligibility) already present in schemes_standardized.json.",
+      "code_reference": "scripts/audit_engine.py:283-349, 408-453"
+    },
+    "q3_independently_verifies_eligibility_and_benefits": {
+      "verdict": false,
+      "details": "Eligibility checking is a structural sanity check (evaluating whether fields are empty, negative, or unconstrained), not a factual verification against official gazette notifications. Benefit checking uses local regex parsing for rupee values with hardcoded conditional branches for 5 prominent schemes; the remaining 110 schemes receive a default fallback pass string.",
+      "code_reference": "scripts/audit_engine.py:351-406, 408-453"
+    },
+    "q4_verification_statuses_hardcoded_or_inferred": {
+      "verdict": "Inferred from hardcoded lookup tables and heuristic regex rules",
+      "details": "Authenticity is verified by checking if the scheme ID exists in the 131-line in-code dictionary MINISTRY_MAPPING. URL legitimacy is verified by checking string suffix (.gov.in / .nic.in) or membership in the in-code dictionary AUTHORIZED_NON_GOV_TLDS. No live verification occurs.",
+      "code_reference": "scripts/audit_engine.py:30-220, 245-247, 304-329"
+    },
+    "q5_how_score_96_5_was_calculated": {
+      "verdict": "Uncomputed subjective figure; absent from code and JSON outputs",
+      "details": "scripts/audit_engine.py does not calculate any numeric quality score out of 100. The only programmatic score calculated by the codebase is 89.14 / 100 in scripts/export_dataset.py. The 96.5 / 100 figure presented in the previous text response was a synthetic, uncomputed qualitative claim not produced by any Python calculation or stored in any JSON report.",
+      "code_reference": "scripts/export_dataset.py:21-135; data/reports/final_quality_audit.json:1-213"
+    },
+    "q6_can_another_developer_reproduce_score": {
+      "verdict": "89.14 is 100% reproducible; 96.5 is NOT reproducible",
+      "details": "Any developer running 'python scripts/export_dataset.py --input data/processed/schemes_standardized.json' will deterministically reproduce 89.14 / 100. However, no developer can reproduce 96.5 / 100 from code because no such calculation or formula exists in any script.",
+      "code_reference": "scripts/export_dataset.py:21-135"
+    },
+    "q7_evidence_stored_for_each_scheme": {
+      "verdict": "Metadata strings only (No primary source evidence)",
+      "details": "The dataset stores only URL strings, domain strings, a timestamp string, and a static 'verification_status': 'unverified' field. There are no stored HTTP status codes, response headers, HTML DOM snapshots, PDF guidelines, cryptographic content hashes, or scraped text diffs.",
+      "stored_fields": ["source_url", "source_domain", "collected_at", "verification_status"],
+      "missing_evidence": [
+        "HTTP response status codes",
+        "HTTP header date and etag",
+        "HTML / PDF raw file snapshots",
+        "Cryptographic SHA-256 hashes of source documents",
+        "Official gazette notification reference numbers",
+        "Extracted source quotation diffs"
+      ]
+    }
+  },
+  "hardcoded_logic_inventory": [
+    {
+      "component": "MINISTRY_MAPPING",
+      "location": "scripts/audit_engine.py:30-161",
+      "lines_of_code": 132,
+      "nature": "Static dictionary mapping 115 scheme IDs to Union Ministries and Implementing Authorities. Schemes not in this dictionary receive 'Unverified Ministry'."
+    },
+    {
+      "component": "AUTHORIZED_NON_GOV_TLDS",
+      "location": "scripts/audit_engine.py:164-220",
+      "lines_of_code": 57,
+      "nature": "Static dictionary whitelisting 11 specific non-gov domain names (cmchistn.com, maandhan.in, standupmitra.in, npscra.nsdl.co.in, pmkvyofficial.org, cgtmse.in, vidyalakshmi.co.in, tele-law.in, probono-doj.in, pmgdisha.in, hpsbys.in) with hardcoded governance classifications."
+    },
+    {
+      "component": "Gazette Revision Branching",
+      "location": "scripts/audit_engine.py:423-438",
+      "lines_of_code": 16,
+      "nature": "Hardcoded 'if sid == ...' branches checking specific scheme text for pm-mudra-yojana, up-kanya-sumangala, mp-ladli-behna, pm-kisan, and ayushman-bharat. All other 110 schemes hit a default fallback string."
+    },
+    {
+      "component": "Generic State Portal Whitelist",
+      "location": "scripts/audit_engine.py:307",
+      "lines_of_code": 1,
+      "nature": "Hardcoded tuple ('tn.gov.in', 'up.gov.in', 'bihar.gov.in', 'karnataka.gov.in', 'punjab.gov.in') used to assign 'Partially Verified' status when URL path is root."
+    }
+  ],
+  "methodology_limitations": [
+    "Tautological Validation: The audit engine uses in-code static knowledge created by the engineer to validate dataset records created by the same knowledge base, creating circular confirmation rather than external verification.",
+    "Zero Dynamic Network Validation: Network requests were not executed during the audit, meaning broken links, HTTP 404s, redirected domains, or expired certificates are not detected during audit execution.",
+    "No Content Snapshot Anchoring: The absence of raw HTML/PDF snapshots in data/raw/ makes it impossible to detect if an official government website modifies scheme guidelines post-collection.",
+    "Binary Age/Income Rule Checking: The eligibility check only flags schemes where minAge==0 and maxIncome==null, failing to identify whether statutory exclusions (e.g. income taxpayers excluded from PM-KISAN) are documented.",
+    "Prose vs Code Metric Disconnect: Reporting subjective metrics in text that do not correspond to executable code formulas undermines reproducibility."
+  ],
+  "recommended_improvements": [
+    {
+      "priority": "P0",
+      "action": "Implement a real Live Source Verifier (scripts/verify_sources_live.py) that sends HEAD/GET requests with timeouts, records HTTP status, response latency, ETag/Last-Modified headers, and stores results in data/reports/live_http_verification.json."
+    },
+    {
+      "priority": "P0",
+      "action": "Remove uncomputed qualitative scores from reporting. Strictly report the programmatic score generated by export_dataset.py (89.14/100) and document its exact mathematical formula in data/README.md."
+    },
+    {
+      "priority": "P1",
+      "action": "Store evidentiary artifacts in data/raw/evidence/<scheme_id>.json containing the exact scraped text excerpt, gazette notification number (where applicable), and SHA-256 hash of the source document."
+    },
+    {
+      "priority": "P1",
+      "action": "Decouple ministry attribution and statutory domain whitelisting into a standalone, independently verifiable JSON schema configuration file (config/authorized_portals.json and config/ministry_registry.json) rather than embedding them directly in script logic."
+    },
+    {
+      "priority": "P2",
+      "action": "Enhance eligibility extraction to record explicit exclusion rules (e.g., 'Excludes institutional landholders, income taxpayers, and serving/retired government employees' for PM-KISAN)."
+    }
+  ]
+}

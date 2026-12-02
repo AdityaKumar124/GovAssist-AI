@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "pmay-gramin",
+    "name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+    "description": "Rural housing programme aimed at providing pucca housing with basic civic amenities to all rural families living in kutcha or dilapidated houses.",
+    "category": "housing",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "houseless households",
+        "deprived rural families",
+        "marginal farmers",
+        "rural artisans"
+      ],
+      "domicile": "Rural areas across all States and UTs (except Delhi and Chandigarh)"
+    },
+    "statutory_exclusions": [
+      "Households owning motorized 2/3/4 wheeler or agricultural equipment",
+      "Households with mechanized 3/4 wheeler agricultural equipment",
+      "Households holding Kisan Credit Card with credit limit of ₹50,000 or above",
+      "Households with any government employee member",
+      "Households paying income tax or professional tax",
+      "Households owning pucca roof and pucca wall house"
+    ],
+    "benefits": "Financial assistance of ₹1,20,000 in plains and ₹1,30,000 in hilly/difficult/IAP areas, plus 90/95 days of unskilled labour support under MGNREGA (approx ₹20,000) and ₹12,000 for toilet construction under SBM-G.",
+    "financial_assistance": {
+      "plains_grant": 120000,
+      "hilly_difficult_grant": 130000,
+      "mgnrega_labour_days": "90 to 95 days",
+      "toilet_assistance_sbm": 12000,
+      "house_size_minimum": "25 sq. m. including dedicated hygienic cooking space"
+    },
+    "applicationUrl": "https://pmayg.nic.in",
+    "is_official_source": true,
+    "statutory_source": "PMAY-G Framework for Implementation & MoRD Notifications",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "MGNREGA Job Card Number",
+      "Awaas+ / SECC ID",
+      "Land / Homestead Site Documents"
+    ],
+    "keywords": [
+      "rural housing",
+      "pmayg",
+      "kutcha house",
+      "home construction grant",
+      "village house",
+      "gramin awas"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882462+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-awas-yojana",
+    "name": "PMAY (Pradhan Mantri Awas Yojana - Urban / PMAY-U 2.0)",
+    "description": "A government initiative to provide affordable housing to the urban and rural poor. Beneficiaries get financial assistance to construct or enhance their homes, with interest subsidy on home loans.",
+    "category": "housing",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "urban poor",
+        "slum dwellers",
+        "informal workers",
+        "lower income households",
+        "middle income households"
+      ],
+      "domicile": "Urban statutory towns, planning areas, and development authorities across India"
+    },
+    "statutory_exclusions": [
+      "Beneficiary family should not own a pucca house in their name anywhere in India",
+      "Families that have previously availed central housing assistance under any scheme"
+    ],
+    "benefits": "Interest subsidy up to ₹1.80 Lakh on home loans for EWS/LIG/MIG, Beneficiary-Led Construction (BLC) assistance of ₹1.50 Lakh per house, Affordable Housing in Partnership (AHP), and In-situ Slum Redevelopment (ISSR).",
+    "financial_assistance": {
+      "blc_assistance": 150000,
+      "ahp_assistance": 150000,
+      "interest_subsidy_percentage": "4.0% for loan up to ₹25 Lakh (house value up to ₹35 Lakh)",
+      "max_interest_subsidy": 180000
+    },
+    "applicationUrl": "https://pmaymis.gov.in",
+    "is_official_source": true,
+    "statutory_source": "MoHUA PMAY-U Guidelines & Cabinet Approval for PMAY-U 2.0 (August 2024)",
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate / Salary Slip / ITR",
+      "Urban Resident Proof / Land Ownership Document",
+      "Bank Passbook",
+      "Affidavit of not owning a pucca house"
+    ],
+    "keywords": [
+      "rent",
+      "house",
+      "awas yojana",
+      "loan",
+      "housing",
+      "building",
+      "shelter",
+      "home loan",
+      "accommodation",
+      "home construction",
+      "flat",
+      "awas",
+      "urban house",
+      "subsidy",
+      "home",
+      "pucca makan",
+      "construction",
+      "property"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882584+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions",
+        "financial_assistance"
+      ]
+    }
+  },
+  {
+    "id": "nrega",
+    "name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+    "description": "Guarantees 100 days of wage employment in a financial year to any rural household whose adult members volunteer to do unskilled manual work. Promotes sustainable development and strengthens rural livelihoods.",
+    "category": "employment",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "rural laborer",
+        "unskilled manual worker",
+        "agricultural worker",
+        "marginal farmer",
+        "all rural adults"
+      ],
+      "domicile": "Rural areas across all States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Urban municipal households (applicable strictly to rural areas)",
+      "Work restricted to unskilled manual labour (contractors and machinery statutorily banned)"
+    ],
+    "benefits": "Statutory guarantee of at least 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work, with state-notified daily minimum wages paid via DBT.",
+    "financial_assistance": {
+      "guaranteed_days": "100 days per household per financial year (up to 150 days in drought/calamity areas)",
+      "wage_payment_statutory_timeline": "Within 15 days of work completion directly into Aadhaar-seeded bank/post office account",
+      "unemployment_allowance": "Mandatory statutory allowance if work is not provided within 15 days of demand"
+    },
+    "applicationUrl": "https://nrega.nic.in",
+    "is_official_source": true,
+    "statutory_source": "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 (Act No. 42 of 2005)",
+    "documents": [
+      "Aadhaar Card",
+      "Proof of Rural Residence",
+      "Bank Account Passbook",
+      "Passport-size photograph for Job Card"
+    ],
+    "keywords": [
+      "nrega",
+      "rural job",
+      "employment",
+      "unemployed",
+      "job",
+      "wage employment",
+      "labor",
+      "daily wage",
+      "mgnrega",
+      "labour",
+      "wage",
+      "rural",
+      "100 days work",
+      "work",
+      "gram panchayat"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882654+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "jan-dhan",
+    "name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+    "description": "A national mission for financial inclusion to ensure access to financial services for all households across the country. Provides a basic savings bank account with RuPay debit card, accident insurance, and overdraft facility.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 10,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "unbanked citizens",
+        "informal workers",
+        "rural households",
+        "women",
+        "all citizens"
+      ],
+      "domicile": "All citizens and residents of India"
+    },
+    "statutory_exclusions": [
+      "Individuals already maintaining functional active savings accounts (can convert existing account to PMJDY)"
+    ],
+    "benefits": "Zero minimum balance requirement, free RuPay debit card with ₹2 Lakh accidental insurance cover (for accounts opened after 28.08.2018), and overdraft facility up to ₹10,000.",
+    "financial_assistance": {
+      "minimum_balance": "Zero balance requirement",
+      "accidental_insurance_cover": 200000,
+      "overdraft_facility": 10000,
+      "overdraft_age_bracket": "18 to 65 years",
+      "overdraft_no_conditions": "Up to ₹2,000 without any conditions"
+    },
+    "applicationUrl": "https://pmjdy.gov.in",
+    "is_official_source": true,
+    "statutory_source": "National Mission for Financial Inclusion (PMJDY Guidelines) & DFS Directives",
+    "documents": [
+      "Aadhaar Card (if available)",
+      "Voter ID / Driving Licence / Passport / NREGA Job Card",
+      "Self-certified declaration for small accounts if officially valid documents absent"
+    ],
+    "keywords": [
+      "savings",
+      "rupay card",
+      "jan dhan",
+      "bank account",
+      "banking",
+      "account",
+      "overdraft",
+      "insurance",
+      "bank",
+      "financial",
+      "zero balance",
+      "debit card"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882714+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-fby",
+    "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+    "description": "Comprehensive crop insurance scheme providing financial support and risk cover to farmers against crop loss or damage due to non-preventable natural risks from pre-sowing to post-harvest.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "landholder farmer",
+        "sharecropper",
+        "tenant farmer",
+        "grower"
+      ],
+      "domicile": "All notified agricultural zones across participating States and UTs"
+    },
+    "statutory_exclusions": [
+      "Non-notified crops or sowing outside notified geographical units",
+      "Losses caused by war, nuclear risks, or preventable post-harvest theft"
+    ],
+    "benefits": "Comprehensive yield protection and localized risk cover from pre-sowing to post-harvest losses due to natural calamities, pests, and diseases. Farmer premium is capped at minimal statutory rates.",
+    "financial_assistance": {
+      "kharif_crops_premium_cap": "2.0% of sum insured",
+      "rabi_crops_premium_cap": "1.5% of sum insured",
+      "commercial_horticultural_crops_cap": "5.0% of sum insured",
+      "government_subsidy": "Balance premium shared 50:50 between Central and State Governments (90:10 for North Eastern States)"
+    },
+    "applicationUrl": "https://pmfby.gov.in",
+    "is_official_source": true,
+    "statutory_source": "PMFBY Revised Operational Guidelines (2020 & 2023 Amendments)",
+    "documents": [
+      "Aadhaar Card",
+      "Land Possession Certificate / Land Revenue Record (Khasra/Khatauni)",
+      "Sowing Certificate / Patwari declaration",
+      "Bank Passbook"
+    ],
+    "keywords": [
+      "fasal bima",
+      "hailstorm",
+      "flood",
+      "drought",
+      "crop insurance",
+      "farmer",
+      "pmfby",
+      "agriculture"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882767+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-poshan",
+    "name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+    "description": "National hot cooked school meal programme providing nutritional nourishment and encouraging attendance among primary and upper-primary children.",
+    "category": "education",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 5,
+      "maxAge": 14,
+      "maxIncome": null,
+      "occupations": [
+        "students",
+        "primary schoolchildren",
+        "upper primary schoolchildren",
+        "balvatika children"
+      ],
+      "domicile": "All Government, Government-aided, and Special Training Centres across India"
+    },
+    "statutory_exclusions": [
+      "Private unaided school students"
+    ],
+    "benefits": "Nutritious, hot cooked meal provided on all school working days to children in Balvatika and Classes I to VIII to enhance nutrition, school attendance, and retention.",
+    "financial_assistance": {
+      "primary_class_nutrition": "450 calories and 12 grams of protein per day (100g foodgrain)",
+      "upper_primary_class_nutrition": "700 calories and 20 grams of protein per day (150g foodgrain)",
+      "cost_sharing": "60:40 between Centre and States (90:10 for NER and Himalayan States; 100% for UTs without legislature)"
+    },
+    "applicationUrl": "https://pmposhan.education.gov.in",
+    "is_official_source": true,
+    "statutory_source": "PM POSHAN Scheme Guidelines & National Food Security Act, 2013 (Section 5(1)(b))",
+    "documents": [
+      "School enrollment / Student Admission Register"
+    ],
+    "keywords": [
+      "pm poshan",
+      "child nutrition",
+      "free food",
+      "government school",
+      "school lunch",
+      "mid day meal"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882827+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-ujjwala-yojana",
+    "name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+    "description": "Clean cooking fuel scheme providing deposit-free LPG connections to poor women across rural and deprived urban households.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "adult woman member of poor household",
+        "bpl household",
+        "deprived families"
+      ],
+      "domicile": "All States and UTs across India"
+    },
+    "statutory_exclusions": [
+      "Households already having an active LPG connection from any Oil Marketing Company (OMC)"
+    ],
+    "benefits": "Deposit-free LPG connection with financial assistance of ₹1,600 per connection (deposit waiver), free first LPG refill and free hotplate/stove, plus targeted subsidy of ₹300 per cylinder for up to 12 refills per year.",
+    "financial_assistance": {
+      "connection_subsidy": 1600,
+      "first_refill_and_stove": "100% Free of cost under Ujjwala 2.0",
+      "targeted_cylinder_subsidy": "₹300 per 14.2 kg cylinder for up to 12 refills per year"
+    },
+    "applicationUrl": "https://www.pmuy.gov.in",
+    "is_official_source": true,
+    "statutory_source": "PMUY 2.0 Operational Guidelines & MoPNG Targeted Subsidy Directives",
+    "documents": [
+      "Aadhaar Card of applicant woman (mandatory)",
+      "Ration card showing family composition / Self-declaration",
+      "Bank Passbook showing Aadhaar-seeded account",
+      "Proof of address"
+    ],
+    "keywords": [
+      "clean cooking fuel",
+      "rural women",
+      "gas cylinder",
+      "ujjwala",
+      "lpg subsidy",
+      "free cylinder"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882931+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions",
+        "financial_assistance"
+      ]
+    }
+  },
+  {
+    "id": "pm-gkay-food-security",
+    "name": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana)",
+    "description": "National food security welfare scheme delivering free food grains to over 80 crore Antyodaya Anna Yojana (AAY) and Priority Householder (PHH) beneficiaries.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "vulnerable households",
+        "ration card holders",
+        "aay families",
+        "priority households",
+        "all eligible NFSA citizens"
+      ],
+      "domicile": "All States and UTs under One Nation One Ration Card (ONORC)"
+    },
+    "statutory_exclusions": [
+      "Households not designated as AAY or PHH under state NFSA ceiling quotas"
+    ],
+    "benefits": "Free foodgrains (rice, wheat, or coarse grains) distributed through Fair Price Shops (FPS) at zero cost to 81.35 crore beneficiaries for 5 years up to December 31, 2028.",
+    "financial_assistance": {
+      "phh_entitlement": "5 kg free foodgrain per person per month",
+      "aay_entitlement": "35 kg free foodgrain per family per month",
+      "foodgrain_price": "₹0.00 (100% Central Subsidy covered by Government of India)"
+    },
+    "applicationUrl": "https://nfsa.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Cabinet Decision dated 23/12/2022 & 29/11/2023 (Free foodgrains extension through 2028)",
+    "documents": [
+      "NFSA Ration Card",
+      "Aadhaar Card (seeded for e-PoS biometric authentication)"
+    ],
+    "keywords": [
+      "pmgkay",
+      "antyodaya",
+      "free ration",
+      "food security",
+      "wheat rice subsidy",
+      "ration card"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.882995+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "nsap-ignops",
+    "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "description": "Non-contributory monthly old age pension supporting BPL elderly citizens to ensure subsistence and basic sustenance.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 60,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "destitute elderly",
+        "senior citizens",
+        "bpl elderly"
+      ],
+      "domicile": "All States and Union Territories of India"
+    },
+    "statutory_exclusions": [
+      "Senior citizens not classified under BPL roster",
+      "Persons receiving regular government pension"
+    ],
+    "benefits": "Monthly central pension of ₹200 for senior citizens aged 60 to 79 years, enhanced to ₹500 per month on attaining 80 years of age, supplemented by additional State Government top-ups.",
+    "financial_assistance": {
+      "central_pension_age_60_to_79": "₹200 per month",
+      "central_pension_age_80_plus": "₹500 per month",
+      "state_top_up_mandate": "States are mandated to add at least equivalent top-up (e.g. UP adds ₹800 making it ₹1,000/mo; Delhi adds ₹2,000)"
+    },
+    "applicationUrl": "https://nsap.nic.in",
+    "is_official_source": true,
+    "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+    "documents": [
+      "Aadhaar Card",
+      "Proof of Age (Voter ID / Birth Certificate)",
+      "BPL Card / Verification by Gram Panchayat",
+      "Bank / Post Office Passbook"
+    ],
+    "keywords": [
+      "bpl pension",
+      "ignops",
+      "social security",
+      "elderly aid",
+      "senior citizen",
+      "old age pension"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883062+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "nsap-ignwps",
+    "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "description": "Social security monthly pension scheme providing livelihood support to widows living below the poverty line.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 40,
+      "maxAge": 79,
+      "maxIncome": null,
+      "occupations": [
+        "widow",
+        "bpl widow",
+        "destitute women"
+      ],
+      "domicile": "All States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Remarriage of the widow",
+      "Household not classified under BPL roster"
+    ],
+    "benefits": "Monthly central pension of ₹300 per month for widows aged 40 to 79 years, supplemented by State top-ups. On attaining age 80, beneficiary automatically transitions to IGNOAPS at higher rate.",
+    "financial_assistance": {
+      "central_pension_monthly": "₹300 per month",
+      "transition_at_80": "Automatically transitions to IGNOAPS with ₹500/month central assistance"
+    },
+    "applicationUrl": "https://nsap.nic.in",
+    "is_official_source": true,
+    "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+    "documents": [
+      "Aadhaar Card",
+      "Husband's Death Certificate (mandatory)",
+      "BPL Card / Certification",
+      "Bank Account Passbook"
+    ],
+    "keywords": [
+      "widow pension",
+      "ignwps",
+      "social security",
+      "single woman",
+      "destitute pension"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883142+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "nsap-igndps",
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "description": "Monthly disability pension assisting persons with severe and multiple disabilities living below the poverty line.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 79,
+      "maxIncome": null,
+      "occupations": [
+        "persons with severe disabilities",
+        "bpl divyangjan"
+      ],
+      "domicile": "All States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Disability level certified below 80%",
+      "Non-BPL households"
+    ],
+    "benefits": "Monthly central pension of ₹300 per month for persons with severe disabilities aged 18 to 79 years, supplemented by State top-ups. Transitions to IGNOAPS at ₹500/month upon reaching 80 years.",
+    "financial_assistance": {
+      "central_pension_monthly": "₹300 per month",
+      "statutory_disability_threshold": "80% and above (severe or multiple disabilities)"
+    },
+    "applicationUrl": "https://nsap.nic.in",
+    "is_official_source": true,
+    "statutory_source": "National Social Assistance Programme (NSAP) Guidelines (MoRD)",
+    "documents": [
+      "Aadhaar Card",
+      "Disability Certificate (minimum 80% disability from competent Medical Board / UDID Card)",
+      "BPL Verification",
+      "Bank Passbook"
+    ],
+    "keywords": [
+      "social security",
+      "igndps",
+      "divyangjan",
+      "disability pension",
+      "handicapped pension",
+      "udid"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883193+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "description": "Government-backed guaranteed pension scheme focused on unorganized sector workers to provide financial dignity and independence during old age.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "maxIncome": null,
+      "occupations": [
+        "unorganized sector workers",
+        "self-employed",
+        "informal laborers",
+        "all eligible citizens 18-40"
+      ],
+      "domicile": "All Indian citizens holding a savings bank account"
+    },
+    "statutory_exclusions": [
+      "Any citizen who is or has been an Income Tax payer under the Income-tax Act, 1961 (Effective 01/10/2022)",
+      "Individuals aged below 18 or above 40 years at entry"
+    ],
+    "benefits": "Guaranteed minimum monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 from age 60 until death, followed by same pension to spouse for lifetime, and return of accumulated pension wealth to nominee.",
+    "financial_assistance": {
+      "pension_tiers": "₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 per month",
+      "government_guarantee": "Sovereign guarantee under PFRDA: if investment returns are lower than required, Government funds the shortfall"
+    },
+    "applicationUrl": "https://www.npscra.nsdl.co.in",
+    "is_official_source": true,
+    "statutory_source": "PFRDA APY Guidelines & Gazette Notification dated 10/08/2022 (Income Tax Disqualification)",
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank Account / Post Office Savings Bank details",
+      "Active Mobile Number"
+    ],
+    "keywords": [
+      "pension",
+      "atal pension",
+      "unorganized worker",
+      "apy",
+      "social security",
+      "retirement",
+      "monthly income"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883245+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pmjjby",
+    "name": "PMJJBY (Pradhan Mantri Jeevan Jyoti Bima Yojana)",
+    "description": "Government-backed one-year renewable life insurance scheme offering affordable life coverage for death due to any cause.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 50,
+      "maxIncome": null,
+      "occupations": [
+        "all bank account holders aged 18 to 50"
+      ],
+      "domicile": "All citizens and residents of India"
+    },
+    "statutory_exclusions": [
+      "Individuals aged below 18 or above 50 at enrollment (cover terminates at age 55)"
+    ],
+    "benefits": "One-year renewable term life insurance providing ₹2,00,000 cover in case of death due to any cause.",
+    "financial_assistance": {
+      "sum_insured": 200000,
+      "annual_premium": 436,
+      "auto_debit_date": "Between 25th May and 31st May annually"
+    },
+    "applicationUrl": "https://www.jansuraksha.gov.in",
+    "is_official_source": true,
+    "statutory_source": "DFS PMJJBY Revised Guidelines (Effective 01/06/2022)",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Auto-debit mandate consent form"
+    ],
+    "keywords": [
+      "jansuraksha",
+      "cheap insurance",
+      "death benefit",
+      "life insurance",
+      "pmjjby",
+      "term insurance"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883296+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions",
+        "financial_assistance"
+      ]
+    }
+  },
+  {
+    "id": "pmsby",
+    "name": "PMSBY (Pradhan Mantri Suraksha Bima Yojana)",
+    "description": "Highly subsidized annual accidental death and disability insurance scheme for all savings account holders.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 70,
+      "maxIncome": null,
+      "occupations": [
+        "all bank account holders aged 18 to 70"
+      ],
+      "domicile": "All citizens and residents of India"
+    },
+    "statutory_exclusions": [
+      "Individuals aged below 18 or above 70 at enrollment (cover terminates at age 70)"
+    ],
+    "benefits": "One-year renewable personal accident insurance providing ₹2,00,000 for accidental death or permanent total disability, and ₹1,00,000 for permanent partial disability.",
+    "financial_assistance": {
+      "accidental_death_cover": 200000,
+      "permanent_total_disability_cover": 200000,
+      "permanent_partial_disability_cover": 100000,
+      "annual_premium": 20
+    },
+    "applicationUrl": "https://www.jansuraksha.gov.in",
+    "is_official_source": true,
+    "statutory_source": "DFS PMSBY Revised Guidelines (Effective 01/06/2022)",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Auto-debit mandate consent form"
+    ],
+    "keywords": [
+      "jansuraksha",
+      "accident insurance",
+      "disability cover",
+      "pmsby",
+      "personal accident"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883342+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions",
+        "financial_assistance"
+      ]
+    }
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+    "description": "Special micro-credit facility empowering urban street vendors to resume their livelihoods by offering affordable collateral-free working capital loans.",
+    "category": "housing",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "street vendor",
+        "hawker",
+        "thelewala",
+        "rehariwala",
+        "urban informal vendor"
+      ],
+      "domicile": "Urban areas, surrounding peri-urban and rural areas vending in urban limits"
+    },
+    "statutory_exclusions": [
+      "Non-vendors or vendors operating without ULB verification"
+    ],
+    "benefits": "Collateral-free working capital micro-loans disbursed in 3 tranches (1st tranche: ₹10,000; 2nd tranche: ₹20,000; 3rd tranche: ₹50,000) with 7% interest subsidy and up to ₹1,200 annual digital cashback.",
+    "financial_assistance": {
+      "first_tranche_loan": 10000,
+      "second_tranche_loan": 20000,
+      "third_tranche_loan": 50000,
+      "interest_subsidy_rate": "7.0% per annum credited quarterly via DBT",
+      "digital_cashback_incentive": "Up to ₹100 per month (₹1,200/year)"
+    },
+    "applicationUrl": "https://pmsvanidhi.mohua.gov.in",
+    "is_official_source": true,
+    "statutory_source": "MoHUA Scheme Guidelines for PM SVANidhi (Extended up to Dec 2024)",
+    "documents": [
+      "Aadhaar Card / Voter ID",
+      "Certificate of Vending (CoV) / Vending Identity Card / Letter of Recommendation (LoR)",
+      "Bank Account details"
+    ],
+    "keywords": [
+      "svanidhi",
+      "hawker",
+      "micro loan",
+      "small business",
+      "street vendor",
+      "working capital"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883400+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India Scheme",
+    "description": "Credit facilitation programme encouraging entrepreneurship among Women and Scheduled Caste (SC) & Scheduled Tribe (ST) communities for greenfield non-farm ventures.",
+    "category": "finance",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "sc entrepreneur",
+        "st entrepreneur",
+        "woman entrepreneur"
+      ],
+      "domicile": "All citizens of India belonging to SC, ST, or Women categories"
+    },
+    "statutory_exclusions": [
+      "Borrower must not be in default to any bank or financial institution",
+      "Non-greenfield expansion projects (must be first-time venture)"
+    ],
+    "benefits": "Composite bank loan (term loan + working capital) between ₹10 Lakh and ₹1 Crore to at least one SC/ST borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise.",
+    "financial_assistance": {
+      "loan_range_min": 1000000,
+      "loan_range_max": 10000000,
+      "margin_money_requirement": "Up to 15% (can be converged with eligible Central/State subsidies)",
+      "repayment_period": "7 years with a maximum moratorium period of 18 months"
+    },
+    "applicationUrl": "https://www.standupmitra.in",
+    "is_official_source": true,
+    "statutory_source": "DFS Stand-Up India Scheme Guidelines (Extended up to 2025)",
+    "documents": [
+      "Identity Proof (Aadhaar/PAN)",
+      "Caste Certificate (for SC/ST borrowers)",
+      "Project Report / Detailed Business Plan",
+      "Proof of Business Address",
+      "Pollution / Regulatory Approvals"
+    ],
+    "keywords": [
+      "sc st entrepreneur",
+      "commercial loan",
+      "women business loan",
+      "standup india",
+      "startup grant"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883448+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "kisan-credit-card",
+    "name": "Kisan Credit Card (KCC) Scheme",
+    "description": "Credit facility scheme designed to ensure farmers have timely and adequate access to institutional short-term credit for cultivation, post-harvest expenses, and farm asset maintenance at affordable interest rates.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "maxIncome": null,
+      "occupations": [
+        "owner cultivator",
+        "tenant farmer",
+        "oral lessee",
+        "sharecropper",
+        "self-help group farmer",
+        "dairy/fisheries farmer"
+      ],
+      "domicile": "All agricultural districts across India"
+    },
+    "statutory_exclusions": [
+      "Defaulters with non-performing loans in banking system"
+    ],
+    "benefits": "Adequate and timely short-term credit for crop cultivation, post-harvest expenses, farm asset maintenance, and allied activities at a concessional interest rate of 4% p.a. (with prompt repayment incentive).",
+    "financial_assistance": {
+      "standard_subvention_credit_limit": 300000,
+      "normal_interest_rate": "7.0% per annum (with 1.5% Interest Subvention to banks)",
+      "prompt_repayment_incentive": "3.0% per annum",
+      "effective_interest_rate": "4.0% per annum for prompt repaying farmers",
+      "collateral_free_limit": 160000
+    },
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/kcc",
+    "is_official_source": true,
+    "statutory_source": "RBI Master Circular on KCC & Modified Interest Subvention Scheme (MISS) Guidelines",
+    "documents": [
+      "Aadhaar Card / PAN Card",
+      "Land Record / Khasra-Khatauni / Lease agreement for sharecroppers",
+      "No-Dues Certificate / Self-declaration"
+    ],
+    "keywords": [
+      "kcc",
+      "kisan credit card",
+      "farm credit",
+      "agri loan",
+      "subsidized interest",
+      "farmer",
+      "crop loan"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883500+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-kmy",
+    "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+    "description": "Voluntary and contributory old-age pension scheme for Small and Marginal Farmers (SMF) to provide social security and dignity in their senior years.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "maxIncome": null,
+      "occupations": [
+        "small and marginal farmer",
+        "smf landholder up to 2 hectares"
+      ],
+      "domicile": "All States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Small and marginal farmers holding cultivable land exceeding 2 hectares",
+      "Farmers covered under any other social security scheme (NPS, ESIC, EPFO)",
+      "Income Tax payers and institutional landholders"
+    ],
+    "benefits": "Guaranteed minimum monthly pension of ₹3,000 to eligible small and marginal farmers upon attaining the age of 60 years. 50% contribution paid by farmer and 50% matched by Central Government.",
+    "financial_assistance": {
+      "guaranteed_monthly_pension": 3000,
+      "monthly_contribution_range": "₹55 to ₹200 depending on entry age (matched 1:1 by Central Govt)",
+      "pension_fund_manager": "Life Insurance Corporation of India (LIC)"
+    },
+    "applicationUrl": "https://maandhan.in",
+    "is_official_source": true,
+    "statutory_source": "PM-KMY Scheme Guidelines & Gazette Notification dated 10/09/2019",
+    "documents": [
+      "Aadhaar Card (mandatory)",
+      "Bank Passbook showing savings bank account / PM-KISAN bank account",
+      "Copy of Land Revenue Record (ROR) proving landholding <= 2 hectares"
+    ],
+    "keywords": [
+      "pension",
+      "maan dhan",
+      "kmy",
+      "social security",
+      "retirement",
+      "farmer pension",
+      "rural"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883581+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pmmvy",
+    "name": "PMMVY (Pradhan Mantri Matru Vandana Yojana)",
+    "description": "Direct benefit transfer maternity benefit compensating wage loss during child delivery and promoting nutritional well-being for pregnant and lactating mothers.",
+    "category": "women_and_child",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "pregnant woman",
+        "lactating mother",
+        "pw&lm"
+      ],
+      "domicile": "All pregnant women and lactating mothers across India"
+    },
+    "statutory_exclusions": [
+      "Women in regular employment with Central or State Government, PSUs, or statutory bodies receiving paid maternity leave"
+    ],
+    "benefits": "Maternity cash incentive of ₹5,000 in two installments for the first live child, and an enhanced grant of ₹6,000 in a single installment for the second child provided the second child is a girl.",
+    "financial_assistance": {
+      "first_child_grant": 5000,
+      "first_child_installment_1": "₹3,000 on ANC registration within 6 months of LMP",
+      "first_child_installment_2": "₹2,000 on child birth registration and completion of first cycle of immunization",
+      "second_child_girl_grant": "₹6,000 in a single installment upon birth and vaccination of girl child"
+    },
+    "applicationUrl": "https://pmmvy.wcd.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Mission Shakti - PMMVY Revised Guidelines (Effective 01/04/2022)",
+    "documents": [
+      "Aadhaar Card of pregnant woman and husband",
+      "Mother and Child Protection (MCP) Card",
+      "Bank Account Passbook of woman",
+      "Eligibility proof (SC/ST/BPL/PM-KISAN/e-Shram)"
+    ],
+    "keywords": [
+      "maternity benefit",
+      "lactating mother",
+      "nutrition",
+      "pmmvy",
+      "cash transfer",
+      "pregnant woman"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883643+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card Scheme",
+    "description": "National initiative to help farmers optimize agricultural productivity by assessing soil nutrient status and recommending customized chemical and organic fertilizer dosages.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "landholder",
+        "cultivator"
+      ],
+      "domicile": "All agricultural holdings across India"
+    },
+    "statutory_exclusions": [
+      "Non-agricultural lands"
+    ],
+    "benefits": "Comprehensive soil nutrient status report issued every 2 years containing analysis of 12 soil health parameters (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, OC) along with customized fertilizer dosage recommendations.",
+    "financial_assistance": {
+      "cost_to_farmer": "100% Free of Cost (Central and State Government funded)",
+      "sampling_cycle": "Every 2 years for all farm holdings"
+    },
+    "applicationUrl": "https://soilhealth.dac.gov.in",
+    "is_official_source": true,
+    "statutory_source": "Soil Health Card Scheme Guidelines (DAC&FW)",
+    "documents": [
+      "Landholding details (Khasra number)",
+      "Aadhaar Card / Mobile number"
+    ],
+    "keywords": [
+      "soil health",
+      "npk",
+      "farming",
+      "crop yield",
+      "soil test",
+      "fertilizer subsidy"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883758+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "e-nam",
+    "name": "e-NAM (National Agriculture Market)",
+    "description": "Pan-India electronic trading portal that networks physical APMC mandis to create a unified national digital marketplace for agricultural commodities.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "fpo member",
+        "agricultural trader",
+        "commission agent"
+      ],
+      "domicile": "All integrated APMC mandis across India"
+    },
+    "statutory_exclusions": [
+      "Traders operating without APMC unified license"
+    ],
+    "benefits": "Pan-India electronic trading portal networking regulated wholesale mandis to provide transparent price discovery, assaying facilities, electronic bidding, and direct online payment into farmer bank accounts.",
+    "financial_assistance": {
+      "registration_fee": "Free of cost for farmers",
+      "mandi_grant": "Up to ₹75 Lakh per mandi for infrastructure, assaying, and electronic weighing"
+    },
+    "applicationUrl": "https://www.enam.gov.in",
+    "is_official_source": true,
+    "statutory_source": "e-NAM Operational Guidelines & SFAC Directives",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Proof of landholding / Farmer registration in APMC",
+      "Mobile number"
+    ],
+    "keywords": [
+      "online bidding",
+      "agri market",
+      "mandi",
+      "enam",
+      "farmer price",
+      "apmc",
+      "crop trading"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883804+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+    "description": "Clean energy scheme enabling farmers to install solar water pumps and grid-connected renewable energy power plants on barren or cultivable agricultural lands.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "fpo",
+        "water user association",
+        "panchayat"
+      ],
+      "domicile": "Rural and agricultural areas across India"
+    },
+    "statutory_exclusions": [
+      "Entities without valid land ownership or lease agreement for solar installation"
+    ],
+    "benefits": "Central financial assistance for setting up grid-connected solar power plants (Component A), installing standalone solar agriculture pumps (Component B), and solarising existing grid-connected agricultural pumps (Component C).",
+    "financial_assistance": {
+      "component_b_standalone_pumps": "30% Central Financial Assistance (CFA), 30% State Subsidy, 40% Farmer Contribution/Bank Loan (50% CFA in NER/Himalayan states)",
+      "component_c_individual_solar_pumps": "30% CFA, 30% State Subsidy, 40% Farmer Contribution",
+      "component_a_solar_plants": "Feed-in-Tariff paid by DISCOM for selling surplus power to the grid"
+    },
+    "applicationUrl": "https://pmkusum.mnre.gov.in",
+    "is_official_source": true,
+    "statutory_source": "MNRE PM-KUSUM Scheme Guidelines (Extended up to March 2026)",
+    "documents": [
+      "Aadhaar Card",
+      "Land Revenue Records (Khasra/Khatauni)",
+      "Bank Account Passbook",
+      "Electricity connection details (for Component C)"
+    ],
+    "keywords": [
+      "solar farming",
+      "electricity subsidy",
+      "clean energy",
+      "irrigation",
+      "solar pump",
+      "kusum",
+      "farmer"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883848+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "pm-matsya-sampada",
+    "name": "PMMSY (Pradhan Mantri Matsya Sampada Yojana)",
+    "description": "Flagship scheme to bring about blue revolution through sustainable, responsible development of fisheries sector across inland, marine, and aquaculture domains.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "fishers",
+        "fish farmers",
+        "fish workers",
+        "fish vendors",
+        "fisheries cooperatives",
+        "fpos"
+      ],
+      "domicile": "Marine and inland fishing regions across all States and UTs"
+    },
+    "statutory_exclusions": [
+      "Defaulting commercial aquaculture entities without statutory environmental clearance"
+    ],
+    "benefits": "Highest-ever investment of ₹20,050 Crore to modernize aquaculture, brackish water fisheries, cold chain logistics, deep sea fishing vessels, and biofloc/RAS technology.",
+    "financial_assistance": {
+      "general_category_subsidy": "Up to 40% of unit project cost",
+      "sc_st_women_subsidy": "Up to 60% of unit project cost",
+      "livelihood_support_during_ban": "Financial assistance during fishing ban / lean period (₹3,000 matching contribution)"
+    },
+    "applicationUrl": "https://pmmsy.dof.gov.in",
+    "is_official_source": true,
+    "statutory_source": "PMMSY Operational Guidelines & Ministry Directives",
+    "documents": [
+      "Aadhaar Card",
+      "Fisher / Fish Farmer Identity Card",
+      "Land / Water Body Lease / Ownership Agreement",
+      "Detailed Project Report (DPR)",
+      "Bank Account Details"
+    ],
+    "keywords": [
+      "fisheries",
+      "aquaculture",
+      "boat subsidy",
+      "matsya sampada",
+      "blue revolution",
+      "fish farming"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883900+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "jal-jeevan-mission",
+    "name": "Jal Jeevan Mission (Har Ghar Jal)",
+    "description": "Centrally sponsored flagship initiative ensuring functional household tap water connections (FHTC) delivering potable water at 55 liters per capita per day to all rural households.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "all rural households",
+        "villagers",
+        "schools",
+        "anganwadi centres",
+        "public institutions"
+      ],
+      "domicile": "Rural habitations across all States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Urban municipal areas (covered under AMRUT 2.0)"
+    ],
+    "benefits": "Provision of Functional Household Tap Connection (FHTC) providing 55 liters per capita per day (lpcd) of safe and potable drinking water to every rural household.",
+    "financial_assistance": {
+      "individual_household_cost": "100% Free tap connection for rural households (Community-driven infrastructure)",
+      "water_service_standard": "55 lpcd of potable water on regular and long-term basis conforming to BIS 10500 standards"
+    },
+    "applicationUrl": "https://ejalshakti.gov.in",
+    "is_official_source": true,
+    "statutory_source": "JJM Operational Guidelines for Implementation (Har Ghar Jal)",
+    "documents": [
+      "Village residency identification / Village Water & Sanitation Committee (VWSC) register"
+    ],
+    "keywords": [
+      "har ghar jal",
+      "jal jeevan",
+      "rural water supply",
+      "piped water",
+      "drinking water",
+      "tap water"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.883947+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "statutory_exclusions"
+      ]
+    }
+  },
+  {
+    "id": "swachh-bharat-gramin",
+    "name": "Swachh Bharat Mission - Gramin (Phase II)",
+    "description": "Aims to achieve ODF Plus status across Indian villages through sustainable solid and liquid waste management and individual household latrine support.",
+    "category": "social_welfare",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "rural households without toilet",
+        "bpl households",
+        "identified apl families"
+      ],
+      "domicile": "Rural areas across all States and UTs of India"
+    },
+    "statutory_exclusions": [
+      "Households already having functional toilets or previously received IHHL incentive under SBM-G"
+    ],
+    "benefits": "Individual Household Latrine (IHHL) financial incentive of ₹12,000 for construction of a hygienic twin-pit pour flush toilet, plus community solid and liquid waste management (ODF Plus).",
+    "financial_assistance": {
+      "ihhl_incentive": 12000,
+      "central_state_sharing": "60:40 between Centre and States (90:10 for NER and Himalayan States; 100% for UTs)"
+    },
+    "applicationUrl": "https://sbm.gov.in/sbmphase2",
+    "is_official_source": true,
+    "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Passbook",
+      "Ration Card / BPL or APL Category proof",
+      "Photograph of constructed toilet with beneficiary"
+    ],
+    "keywords": [
+      "rural hygiene",
+      "ihhl",
+      "odf",
+      "toilet subsidy",
+      "swachh bharat",
+      "sanitation"
+    ],
+    "verification_meta": {
+      "phase": "Phase 2.8 Batch 1 Verified & Corrected",
+      "processed_at": "2026-11-27T14:39:08.884005+00:00",
+      "status": "factually_verified",
+      "corrections_applied": [
+        "income_restrictions",
+        "statutory_exclusions"
+      ]
+    }
+  }
+]

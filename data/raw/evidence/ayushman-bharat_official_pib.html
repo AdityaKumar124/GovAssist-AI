@@ -1,0 +1,1145 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2053742" /><meta property="og:description" content="ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਅੱਜ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਦੁਆਰਾ 1893 ਵਿੱਚ ਸਯੁੰਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਦਿੱਤੇ ਗਏ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਨੂੰ ਸਾਂਝਾ ਕੀਤਾ।
+
+ਸ਼੍ਰੀ ਮੋਦੀ ਨੇ ਕਿਹਾ ਕਿ ਵਿਵੇਕਾਨੰਦ ਨੇ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏ" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="gevv5tbrfszyu2yjsi6q-f-03760e353-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":122,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"2085970a","ak.r":32708,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":53205,"ak.gh":"49.44.179.134","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1795789373","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==6yLhm2T6AFjoG1A8cVlmjVhIfgvzQ5bZCgtOpme5IyrRkvfMQUL/XwDsO5FUxY5tJBJ2R1XS6kdAHPYZH6V61nZ7OJsBXkG2q/eh2gSmmxRPohsLM1cHcXmtVP+lzthYd24oUmQvCJmqpFfwCDxjR3m0lPSEJ9i4iZxbwUJ0lAZbSjcJT0rQgqZr4ti2LrUEfWpmW8b4C8nfC0yBleNlWFVJuAqm7Q9ntjrgMSyUg0DLMgzt4ujTK8DlzSPJ3m8fseSrTh2D0Vo5IcJGX9Q+nSBLN82dBsp9DvC8qvMYitP/v7/Isx0ZaS8b8M3j6zBBJ+TnHk0IlFdcbreqVu9UE3M4xf9m2x5snQuoHNJj3gXTeBsWsGEtFXowG1i0G6E/Bj4ozUOllW16gHo9kVvu0PhftFbr8K74As9x0zFcyTU=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2053742&amp;reg=48&amp;lang=2" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="rEDAUiuyP7YGZQsKbLUQxuDFDMdWL1wtunPE2zy7pCrjOrHUtJAXNvusDey5Lh8JHf+3PDJgfacuK2WdBb8ctPW+M2cW1j43rpJaC2NHxanSUcmxMIDmMhHvHPO99OLyPwX+Wn1DNbgivTIFecYQOyHuFBglPsgjpR3pEBt5UxAHzyZhzH/NNm+/qgulpgz1Rfnk3gdazSATbL8JAb2wPJPaOWaWEhrnMnTLG7Jhgc1js+OsiyA5vEMwV4j85jBRFl2Xv/T0HCtWyuBstf1yOLv7TnA=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2053742" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦਫਤਰ
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                     Posted On:
+                              11 SEP 2024 11:06AM by PIB Chandigarh
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਅੱਜ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਦੁਆਰਾ 1893 ਵਿੱਚ ਸਯੁੰਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਦਿੱਤੇ ਗਏ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਨੂੰ ਸਾਂਝਾ ਕੀਤਾ।</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਸ਼੍ਰੀ ਮੋਦੀ ਨੇ ਕਿਹਾ ਕਿ ਵਿਵੇਕਾਨੰਦ ਨੇ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ, ਜੋ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦਾ ਰਹੇਗਾ।</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;">&nbsp;</span></span></span></span><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਐਕਸ (</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">X</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">)</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&nbsp;&lsquo;</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਤੇ ਪੋਸਟ ਕੀਤਾ</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">:</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&ldquo;</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਇਸੇ ਦਿਨ 1893 ਵਿੱਚ, ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਆਪਣਾ ਪ੍ਰਤਿਸ਼ਠਿਤ ਭਾਸ਼ਣ ਦਿੱਤਾ ਸੀ। ਉਨ੍ਹਾਂ ਨੇ ਦੁਨੀਆ ਨੂੰ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਸ਼ਬਦ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦੇ ਰਹਿਣਗੇ ਅਤੇ ਸਾਨੂੰ ਇਕਜੁੱਟਤਾ ਅਤੇ ਸਦਭਾਵ ਦੀ ਸ਼ਕਤੀ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦੇ ਰਹਿਣਗੇ।</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&rdquo;</span></span></span></span></span></span></p>
+
+<blockquote class="twitter-tweet tw-align-center"><p lang="en" dir="ltr">On this day in 1893, Swami Vivekananda delivered his iconic address in Chicago. He introduced India’s ages old message of unity, peace and brotherhood to the world. His words continue to inspire generations, reminding us of the power of togetherness and harmony.…</p>&mdash; Narendra Modi (@narendramodi) <a href="https://twitter.com/narendramodi/status/1833724048984948925?ref_src=twsrc%5Etfw">September 11, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:center"><strong><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">***</span></span></span></span></span></span></strong></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><strong><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਐੱਮਜੇਪੀਐੱਸ/ਆਰਟੀ</span></span></span></span></span></span></strong></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2053742)</span>
+                <span id="lblViews">ਵਿਜ਼ੀਟਰ ਕਾਊਂਟਰ : 146</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053632' target="_blank">
+                            English </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053640' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053667' target="_blank">
+                            Marathi </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053657' target="_blank">
+                            हिन्दी </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053688' target="_blank">
+                            Manipuri </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2054029' target="_blank">
+                            Bengali-TR </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053671' target="_blank">
+                            Assamese </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053839' target="_blank">
+                            Bengali </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053637' target="_blank">
+                            Gujarati </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2169338' target="_blank">
+                            Odia </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053645' target="_blank">
+                            Tamil </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053727' target="_blank">
+                            Telugu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053716' target="_blank">
+                            Kannada </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2053651' target="_blank">
+                            Malayalam </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2053742"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2053742"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2053742"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2053742"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2053742"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦਫਤਰ
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                             Posted On:
+                                          11 SEP 2024 11:06AM by PIB Chandigarh
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਅੱਜ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਦੁਆਰਾ 1893 ਵਿੱਚ ਸਯੁੰਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਦਿੱਤੇ ਗਏ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਨੂੰ ਸਾਂਝਾ ਕੀਤਾ।</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਸ਼੍ਰੀ ਮੋਦੀ ਨੇ ਕਿਹਾ ਕਿ ਵਿਵੇਕਾਨੰਦ ਨੇ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ, ਜੋ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦਾ ਰਹੇਗਾ।</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;">&nbsp;</span></span></span></span><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਐਕਸ (</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">X</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">)</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&nbsp;&lsquo;</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਤੇ ਪੋਸਟ ਕੀਤਾ</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">:</span></span></span></span></span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&ldquo;</span></span><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਇਸੇ ਦਿਨ 1893 ਵਿੱਚ, ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਆਪਣਾ ਪ੍ਰਤਿਸ਼ਠਿਤ ਭਾਸ਼ਣ ਦਿੱਤਾ ਸੀ। ਉਨ੍ਹਾਂ ਨੇ ਦੁਨੀਆ ਨੂੰ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਸ਼ਬਦ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦੇ ਰਹਿਣਗੇ ਅਤੇ ਸਾਨੂੰ ਇਕਜੁੱਟਤਾ ਅਤੇ ਸਦਭਾਵ ਦੀ ਸ਼ਕਤੀ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦੇ ਰਹਿਣਗੇ।</span></span><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">&rdquo;</span></span></span></span></span></span></p>
+
+<blockquote class="twitter-tweet tw-align-center"><p lang="en" dir="ltr">On this day in 1893, Swami Vivekananda delivered his iconic address in Chicago. He introduced India’s ages old message of unity, peace and brotherhood to the world. His words continue to inspire generations, reminding us of the power of togetherness and harmony.…</p>&mdash; Narendra Modi (@narendramodi) <a href="https://twitter.com/narendramodi/status/1833724048984948925?ref_src=twsrc%5Etfw">September 11, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:center"><strong><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;"><span style="color:#333333">***</span></span></span></span></span></span></strong></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><strong><span style="font-size:16px"><span style="color:#222222"><span style="background-color:#ffffff"><span style="font-family:Calibri,&quot;sans-serif&quot;"><span style="font-family:Raavi,&quot;sans-serif&quot;"><span style="color:#333333">ਐੱਮਜੇਪੀਐੱਸ/ਆਰਟੀ</span></span></span></span></span></span></strong></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2053742)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&text=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&title=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&text=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2053742&title=ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਸ਼ਿਕਾਗੋ ਭਾਸ਼ਣ ਦੀ 132ਵੀਂ ਵਰ੍ਹੇਗੰਢ ‘ਤੇ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੂੰ ਯਾਦ ਕੀਤਾ" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਸ਼੍ਰੀ ਨਰੇਂਦਰ ਮੋਦੀ ਨੇ ਅੱਜ ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਦੁਆਰਾ 1893 ਵਿੱਚ ਸਯੁੰਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਦਿੱਤੇ ਗਏ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਨੂੰ ਸਾਂਝਾ ਕੀਤਾ।&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਸ਼੍ਰੀ ਮੋਦੀ ਨੇ ਕਿਹਾ ਕਿ ਵਿਵੇਕਾਨੰਦ ਨੇ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ, ਜੋ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦਾ ਰਹੇਗਾ।&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&amp;nbsp;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਐਕਸ (&lt;/span>&lt;/span>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>X&lt;/span>&lt;/span>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>)&lt;/span>&lt;/span>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>&amp;nbsp;&amp;lsquo;&lt;/span>&lt;/span>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਤੇ ਪੋਸਟ ਕੀਤਾ&lt;/span>&lt;/span>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>:&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>&amp;ldquo;&lt;/span>&lt;/span>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਇਸੇ ਦਿਨ 1893 ਵਿੱਚ, ਸੁਆਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ ਸ਼ਿਕਾਗੋ ਵਿੱਚ ਆਪਣਾ ਪ੍ਰਤਿਸ਼ਠਿਤ ਭਾਸ਼ਣ ਦਿੱਤਾ ਸੀ। ਉਨ੍ਹਾਂ ਨੇ ਦੁਨੀਆ ਨੂੰ ਭਾਰਤ ਦੇ ਸਦੀਆਂ ਪੁਰਾਣੇ ਏਕਤਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਭਾਈਚਾਰੇ ਦੇ ਸੰਦੇਸ਼ ਤੋਂ ਜਾਣੂ ਕਰਵਾਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਸ਼ਬਦ ਪੀੜ੍ਹੀਆਂ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਦੇ ਰਹਿਣਗੇ ਅਤੇ ਸਾਨੂੰ ਇਕਜੁੱਟਤਾ ਅਤੇ ਸਦਭਾਵ ਦੀ ਸ਼ਕਤੀ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦੇ ਰਹਿਣਗੇ।&lt;/span>&lt;/span>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>&amp;rdquo;&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p lang=&quot;en&quot; dir=&quot;ltr&quot;>On this day in 1893, Swami Vivekananda delivered his iconic address in Chicago. He introduced India’s ages old message of unity, peace and brotherhood to the world. His words continue to inspire generations, reminding us of the power of togetherness and harmony.…&lt;/p>&amp;mdash; Narendra Modi (@narendramodi) &lt;a href=&quot;https://twitter.com/narendramodi/status/1833724048984948925?ref_src=twsrc%5Etfw&quot;>September 11, 2024&lt;/a> 
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:center&quot;>&lt;strong>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,&amp;quot;serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>***&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/strong>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;strong>&lt;span style=&quot;font-size:16px&quot;>&lt;span style=&quot;color:#222222&quot;>&lt;span style=&quot;background-color:#ffffff&quot;>&lt;span style=&quot;font-family:Calibri,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;font-family:Raavi,&amp;quot;sans-serif&amp;quot;&quot;>&lt;span style=&quot;color:#333333&quot;>ਐੱਮਜੇਪੀਐੱਸ/ਆਰਟੀ&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/span>&lt;/strong>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="Y5qop7cIA0VLHzJGk8UyvSHZX_tISD77qyBZ7cAWuV4Bq4_QwmS6JHB_av8T_n6blNR_fgp68NMH-Meoc5VuZWaUL2CgYIsBcyjDZP7MWboe4pFv25qQ2w=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

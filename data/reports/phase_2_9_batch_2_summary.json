@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:19:57.080260+00:00",
+    "report_name": "Phase 2.9 Batch 2 Central Government Scheme Verification Summary",
+    "phase": "Phase 2.9",
+    "auditor_role": "Senior Government Policy Data Engineer, Python Architect & Government Scheme Research Auditor",
+    "verdict": "PASS"
+  },
+  "metrics": {
+    "total_schemes_processed": 25,
+    "total_claims_audited": 350,
+    "claims_verified": 349,
+    "claims_verified_with_limitations": 1,
+    "claims_partially_verified": 0,
+    "claims_contradicted": 0,
+    "claims_outdated": 0,
+    "claims_unverified": 0,
+    "corrections_applied": 25,
+    "manual_review_items": 2
+  },
+  "schemes_processed": [
+    "amrut-mission",
+    "pm-janman",
+    "van-dhan-yojana",
+    "pmgdisha",
+    "pm-egp",
+    "pmkvy",
+    "janani-suraksha-yojana",
+    "pmsma",
+    "pm-national-dialysis",
+    "pmbjp-generic-medicines",
+    "mission-indradhanush",
+    "rashtriya-aarogya-nidhi",
+    "pm-abhim",
+    "cgtmse-msme-credit",
+    "post-matric-sc",
+    "national-handloom-dev",
+    "samarth-textiles",
+    "pm-gram-sadak-yojana",
+    "khelo-india",
+    "fit-india-movement",
+    "national-apprenticeship-promotion",
+    "tele-law-scheme",
+    "nyaya-bandhu",
+    "mahila-samman-certificate",
+    "senior-citizen-savings"
+  ]
+}

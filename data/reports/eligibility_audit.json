@@ -1,0 +1,1839 @@
+{
+  "total_audited": 115,
+  "well_constrained_count": 102,
+  "generic_eligibility_count": 13,
+  "generic_schemes": [
+    {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "pm-abhim",
+      "name": "PM-ABHIM (PM Ayushman Bharat Health Infrastructure Mission)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "pmbjp-generic-medicines",
+      "name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "jal-jeevan-mission",
+      "name": "Jal Jeevan Mission (Har Ghar Jal)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "mahila-samman-certificate",
+      "name": "Mahila Samman Savings Certificate (MSSC)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "karnataka-shakti-scheme",
+      "name": "Karnataka Shakti Scheme",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "rajasthan-chiranjeevi",
+      "name": "Mukhyamantri Ayushman Arogya Yojana (MAAY - Rajasthan)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "wb-swasthya-sathi",
+      "name": "Swasthya Sathi Scheme (West Bengal)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "delhi-free-bus",
+      "name": "Delhi Free Bus Travel Scheme for Women",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "pm-ebus-sewa",
+      "name": "PM-eBus Sewa Scheme",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "fit-india-movement",
+      "name": "Fit India Movement",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "himachal-himcare",
+      "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "reason": "No demographic constraints specified"
+    },
+    {
+      "id": "bihar-har-ghar-nal",
+      "name": "Har Ghar Nal Ka Jal (Saat Nischay - Bihar)",
+      "reason": "No demographic constraints specified"
+    }
+  ],
+  "records": [
+    {
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 200000,
+      "occupations": [
+        "cultivator",
+        "farmer",
+        "agriculture"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "ayushman-bharat",
+      "name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-awas-yojana",
+      "name": "PMAY (Pradhan Mantri Awas Yojana)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 600000,
+      "occupations": [],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-mudra-yojana",
+      "name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "min_age": 18,
+      "max_age": 65,
+      "max_income": 1000000,
+      "occupations": [
+        "entrepreneur",
+        "self-employed",
+        "small business",
+        "shopkeeper",
+        "artisan",
+        "business"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "nrega",
+      "name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [
+        "rural worker",
+        "laborer",
+        "unemployed",
+        "daily wager",
+        "rural"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-scholarship",
+      "name": "PM Scholarship Scheme",
+      "min_age": 18,
+      "max_age": 30,
+      "max_income": 600000,
+      "occupations": [
+        "student"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "jan-dhan",
+      "name": "PMJDY (Pradhan Mantri Jan Dhan Yojana)",
+      "min_age": 10,
+      "max_age": null,
+      "max_income": 200000,
+      "occupations": [],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "karnataka-rythu-bandhu",
+      "name": "Karnataka Rythu Bandhu Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "maharashtra-agri-loan",
+      "name": "Maharashtra Agriculture Loan Waiver Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 200000,
+      "occupations": [
+        "farmer"
+      ],
+      "gender": null,
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": null,
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-fby",
+      "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "sharecropper",
+        "tenant farmer",
+        "farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "kisan-credit-card",
+      "name": "Kisan Credit Card (KCC) Scheme",
+      "min_age": 18,
+      "max_age": 75,
+      "max_income": null,
+      "occupations": [
+        "poultry farmer",
+        "dairy farmer",
+        "farmer",
+        "fisherman"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-kmy",
+      "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+      "min_age": 18,
+      "max_age": 40,
+      "max_income": null,
+      "occupations": [
+        "small farmer",
+        "farmer",
+        "marginal farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "soil-health-card",
+      "name": "Soil Health Card Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer",
+        "agriculturist"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "e-nam",
+      "name": "e-NAM (National Agriculture Market)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer",
+        "commission agent",
+        "fpo",
+        "trader"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-kusum",
+      "name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "fpo",
+        "farmer",
+        "cooperative",
+        "panchayat"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pkvy",
+      "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer",
+        "organic farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-matsya-sampada",
+      "name": "PMMSY (Pradhan Mantri Matsya Sampada Yojana)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "fish farmers",
+        "fish workers",
+        "cooperative member",
+        "fishers"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "rashtriya-gokul-mission",
+      "name": "Rashtriya Gokul Mission (RGM)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "dairy farmer",
+        "livestock rearer",
+        "ai technician"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "sub-mission-agri-mechanization",
+      "name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer",
+        "rural entrepreneur",
+        "chc operator"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pmksy-per-drop-more-crop",
+      "name": "PMKSY (Per Drop More Crop - Micro Irrigation)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "cultivator",
+        "farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-abhim",
+      "name": "PM-ABHIM (PM Ayushman Bharat Health Infrastructure Mission)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "janani-suraksha-yojana",
+      "name": "Janani Suraksha Yojana (JSY)",
+      "min_age": 19,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pmsma",
+      "name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-national-dialysis",
+      "name": "Pradhan Mantri National Dialysis Programme (PMNDP)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pmbjp-generic-medicines",
+      "name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "mission-indradhanush",
+      "name": "Intensified Mission Indradhanush (IMI)",
+      "min_age": 0,
+      "max_age": 2,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "rashtriya-aarogya-nidhi",
+      "name": "Rashtriya Aarogya Nidhi (RAN)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 100000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pmay-gramin",
+      "name": "PMAY-G (Pradhan Mantri Awas Yojana - Gramin)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [
+        "artisan",
+        "rural worker",
+        "farmer",
+        "laborer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-svanidhi",
+      "name": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 300000,
+      "occupations": [
+        "artisan",
+        "hawker",
+        "thelewala",
+        "street vendor"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "jal-jeevan-mission",
+      "name": "Jal Jeevan Mission (Har Ghar Jal)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "swachh-bharat-gramin",
+      "name": "Swachh Bharat Mission - Gramin (Phase II)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-gram-sadak-yojana",
+      "name": "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "rural citizen"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "stand-up-india",
+      "name": "Stand-Up India Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "entrepreneur",
+        "women entrepreneur",
+        "sc/st"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "atal-pension-yojana",
+      "name": "Atal Pension Yojana (APY)",
+      "min_age": 18,
+      "max_age": 40,
+      "max_income": null,
+      "occupations": [
+        "driver",
+        "laborer",
+        "unorganized worker",
+        "daily wager",
+        "maid",
+        "self employed"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pmjjby",
+      "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "min_age": 18,
+      "max_age": 50,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pmsby",
+      "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "min_age": 18,
+      "max_age": 70,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "sukanya-samriddhi",
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "min_age": 0,
+      "max_age": 10,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "mahila-samman-certificate",
+      "name": "Mahila Samman Savings Certificate (MSSC)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "senior-citizen-savings",
+      "name": "Senior Citizens Savings Scheme (SCSS)",
+      "min_age": 60,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "retiree",
+        "senior citizen"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pmkvy",
+      "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+      "min_age": 15,
+      "max_age": 45,
+      "max_income": null,
+      "occupations": [
+        "job seeker",
+        "student",
+        "unemployed",
+        "school dropout"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-egp",
+      "name": "PMEGP (Prime Minister's Employment Generation Programme)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "artisan",
+        "entrepreneur",
+        "self-employed",
+        "unemployed"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "e-shram",
+      "name": "e-Shram Portal (National Database of Unorganized Workers)",
+      "min_age": 16,
+      "max_age": 59,
+      "max_income": null,
+      "occupations": [
+        "construction worker",
+        "gig worker",
+        "unorganized worker",
+        "domestic help",
+        "migrant worker"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-vishwakarma",
+      "name": "PM Vishwakarma Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "potter",
+        "barber",
+        "cobbler",
+        "mason",
+        "tailor",
+        "carpenter",
+        "sculptor",
+        "weaver",
+        "blacksmith"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "national-apprenticeship-promotion",
+      "name": "NAPS (National Apprenticeship Promotion Scheme)",
+      "min_age": 14,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "iti pass",
+        "student",
+        "graduate",
+        "diploma holder"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "cgtmse-msme-credit",
+      "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "msme entrepreneur",
+        "manufacturer",
+        "service provider"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "post-matric-sc",
+      "name": "Post-Matric Scholarship for SC Students",
+      "min_age": 15,
+      "max_age": 35,
+      "max_income": 250000,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "post-matric-st",
+      "name": "Post-Matric Scholarship for ST Students",
+      "min_age": 15,
+      "max_age": 35,
+      "max_income": 250000,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "nmms-scholarship",
+      "name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+      "min_age": 12,
+      "max_age": 16,
+      "max_income": 350000,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-poshan",
+      "name": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+      "min_age": 5,
+      "max_age": 14,
+      "max_income": null,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-vidyalaxmi",
+      "name": "PM Vidyalaxmi Scheme",
+      "min_age": 17,
+      "max_age": 30,
+      "max_income": 800000,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "national-overseas-scholarship",
+      "name": "National Overseas Scholarship (NOS) for SC Candidates",
+      "min_age": 18,
+      "max_age": 35,
+      "max_income": 800000,
+      "occupations": [
+        "student",
+        "researcher"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-ujjwala-yojana",
+      "name": "PMUY (Pradhan Mantri Ujjwala Yojana 2.0)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-surya-ghar",
+      "name": "PM Surya Ghar: Muft Bijli Yojana",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "nsap-ignops",
+      "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+      "min_age": 60,
+      "max_age": null,
+      "max_income": 100000,
+      "occupations": [
+        "senior citizen"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "nsap-ignwps",
+      "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+      "min_age": 40,
+      "max_age": 79,
+      "max_income": 100000,
+      "occupations": [
+        "widow"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "nsap-igndps",
+      "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+      "min_age": 18,
+      "max_age": 79,
+      "max_income": 100000,
+      "occupations": [
+        "person with disability"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pmmvy",
+      "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "min_age": 19,
+      "max_age": null,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "beti-bachao-beti-padhao",
+      "name": "Beti Bachao Beti Padhao (BBBP)",
+      "min_age": 0,
+      "max_age": 18,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-gkay-food-security",
+      "name": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [
+        "unskilled laborer",
+        "bpl"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "karnataka-gruha-lakshmi",
+      "name": "Karnataka Gruha Lakshmi Scheme",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "woman",
+        "housewife"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "karnataka-yuva-nidhi",
+      "name": "Karnataka Yuva Nidhi Scheme",
+      "min_age": 21,
+      "max_age": 30,
+      "max_income": null,
+      "occupations": [
+        "job seeker",
+        "diploma holder",
+        "unemployed graduate"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "karnataka-shakti-scheme",
+      "name": "Karnataka Shakti Scheme",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "karnataka-anna-bhagya",
+      "name": "Karnataka Anna Bhagya Scheme",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 120000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "maharashtra-ladki-bahin",
+      "name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+      "min_age": 21,
+      "max_age": 65,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "maharashtra-mpjay",
+      "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "tamil-nadu-magalir-urimai",
+      "name": "Kalaignar Magalir Urimai Thogai Thittam (Tamil Nadu)",
+      "min_age": 21,
+      "max_age": null,
+      "max_income": 250000,
+      "occupations": [
+        "woman head of family"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "tamil-nadu-pudhumai-penn",
+      "name": "Pudhumai Penn Scheme (Moovalur Ramamirtham Ammaiyar Scheme)",
+      "min_age": 17,
+      "max_age": 25,
+      "max_income": null,
+      "occupations": [
+        "student"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "up-kanya-sumangala",
+      "name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "min_age": 0,
+      "max_age": 22,
+      "max_income": 300000,
+      "occupations": [
+        "student",
+        "girl child"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "up-kisan-durghatna",
+      "name": "Mukhyamantri Krishak Durghatna Kalyan Yojana (Uttar Pradesh)",
+      "min_age": 18,
+      "max_age": 70,
+      "max_income": null,
+      "occupations": [
+        "agricultural laborer",
+        "farmer",
+        "bataidar"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "up-shadi-anudan",
+      "name": "Vivah Hetu Anudan Yojana (Uttar Pradesh)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 56460,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "rajasthan-chiranjeevi",
+      "name": "Mukhyamantri Ayushman Arogya Yojana (MAAY - Rajasthan)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "rajasthan-palanhar",
+      "name": "Palanhar Yojana (Rajasthan)",
+      "min_age": 0,
+      "max_age": 18,
+      "max_income": 120000,
+      "occupations": [
+        "child guardian",
+        "orphan"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "mp-ladli-behna",
+      "name": "Mukhyamantri Ladli Behna Yojana (Madhya Pradesh)",
+      "min_age": 21,
+      "max_age": 60,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "mp-sambal-yojana",
+      "name": "Mukhyamantri Jan Kalyan Sambal Yojana 2.0 (Madhya Pradesh)",
+      "min_age": 18,
+      "max_age": 60,
+      "max_income": null,
+      "occupations": [
+        "daily wager",
+        "laborer",
+        "unorganized worker"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "wb-kanyashree",
+      "name": "Kanyashree Prakalpa (West Bengal)",
+      "min_age": 13,
+      "max_age": 19,
+      "max_income": 120000,
+      "occupations": [
+        "student"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "wb-lakshmir-bhandar",
+      "name": "Lakshmir Bhandar Scheme (West Bengal)",
+      "min_age": 25,
+      "max_age": 60,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "wb-swasthya-sathi",
+      "name": "Swasthya Sathi Scheme (West Bengal)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "telangana-rythu-bandhu",
+      "name": "Rythu Bandhu (Agriculture Investment Support Scheme - Telangana)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "pattadar",
+        "farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "telangana-aasara-pension",
+      "name": "Aasara Pension Scheme (Telangana)",
+      "min_age": 57,
+      "max_age": null,
+      "max_income": 150000,
+      "occupations": [
+        "widow",
+        "weaver",
+        "beedi worker",
+        "senior citizen"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "ap-rythu-bharosa",
+      "name": "YSR Rythu Bharosa - PM KISAN (Andhra Pradesh)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 250000,
+      "occupations": [
+        "farmer",
+        "tenant farmer",
+        "rofr cultivator"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "ap-aarogyasri",
+      "name": "Dr. YSR Aarogyasri Health Scheme (Andhra Pradesh)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 500000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "delhi-free-bus",
+      "name": "Delhi Free Bus Travel Scheme for Women",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "delhi-solar-policy",
+      "name": "Delhi Solar Policy 2024 (Zero Power Bill Scheme)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "bihar-kanya-utthan",
+      "name": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "min_age": 0,
+      "max_age": 25,
+      "max_income": null,
+      "occupations": [
+        "student",
+        "girl child"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "bihar-student-credit-card",
+      "name": "Bihar Student Credit Card Scheme (MNSSBY)",
+      "min_age": 17,
+      "max_age": 25,
+      "max_income": null,
+      "occupations": [
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "odisha-kalia-scheme",
+      "name": "KALIA (Krushak Assistance for Livelihood and Income Augmentation - Odisha)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "small farmer",
+        "landless laborer",
+        "marginal farmer"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "odisha-bsky",
+      "name": "Biju Swasthya Kalyan Yojana (BSKY - Odisha)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": 300000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "punjab-ashirwad-scheme",
+      "name": "Punjab Ashirwad Scheme (Shagun Scheme)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 32790,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)",
+        "Very low annual income cap (Rs. 32790); likely historically unrevised poverty line figure"
+      ]
+    },
+    {
+      "id": "haryana-bhavantar-bharpayee",
+      "name": "Bhavantar Bharpayee Yojana (Haryana)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "horticulturist",
+        "farmer",
+        "vegetable grower"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "kerala-life-mission",
+      "name": "LIFE Mission (Livelihood Inclusion and Financial Empowerment - Kerala)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 100000,
+      "occupations": [
+        "landless laborer",
+        "homeless"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "assam-orunodoi",
+      "name": "Orunodoi 2.0 Scheme (Assam)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 200000,
+      "occupations": [
+        "woman head of family"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "chhattisgarh-mahtari-vandan",
+      "name": "Mahtari Vandan Yojana (Chhattisgarh)",
+      "min_age": 21,
+      "max_age": 60,
+      "max_income": 250000,
+      "occupations": [],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "jharkhand-abua-awas",
+      "name": "Abua Awas Yojana (Jharkhand)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 120000,
+      "occupations": [
+        "rural worker",
+        "kutcha house dweller"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "smart-cities-mission",
+      "name": "Smart Cities Mission",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "urban resident"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "amrut-mission",
+      "name": "AMRUT 2.0 (Atal Mission for Rejuvenation and Urban Transformation)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "urban resident"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-ebus-sewa",
+      "name": "PM-eBus Sewa Scheme",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "pm-janman",
+      "name": "PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "tribal",
+        "pvtg member"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pm-devine",
+      "name": "PM-DevINE (Prime Minister's Development Initiative for North East Region)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "northeast resident"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "van-dhan-yojana",
+      "name": "Pradhan Mantri Van Dhan Yojana (PMVDY)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "forest gatherer",
+        "tribal artisan",
+        "mfp collector"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "tele-law-scheme",
+      "name": "Tele-Law Scheme (Reaching the Unreached)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "nyaya-bandhu",
+      "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": 100000,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "samarth-textiles",
+      "name": "SAMARTH (Scheme for Capacity Building in Textile Sector)",
+      "min_age": 18,
+      "max_age": 45,
+      "max_income": null,
+      "occupations": [
+        "unemployed",
+        "textile worker",
+        "garment artisan"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "national-handloom-dev",
+      "name": "National Handloom Development Programme (NHDP)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "handloom weaver",
+        "weaver shg",
+        "artisan"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "khelo-india",
+      "name": "Khelo India National Programme for Development of Sports",
+      "min_age": 8,
+      "max_age": 21,
+      "max_income": null,
+      "occupations": [
+        "athlete",
+        "sports person",
+        "student"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "fit-india-movement",
+      "name": "Fit India Movement",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "bhashini-digital-india",
+      "name": "Digital India Bhashini (Language Translation Mission)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "developer",
+        "citizen",
+        "researcher"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "pmgdisha",
+      "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "min_age": 14,
+      "max_age": 60,
+      "max_income": null,
+      "occupations": [
+        "digitally illiterate rural citizen"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "inspire-fellowship",
+      "name": "INSPIRE Programme (Innovation in Science Pursuit for Inspired Research)",
+      "min_age": 17,
+      "max_age": 32,
+      "max_income": null,
+      "occupations": [
+        "science student",
+        "research scholar"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "wise-kiran-dst",
+      "name": "WISE-KIRAN (Women in Science and Engineering)",
+      "min_age": 27,
+      "max_age": 57,
+      "max_income": null,
+      "occupations": [
+        "woman scientist",
+        "researcher"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "gujarat-vahli-dikri",
+      "name": "Vahli Dikri Yojana (Gujarat)",
+      "min_age": 0,
+      "max_age": 18,
+      "max_income": 200000,
+      "occupations": [
+        "girl child"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "gujarat-kisan-sahay",
+      "name": "Mukhyamantri Kisan Sahay Yojana (Gujarat)",
+      "min_age": 18,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [
+        "farmer",
+        "pattedar"
+      ],
+      "gender": "any",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "himachal-himcare",
+      "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    },
+    {
+      "id": "uttarakhand-gaura-devi",
+      "name": "Nanda Gaura Yojana (Uttarakhand)",
+      "min_age": 0,
+      "max_age": 20,
+      "max_income": 72000,
+      "occupations": [
+        "student",
+        "girl child"
+      ],
+      "gender": "female",
+      "is_generic": false,
+      "observations": [
+        "Well-specified criteria"
+      ]
+    },
+    {
+      "id": "bihar-har-ghar-nal",
+      "name": "Har Ghar Nal Ka Jal (Saat Nischay - Bihar)",
+      "min_age": 0,
+      "max_age": null,
+      "max_income": null,
+      "occupations": [],
+      "gender": "any",
+      "is_generic": true,
+      "observations": [
+        "Completely unconstrained eligibility (minAge 0, no income cap, no occupation filter)",
+        "Occupations list is empty (scheme relies on general citizenship or unconstrained target group)"
+      ]
+    }
+  ]
+}

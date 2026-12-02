@@ -1,0 +1,303 @@
+{
+  "timestamp": "2026-11-27T18:09:19.749330",
+  "summary": {
+    "total_schemes": 115,
+    "central_schemes_count": 73,
+    "state_schemes_count": 42,
+    "completeness_score_percent": 100.0
+  },
+  "central_schemes": [
+    "pm-kisan",
+    "ayushman-bharat",
+    "pm-awas-yojana",
+    "pm-mudra-yojana",
+    "nrega",
+    "pm-scholarship",
+    "jan-dhan",
+    "pm-fby",
+    "kisan-credit-card",
+    "pm-kmy",
+    "soil-health-card",
+    "e-nam",
+    "pm-kusum",
+    "pkvy",
+    "pm-matsya-sampada",
+    "rashtriya-gokul-mission",
+    "sub-mission-agri-mechanization",
+    "pmksy-per-drop-more-crop",
+    "pm-abhim",
+    "janani-suraksha-yojana",
+    "pmsma",
+    "pm-national-dialysis",
+    "pmbjp-generic-medicines",
+    "mission-indradhanush",
+    "rashtriya-aarogya-nidhi",
+    "pmay-gramin",
+    "pm-svanidhi",
+    "jal-jeevan-mission",
+    "swachh-bharat-gramin",
+    "pm-gram-sadak-yojana",
+    "stand-up-india",
+    "atal-pension-yojana",
+    "pmjjby",
+    "pmsby",
+    "sukanya-samriddhi",
+    "mahila-samman-certificate",
+    "senior-citizen-savings",
+    "pmkvy",
+    "pm-egp",
+    "e-shram",
+    "pm-vishwakarma",
+    "national-apprenticeship-promotion",
+    "cgtmse-msme-credit",
+    "post-matric-sc",
+    "post-matric-st",
+    "nmms-scholarship",
+    "pm-poshan",
+    "pm-vidyalaxmi",
+    "national-overseas-scholarship",
+    "pm-ujjwala-yojana",
+    "pm-surya-ghar",
+    "nsap-ignops",
+    "nsap-ignwps",
+    "nsap-igndps",
+    "pmmvy",
+    "beti-bachao-beti-padhao",
+    "pm-gkay-food-security",
+    "smart-cities-mission",
+    "amrut-mission",
+    "pm-ebus-sewa",
+    "pm-janman",
+    "pm-devine",
+    "van-dhan-yojana",
+    "tele-law-scheme",
+    "nyaya-bandhu",
+    "samarth-textiles",
+    "national-handloom-dev",
+    "khelo-india",
+    "fit-india-movement",
+    "bhashini-digital-india",
+    "pmgdisha",
+    "inspire-fellowship",
+    "wise-kiran-dst"
+  ],
+  "state_schemes": [
+    "karnataka-rythu-bandhu",
+    "maharashtra-agri-loan",
+    "tamil-nadu-health-insurance",
+    "karnataka-gruha-lakshmi",
+    "karnataka-yuva-nidhi",
+    "karnataka-shakti-scheme",
+    "karnataka-anna-bhagya",
+    "maharashtra-ladki-bahin",
+    "maharashtra-mpjay",
+    "tamil-nadu-magalir-urimai",
+    "tamil-nadu-pudhumai-penn",
+    "up-kanya-sumangala",
+    "up-kisan-durghatna",
+    "up-shadi-anudan",
+    "rajasthan-chiranjeevi",
+    "rajasthan-palanhar",
+    "mp-ladli-behna",
+    "mp-sambal-yojana",
+    "wb-kanyashree",
+    "wb-lakshmir-bhandar",
+    "wb-swasthya-sathi",
+    "telangana-rythu-bandhu",
+    "telangana-aasara-pension",
+    "ap-rythu-bharosa",
+    "ap-aarogyasri",
+    "delhi-free-bus",
+    "delhi-solar-policy",
+    "bihar-kanya-utthan",
+    "bihar-student-credit-card",
+    "odisha-kalia-scheme",
+    "odisha-bsky",
+    "punjab-ashirwad-scheme",
+    "haryana-bhavantar-bharpayee",
+    "kerala-life-mission",
+    "assam-orunodoi",
+    "chhattisgarh-mahtari-vandan",
+    "jharkhand-abua-awas",
+    "gujarat-vahli-dikri",
+    "gujarat-kisan-sahay",
+    "himachal-himcare",
+    "uttarakhand-gaura-devi",
+    "bihar-har-ghar-nal"
+  ],
+  "state_distribution": {
+    "karnataka": 5,
+    "maharashtra": 3,
+    "tamil nadu": 3,
+    "uttar pradesh": 3,
+    "rajasthan": 2,
+    "madhya pradesh": 2,
+    "west bengal": 3,
+    "telangana": 2,
+    "andhra pradesh": 2,
+    "delhi": 2,
+    "bihar": 3,
+    "odisha": 2,
+    "punjab": 1,
+    "haryana": 1,
+    "kerala": 1,
+    "assam": 1,
+    "chhattisgarh": 1,
+    "jharkhand": 1,
+    "gujarat": 2,
+    "himachal pradesh": 1,
+    "uttarakhand": 1
+  },
+  "category_distribution": {
+    "agriculture": 20,
+    "health": 15,
+    "housing": 6,
+    "finance": 10,
+    "employment": 4,
+    "education": 13,
+    "social_welfare": 27,
+    "skills_and_training": 7,
+    "women_and_child": 13
+  },
+  "deficiencies": {
+    "missing_descriptions_count": 0,
+    "missing_descriptions": [],
+    "missing_eligibility_count": 0,
+    "missing_eligibility": [],
+    "missing_benefits_count": 0,
+    "missing_benefits": [],
+    "missing_application_urls_count": 0,
+    "missing_application_urls": [],
+    "non_official_gov_urls_count": 11,
+    "non_official_gov_urls": [
+      {
+        "id": "tamil-nadu-health-insurance",
+        "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+        "url": "https://www.cmchistn.com"
+      },
+      {
+        "id": "pm-kmy",
+        "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+        "url": "https://maandhan.in"
+      },
+      {
+        "id": "stand-up-india",
+        "name": "Stand-Up India Scheme",
+        "url": "https://www.standupmitra.in"
+      },
+      {
+        "id": "atal-pension-yojana",
+        "name": "Atal Pension Yojana (APY)",
+        "url": "https://www.npscra.nsdl.co.in/scheme-details.php"
+      },
+      {
+        "id": "pmkvy",
+        "name": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana)",
+        "url": "https://www.pmkvyofficial.org"
+      },
+      {
+        "id": "cgtmse-msme-credit",
+        "name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+        "url": "https://www.cgtmse.in"
+      },
+      {
+        "id": "pm-vidyalaxmi",
+        "name": "PM Vidyalaxmi Scheme",
+        "url": "https://www.vidyalakshmi.co.in"
+      },
+      {
+        "id": "tele-law-scheme",
+        "name": "Tele-Law Scheme (Reaching the Unreached)",
+        "url": "https://www.tele-law.in"
+      },
+      {
+        "id": "nyaya-bandhu",
+        "name": "Nyaya Bandhu (Pro Bono Legal Services)",
+        "url": "https://probono-doj.in"
+      },
+      {
+        "id": "pmgdisha",
+        "name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+        "url": "https://www.pmgdisha.in"
+      },
+      {
+        "id": "himachal-himcare",
+        "name": "HIMCARE Health Scheme (Himachal Pradesh)",
+        "url": "https://www.hpsbys.in"
+      }
+    ],
+    "missing_documents_count": 0,
+    "missing_documents": [],
+    "missing_keywords_count": 0,
+    "missing_keywords": [
+      "bihar",
+      "har ghar nal ka jal",
+      "saat nischay",
+      "piped water bihar",
+      "tap connection"
+    ],
+    "duplicate_records_count": 10,
+    "duplicate_records": [
+      {
+        "index": 26,
+        "id": "mission-indradhanush",
+        "reason": "Duplicate URL with scheme 'Janani Suraksha Yojana (JSY)'",
+        "url": "https://nhm.gov.in"
+      },
+      {
+        "index": 36,
+        "id": "pmsby",
+        "reason": "Duplicate URL with scheme 'Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)'",
+        "url": "https://www.jansuraksha.gov.in"
+      },
+      {
+        "index": 38,
+        "id": "mahila-samman-certificate",
+        "reason": "Duplicate URL with scheme 'Sukanya Samriddhi Yojana (SSY)'",
+        "url": "https://www.indiapost.gov.in"
+      },
+      {
+        "index": 39,
+        "id": "senior-citizen-savings",
+        "reason": "Duplicate URL with scheme 'Sukanya Samriddhi Yojana (SSY)'",
+        "url": "https://www.indiapost.gov.in"
+      },
+      {
+        "index": 46,
+        "id": "post-matric-sc",
+        "reason": "Duplicate URL with scheme 'PM Scholarship Scheme'",
+        "url": "https://scholarships.gov.in"
+      },
+      {
+        "index": 47,
+        "id": "post-matric-st",
+        "reason": "Duplicate URL with scheme 'PM Scholarship Scheme'",
+        "url": "https://scholarships.gov.in"
+      },
+      {
+        "index": 48,
+        "id": "nmms-scholarship",
+        "reason": "Duplicate URL with scheme 'PM Scholarship Scheme'",
+        "url": "https://scholarships.gov.in"
+      },
+      {
+        "index": 55,
+        "id": "nsap-ignwps",
+        "reason": "Duplicate URL with scheme 'Indira Gandhi National Old Age Pension Scheme (IGNOAPS)'",
+        "url": "https://nsap.nic.in"
+      },
+      {
+        "index": 56,
+        "id": "nsap-igndps",
+        "reason": "Duplicate URL with scheme 'Indira Gandhi National Old Age Pension Scheme (IGNOAPS)'",
+        "url": "https://nsap.nic.in"
+      },
+      {
+        "index": 61,
+        "id": "karnataka-yuva-nidhi",
+        "reason": "Duplicate URL with scheme 'Karnataka Gruha Lakshmi Scheme'",
+        "url": "https://sevasindhu.karnataka.gov.in"
+      }
+    ]
+  }
+}

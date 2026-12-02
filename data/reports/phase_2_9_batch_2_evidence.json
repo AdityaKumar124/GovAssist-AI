@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:19:57.080260+00:00",
+    "total_evidence_records": 25
+  },
+  "evidence_matrix": [
+    {
+      "scheme_id": "amrut-mission",
+      "scheme_name": "AMRUT 2.0 (Atal Mission for Rejuvenation and Urban Transformation)",
+      "implementing_ministry": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "official_portal_url": "https://amrut.gov.in",
+      "statutory_guidelines_reference": "MoHUA AMRUT 2.0 Operational Guidelines & Cabinet Approval (October 2021)",
+      "funding_classification": "Centrally Sponsored Scheme (CSS)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pm-janman",
+      "scheme_name": "PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)",
+      "implementing_ministry": "Ministry of Tribal Affairs (MoTA), Government of India (with 9 Line Ministries)",
+      "official_portal_url": "https://tribal.nic.in",
+      "statutory_guidelines_reference": "Cabinet Decision dated 29 November 2023 & MoTA Operational Guidelines",
+      "funding_classification": "Centrally Sponsored Scheme (CSS)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "van-dhan-yojana",
+      "scheme_name": "Pradhan Mantri Van Dhan Yojana (PMVDY)",
+      "implementing_ministry": "Ministry of Tribal Affairs (MoTA) through TRIFED",
+      "official_portal_url": "https://trifed.tribal.gov.in",
+      "statutory_guidelines_reference": "Mechanism for Marketing of Minor Forest Produce (MFP) Through Minimum Support Price (MSP) Guidelines",
+      "funding_classification": "Central Sector Scheme (100% Central Funding)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pmgdisha",
+      "scheme_name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "implementing_ministry": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "official_portal_url": "https://www.pmgdisha.in",
+      "statutory_guidelines_reference": "MeitY PMGDISHA Implementation Guidelines & Cabinet Sanction",
+      "funding_classification": "Central Sector Scheme",
+      "currentness_classification": "VERIFIED_WITH_LIMITATIONS",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pm-egp",
+      "scheme_name": "PMEGP (Prime Minister's Employment Generation Programme)",
+      "implementing_ministry": "Ministry of Micro, Small and Medium Enterprises (MoMSME), Government of India",
+      "official_portal_url": "https://www.kviconline.gov.in/pmegp",
+      "statutory_guidelines_reference": "MoMSME PMEGP Scheme Guidelines (Revised May 2022)",
+      "funding_classification": "Central Sector Scheme",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pmkvy",
+      "scheme_name": "PMKVY 4.0 (Pradhan Mantri Kaushal Vikas Yojana)",
+      "implementing_ministry": "Ministry of Skill Development and Entrepreneurship (MSDE), Government of India",
+      "official_portal_url": "https://www.pmkvyofficial.org",
+      "statutory_guidelines_reference": "MSDE PMKVY 4.0 Scheme Guidelines & Executive Framework",
+      "funding_classification": "Centrally Sponsored / Central Sector Hybrid",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "janani-suraksha-yojana",
+      "scheme_name": "Janani Suraksha Yojana (JSY)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://nhm.gov.in",
+      "statutory_guidelines_reference": "National Health Mission (NHM) JSY Guidelines & Administrative Directives",
+      "funding_classification": "Centrally Sponsored Scheme (100% Central Assistance)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pmsma",
+      "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://pmsma.mohfw.gov.in",
+      "statutory_guidelines_reference": "MoHFW Operational Guidelines for PMSMA",
+      "funding_classification": "Central Sector Campaign under NHM",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pm-national-dialysis",
+      "scheme_name": "Pradhan Mantri National Dialysis Programme (PMNDP)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://pmndp.mohfw.gov.in",
+      "statutory_guidelines_reference": "NHM Guidelines for Pradhan Mantri National Dialysis Programme (2016, revised 2022)",
+      "funding_classification": "Centrally Sponsored Scheme under NHM",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pmbjp-generic-medicines",
+      "scheme_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP)",
+      "implementing_ministry": "Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, Government of India",
+      "official_portal_url": "https://janaushadhi.gov.in",
+      "statutory_guidelines_reference": "PMBI PMBJP Operational Guidelines (Revised 2023)",
+      "funding_classification": "Central Sector Scheme administered by PMBI",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "mission-indradhanush",
+      "scheme_name": "Intensified Mission Indradhanush (IMI 5.0)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://nhm.gov.in",
+      "statutory_guidelines_reference": "Universal Immunization Programme (UIP) & IMI 5.0 Operational Guidelines",
+      "funding_classification": "Centrally Sponsored Scheme (UIP under NHM)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "rashtriya-aarogya-nidhi",
+      "scheme_name": "Rashtriya Aarogya Nidhi (RAN)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://main.mohfw.gov.in",
+      "statutory_guidelines_reference": "MoHFW Guidelines for Rashtriya Aarogya Nidhi (Revised 2022)",
+      "funding_classification": "Central Sector Scheme (100% Central Funding)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pm-abhim",
+      "scheme_name": "PM-ABHIM (PM Ayushman Bharat Health Infrastructure Mission)",
+      "implementing_ministry": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "official_portal_url": "https://abhim.mohfw.gov.in",
+      "statutory_guidelines_reference": "Cabinet Decision dated 25 October 2021 & MoHFW PM-ABHIM Operational Guidelines",
+      "funding_classification": "Centrally Sponsored Scheme & Central Sector Components",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "cgtmse-msme-credit",
+      "scheme_name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "implementing_ministry": "Ministry of Micro, Small and Medium Enterprises (MoMSME) and SIDBI",
+      "official_portal_url": "https://www.cgtmse.in",
+      "statutory_guidelines_reference": "CGTMSE Operational Guidelines (Enhanced 2023 Rules)",
+      "funding_classification": "Joint Trust of MoMSME & SIDBI",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "post-matric-sc",
+      "scheme_name": "Post-Matric Scholarship for SC Students",
+      "implementing_ministry": "Ministry of Social Justice and Empowerment (MoSJE), Government of India",
+      "official_portal_url": "https://scholarships.gov.in",
+      "statutory_guidelines_reference": "MoSJE Operational Guidelines for Centrally Sponsored Post-Matric Scholarship for SC Students",
+      "funding_classification": "Centrally Sponsored Scheme (60:40 fund sharing, 90:10 for NER)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "national-handloom-dev",
+      "scheme_name": "National Handloom Development Programme (NHDP)",
+      "implementing_ministry": "Ministry of Textiles, Office of the Development Commissioner for Handlooms, Government of India",
+      "official_portal_url": "https://handlooms.nic.in",
+      "statutory_guidelines_reference": "Ministry of Textiles Guidelines for National Handloom Development Programme",
+      "funding_classification": "Central Sector Scheme",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "samarth-textiles",
+      "scheme_name": "SAMARTH (Scheme for Capacity Building in Textile Sector)",
+      "implementing_ministry": "Ministry of Textiles, Government of India",
+      "official_portal_url": "https://samarth-textiles.gov.in",
+      "statutory_guidelines_reference": "Ministry of Textiles Operational Guidelines for SAMARTH",
+      "funding_classification": "Central Sector Scheme",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "pm-gram-sadak-yojana",
+      "scheme_name": "Pradhan Mantri Gram Sadak Yojana (PMGSY - Phase III)",
+      "implementing_ministry": "Ministry of Rural Development (MoRD), Government of India",
+      "official_portal_url": "https://omms.nic.in",
+      "statutory_guidelines_reference": "MoRD PMGSY-III Guidelines & Cabinet Approval",
+      "funding_classification": "Centrally Sponsored Scheme (CSS)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "khelo-india",
+      "scheme_name": "Khelo India National Programme for Development of Sports",
+      "implementing_ministry": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
+      "official_portal_url": "https://kheloindia.gov.in",
+      "statutory_guidelines_reference": "MYAS Khelo India Scheme Operational Guidelines (2021-22 to 2025-26)",
+      "funding_classification": "Central Sector Scheme (100% Central Funding)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "fit-india-movement",
+      "scheme_name": "Fit India Movement",
+      "implementing_ministry": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
+      "official_portal_url": "https://fitindia.gov.in",
+      "statutory_guidelines_reference": "Fit India Mission Guidelines & Framework, MYAS (Launched 2019)",
+      "funding_classification": "Central Sector Campaign administered by Sports Authority of India",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "national-apprenticeship-promotion",
+      "scheme_name": "NAPS (National Apprenticeship Promotion Scheme - NAPS-2)",
+      "implementing_ministry": "Ministry of Skill Development and Entrepreneurship (MSDE), Government of India",
+      "official_portal_url": "https://www.apprenticeshipindia.gov.in",
+      "statutory_guidelines_reference": "MSDE Guidelines for National Apprenticeship Promotion Scheme-2 (NAPS-2)",
+      "funding_classification": "Central Sector Scheme (100% Central Funding)",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "tele-law-scheme",
+      "scheme_name": "Tele-Law Scheme (Reaching the Unreached)",
+      "implementing_ministry": "Department of Justice, Ministry of Law and Justice, Government of India",
+      "official_portal_url": "https://www.tele-law.in",
+      "statutory_guidelines_reference": "Department of Justice Tele-Law Scheme Guidelines & Citizen Charter",
+      "funding_classification": "Central Sector Scheme administered by Department of Justice & CSC",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "nyaya-bandhu",
+      "scheme_name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "implementing_ministry": "Department of Justice, Ministry of Law and Justice, Government of India",
+      "official_portal_url": "https://probono-doj.in",
+      "statutory_guidelines_reference": "Department of Justice Framework for Pro Bono Legal Services (Nyaya Bandhu)",
+      "funding_classification": "Central Sector Initiative of Department of Justice",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "mahila-samman-certificate",
+      "scheme_name": "Mahila Samman Savings Certificate (MSSC)",
+      "implementing_ministry": "Department of Economic Affairs, Ministry of Finance, Government of India",
+      "official_portal_url": "https://www.indiapost.gov.in",
+      "statutory_guidelines_reference": "Ministry of Finance Gazette Notification G.S.R. 237(E) dated 31 March 2023",
+      "funding_classification": "National Small Savings Scheme guaranteed by Central Government",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    },
+    {
+      "scheme_id": "senior-citizen-savings",
+      "scheme_name": "Senior Citizens Savings Scheme (SCSS)",
+      "implementing_ministry": "Department of Economic Affairs, Ministry of Finance, Government of India",
+      "official_portal_url": "https://www.indiapost.gov.in",
+      "statutory_guidelines_reference": "Senior Citizens' Savings Scheme Rules (G.S.R. 840(E) & Budget 2023 Amendment)",
+      "funding_classification": "National Small Savings Scheme administered by Ministry of Finance",
+      "currentness_classification": "CURRENT",
+      "evidence_authenticity": "PRIMARY_OFFICIAL_GOVERNMENT_DOMAIN"
+    }
+  ]
+}

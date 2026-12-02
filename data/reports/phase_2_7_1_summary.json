@@ -1,0 +1,38 @@
+{
+  "summary_metadata": {
+    "timestamp": "2026-11-27T14:29:02.873448+00:00",
+    "phase": "Phase 2.7.1 Pilot Scheme Fact Revalidation & Policy Correction",
+    "role": "Senior Government Policy Data Auditor & Python Backend Engineer",
+    "pilot_schemes": [
+      "pm-kisan",
+      "pm-mudra-yojana",
+      "ayushman-bharat",
+      "sukanya-samriddhi",
+      "up-kanya-sumangala"
+    ],
+    "corrected_dataset_file": "data/processed/schemes_pilot_corrected.json",
+    "baseline_preservation": "Original 115-scheme dataset and schemes.json 100% unmodified."
+  },
+  "metrics": {
+    "pilot_schemes_audited": 5,
+    "claims_audited_in_depth": 17,
+    "claims_corrected": 7,
+    "claims_verified": 9,
+    "claims_contradicted_and_resolved": 3,
+    "claims_outdated_and_updated": 1,
+    "claims_omitted_and_restructured": 3,
+    "confidence_high_count": 17
+  },
+  "key_policy_resolutions": {
+    "pm_kisan": "Removed spurious ₹2 Lakh income ceiling. Documented land title requirement and 7 statutory exclusion classes.",
+    "pm_mudra_yojana": "Removed spurious ₹10 Lakh personal income ceiling. Updated loan ceiling to ₹20 Lakh (Tarun Plus). Documented previous repayment condition and CGFMU guarantee.",
+    "ayushman_bharat": "Removed spurious ₹2.5 Lakh income ceiling. Documented rural D1-D7 deprivation, urban 11 worker categories, and universal 70+ senior citizen ₹5 Lakh coverage.",
+    "sukanya_samriddhi": "Revalidated 8.2% sovereign rate, age 0-10, deposit limits (₹250 - ₹1.5L), 15-year deposit tenure, and twin exception.",
+    "kanya_sumangala": "Revalidated all 6 developmental stages totaling ₹25,000 (effective 01/04/2024), ₹3.00 Lakh UP income ceiling, and stage-specific proofs."
+  },
+  "scale_readiness_recommendation": {
+    "status": "READY_FOR_STAGE_GATED_ROLLOUT",
+    "verdict": "PASS",
+    "rationale": "The pilot methodology successfully identified and corrected critical policy contradictions, out-of-date ceilings, and missing statutory exclusions. The data model is robust and ready to be scaled in stages across the remaining 110 schemes."
+  }
+}

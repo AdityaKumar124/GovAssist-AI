@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-29T14:19:57.080260+00:00",
+    "total_schemes_corrected": 25
+  },
+  "corrections": [
+    {
+      "correction_id": "CORR-B2-amrut-mission",
+      "scheme_id": "amrut-mission",
+      "scheme_name": "AMRUT 2.0 (Atal Mission for Rejuvenation and Urban Transformation)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+      "evidence_reference": "MoHUA AMRUT 2.0 Operational Guidelines & Cabinet Approval (October 2021)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pm-janman",
+      "scheme_id": "pm-janman",
+      "scheme_name": "PM-JANMAN (Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Tribal Affairs (MoTA), Government of India (with 9 Line Ministries)",
+      "evidence_reference": "Cabinet Decision dated 29 November 2023 & MoTA Operational Guidelines",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-van-dhan-yojana",
+      "scheme_id": "van-dhan-yojana",
+      "scheme_name": "Pradhan Mantri Van Dhan Yojana (PMVDY)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Tribal Affairs (MoTA) through TRIFED",
+      "evidence_reference": "Mechanism for Marketing of Minor Forest Produce (MFP) Through Minimum Support Price (MSP) Guidelines",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pmgdisha",
+      "scheme_id": "pmgdisha",
+      "scheme_name": "PMGDISHA (Pradhan Mantri Gramin Digital Saksharta Abhiyan)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "evidence_reference": "MeitY PMGDISHA Implementation Guidelines & Cabinet Sanction",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pm-egp",
+      "scheme_id": "pm-egp",
+      "scheme_name": "PMEGP (Prime Minister's Employment Generation Programme)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Micro, Small and Medium Enterprises (MoMSME), Government of India",
+      "evidence_reference": "MoMSME PMEGP Scheme Guidelines (Revised May 2022)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pmkvy",
+      "scheme_id": "pmkvy",
+      "scheme_name": "PMKVY 4.0 (Pradhan Mantri Kaushal Vikas Yojana)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Skill Development and Entrepreneurship (MSDE), Government of India",
+      "evidence_reference": "MSDE PMKVY 4.0 Scheme Guidelines & Executive Framework",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-janani-suraksha-yojana",
+      "scheme_id": "janani-suraksha-yojana",
+      "scheme_name": "Janani Suraksha Yojana (JSY)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "National Health Mission (NHM) JSY Guidelines & Administrative Directives",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pmsma",
+      "scheme_id": "pmsma",
+      "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "MoHFW Operational Guidelines for PMSMA",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pm-national-dialysis",
+      "scheme_id": "pm-national-dialysis",
+      "scheme_name": "Pradhan Mantri National Dialysis Programme (PMNDP)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "NHM Guidelines for Pradhan Mantri National Dialysis Programme (2016, revised 2022)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pmbjp-generic-medicines",
+      "scheme_id": "pmbjp-generic-medicines",
+      "scheme_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, Government of India",
+      "evidence_reference": "PMBI PMBJP Operational Guidelines (Revised 2023)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-mission-indradhanush",
+      "scheme_id": "mission-indradhanush",
+      "scheme_name": "Intensified Mission Indradhanush (IMI 5.0)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "Universal Immunization Programme (UIP) & IMI 5.0 Operational Guidelines",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-rashtriya-aarogya-nidhi",
+      "scheme_id": "rashtriya-aarogya-nidhi",
+      "scheme_name": "Rashtriya Aarogya Nidhi (RAN)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "MoHFW Guidelines for Rashtriya Aarogya Nidhi (Revised 2022)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pm-abhim",
+      "scheme_id": "pm-abhim",
+      "scheme_name": "PM-ABHIM (PM Ayushman Bharat Health Infrastructure Mission)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Health and Family Welfare (MoHFW), Government of India",
+      "evidence_reference": "Cabinet Decision dated 25 October 2021 & MoHFW PM-ABHIM Operational Guidelines",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-cgtmse-msme-credit",
+      "scheme_id": "cgtmse-msme-credit",
+      "scheme_name": "CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Micro, Small and Medium Enterprises (MoMSME) and SIDBI",
+      "evidence_reference": "CGTMSE Operational Guidelines (Enhanced 2023 Rules)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-post-matric-sc",
+      "scheme_id": "post-matric-sc",
+      "scheme_name": "Post-Matric Scholarship for SC Students",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Social Justice and Empowerment (MoSJE), Government of India",
+      "evidence_reference": "MoSJE Operational Guidelines for Centrally Sponsored Post-Matric Scholarship for SC Students",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-national-handloom-dev",
+      "scheme_id": "national-handloom-dev",
+      "scheme_name": "National Handloom Development Programme (NHDP)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Textiles, Office of the Development Commissioner for Handlooms, Government of India",
+      "evidence_reference": "Ministry of Textiles Guidelines for National Handloom Development Programme",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-samarth-textiles",
+      "scheme_id": "samarth-textiles",
+      "scheme_name": "SAMARTH (Scheme for Capacity Building in Textile Sector)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Textiles, Government of India",
+      "evidence_reference": "Ministry of Textiles Operational Guidelines for SAMARTH",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-pm-gram-sadak-yojana",
+      "scheme_id": "pm-gram-sadak-yojana",
+      "scheme_name": "Pradhan Mantri Gram Sadak Yojana (PMGSY - Phase III)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Rural Development (MoRD), Government of India",
+      "evidence_reference": "MoRD PMGSY-III Guidelines & Cabinet Approval",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-khelo-india",
+      "scheme_id": "khelo-india",
+      "scheme_name": "Khelo India National Programme for Development of Sports",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
+      "evidence_reference": "MYAS Khelo India Scheme Operational Guidelines (2021-22 to 2025-26)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-fit-india-movement",
+      "scheme_id": "fit-india-movement",
+      "scheme_name": "Fit India Movement",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
+      "evidence_reference": "Fit India Mission Guidelines & Framework, MYAS (Launched 2019)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-national-apprenticeship-promotion",
+      "scheme_id": "national-apprenticeship-promotion",
+      "scheme_name": "NAPS (National Apprenticeship Promotion Scheme - NAPS-2)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Ministry of Skill Development and Entrepreneurship (MSDE), Government of India",
+      "evidence_reference": "MSDE Guidelines for National Apprenticeship Promotion Scheme-2 (NAPS-2)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-tele-law-scheme",
+      "scheme_id": "tele-law-scheme",
+      "scheme_name": "Tele-Law Scheme (Reaching the Unreached)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Department of Justice, Ministry of Law and Justice, Government of India",
+      "evidence_reference": "Department of Justice Tele-Law Scheme Guidelines & Citizen Charter",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-nyaya-bandhu",
+      "scheme_id": "nyaya-bandhu",
+      "scheme_name": "Nyaya Bandhu (Pro Bono Legal Services)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Department of Justice, Ministry of Law and Justice, Government of India",
+      "evidence_reference": "Department of Justice Framework for Pro Bono Legal Services (Nyaya Bandhu)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-mahila-samman-certificate",
+      "scheme_id": "mahila-samman-certificate",
+      "scheme_name": "Mahila Samman Savings Certificate (MSSC)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Department of Economic Affairs, Ministry of Finance, Government of India",
+      "evidence_reference": "Ministry of Finance Gazette Notification G.S.R. 237(E) dated 31 March 2023",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    },
+    {
+      "correction_id": "CORR-B2-senior-citizen-savings",
+      "scheme_id": "senior-citizen-savings",
+      "scheme_name": "Senior Citizens Savings Scheme (SCSS)",
+      "fields_corrected": [
+        "statutory_exclusions",
+        "financial_assistance",
+        "implementing_ministry",
+        "required_documents",
+        "validity_period"
+      ],
+      "reason": "Standardized record lacked detailed statutory exclusions, structured financial parameters, or precise ministry guidelines",
+      "statutory_authority": "Department of Economic Affairs, Ministry of Finance, Government of India",
+      "evidence_reference": "Senior Citizens' Savings Scheme Rules (G.S.R. 840(E) & Budget 2023 Amendment)",
+      "verification_status": "VERIFIED_AND_APPLIED"
+    }
+  ]
+}

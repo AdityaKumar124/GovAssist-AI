@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-27T14:23:03.339733+00:00",
+    "total_items_requiring_review": 8,
+    "pilot_schemes": [
+      "pm-kisan",
+      "pm-mudra-yojana",
+      "ayushman-bharat",
+      "sukanya-samriddhi",
+      "up-kanya-sumangala"
+    ]
+  },
+  "review_categories": {
+    "contradicted_claims": 3,
+    "outdated_claims": 2,
+    "omitted_statutory_exclusions": 3
+  },
+  "manual_review_items": [
+    {
+      "scheme_id": "pm-kisan",
+      "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "claim_type": "income_limit",
+      "dataset_value": 200000,
+      "source_value": null,
+      "verification_status": "contradicted",
+      "reason": "Contradiction: Dataset asserts maxIncome=200000 (₹2,00,000), but official PM-KISAN Operational Guidelines have NO ₹2 Lakh income ceiling. Eligibility is determined by landholding and structural exclusion categories (e.g., income taxpayers, institutional holders), not an arbitrary ₹2 Lakh cap.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985392",
+      "evidence_file": "data/raw/evidence/pm-kisan_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "pm-kisan",
+      "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "claim_type": "exclusions",
+      "dataset_value": [],
+      "source_value": [
+        "Institutional landholders",
+        "Farmer families holding constitutional posts",
+        "Former and present Ministers, MP, MLA, MLC, Mayors, District Panchayat Chairpersons",
+        "Serving or retired officers and employees of Central/State Government Ministries, PSEs, and autonomous bodies (excluding Multi-Tasking Staff / Class IV / Group D)",
+        "All superannuated/retired pensioners drawing monthly pension of ₹10,000 or more (excluding Group D)",
+        "All persons who paid Income Tax in the last assessment year",
+        "Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects"
+      ],
+      "verification_status": "unverified",
+      "reason": "Dataset omits structured statutory exclusion criteria (e.g., Income Tax payers, government employees, pensioners >₹10k for PM-KISAN; corporate entities for PMMY). Source guidelines mandate strict statutory exclusions.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985392",
+      "evidence_file": "data/raw/evidence/pm-kisan_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "scheme_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "claim_type": "income_limit",
+      "dataset_value": 1000000,
+      "source_value": null,
+      "verification_status": "contradicted",
+      "reason": "Contradiction: Dataset asserts maxIncome=1000000 (₹10,00,000), but official PMMY guidelines enforce NO personal income ceiling on micro-entrepreneurs. Credit appraisal evaluates business cashflow.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "evidence_file": "data/raw/evidence/pm-mudra-yojana_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "scheme_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "claim_type": "exclusions",
+      "dataset_value": [],
+      "source_value": [
+        "Corporate entities",
+        "Large agricultural farm activities (direct farming excluded; allied activities eligible)"
+      ],
+      "verification_status": "unverified",
+      "reason": "Dataset omits structured statutory exclusion criteria (e.g., Income Tax payers, government employees, pensioners >₹10k for PM-KISAN; corporate entities for PMMY). Source guidelines mandate strict statutory exclusions.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "evidence_file": "data/raw/evidence/pm-mudra-yojana_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "scheme_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "claim_type": "benefits",
+      "dataset_value": "Collateral-free loans: Shishu (up to Rs. 50,000), Kishore (Rs. 50,001-5 lakh), Tarun (Rs. 5-10 lakh).",
+      "source_value": "Collateral-free institutional credit across 4 categories: Shishu (up to ₹50,000), Kishore (₹50,001 to ₹5 Lakh), Tarun (₹5 Lakh to ₹10 Lakh), and Tarun Plus (₹10 Lakh to ₹20 Lakh).",
+      "verification_status": "outdated",
+      "reason": "Outdated Claim in Dataset: Dataset cites loans up to ₹10 Lakh. In Union Budget 2024-25, the Government enhanced the loan ceiling to ₹20 Lakh under the new 'Tarun Plus' category.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "evidence_file": "data/raw/evidence/pm-mudra-yojana_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "scheme_name": "PMMY (Pradhan Mantri MUDRA Yojana)",
+      "claim_type": "financial_assistance",
+      "dataset_value": "Collateral-free loans: Shishu (up to Rs. 50,000), Kishore (Rs. 50,001-5 lakh), Tarun (Rs. 5-10 lakh).",
+      "source_value": "Loans up to ₹20,00,000 (enhanced from previous ₹10,00,000 limit in Budget 2024)",
+      "verification_status": "outdated",
+      "reason": "Outdated Claim in Dataset: Dataset cites loans up to ₹10 Lakh. In Union Budget 2024-25, the Government enhanced the loan ceiling to ₹20 Lakh under the new 'Tarun Plus' category.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "evidence_file": "data/raw/evidence/pm-mudra-yojana_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "ayushman-bharat",
+      "scheme_name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "claim_type": "income_limit",
+      "dataset_value": 250000,
+      "source_value": null,
+      "verification_status": "contradicted",
+      "reason": "Contradiction: Dataset asserts maxIncome=250000 (₹2,50,000), but official PM-JAY guidelines do NOT use a ₹2.5 Lakh income ceiling. Entitlement is determined by SECC 2011 deprivation indicators and universal coverage for senior citizens aged 70+.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2053742",
+      "evidence_file": "data/raw/evidence/ayushman-bharat_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    },
+    {
+      "scheme_id": "ayushman-bharat",
+      "scheme_name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "claim_type": "exclusions",
+      "dataset_value": [],
+      "source_value": [
+        "Families owning motorized vehicles (3/4 wheelers)",
+        "Government employees and their families covered under other public health schemes (CGHS/ECHS/ESIC)"
+      ],
+      "verification_status": "unverified",
+      "reason": "Dataset omits structured statutory exclusion criteria (e.g., Income Tax payers, government employees, pensioners >₹10k for PM-KISAN; corporate entities for PMMY). Source guidelines mandate strict statutory exclusions.",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2053742",
+      "evidence_file": "data/raw/evidence/ayushman-bharat_official_pib.html",
+      "action_required": "Correct dataset field or add statutory qualification"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "summary_metadata": {
+    "timestamp": "2026-11-27T13:55:28.364767+00:00",
+    "phase": "Phase 2.6 — Live Source Verification and Evidence Collection",
+    "role": "Senior Python Backend Engineer & Data Verification Specialist",
+    "dataset_file": "data/processed/schemes_standardized.json",
+    "structural_quality_score": "89.14/100 (Structural integrity only; not factual verification)"
+  },
+  "metrics": {
+    "total_schemes_checked": 115,
+    "reachable_urls": 74,
+    "unreachable_urls": 41,
+    "redirected_urls": 26,
+    "failed_requests": 41,
+    "evidence_files_collected": 74,
+    "manual_review_needed_count": 41
+  },
+  "schemes_requiring_manual_review": [
+    {
+      "scheme_id": "ayushman-bharat",
+      "url": "https://pmjay.gov.in/",
+      "verification_status": "timeout",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed timeout (Timeout after 10s: ConnectTimeout)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "beti-bachao-beti-padhao",
+      "url": "https://wcd.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "bihar-har-ghar-nal",
+      "url": "https://state.bihar.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifi)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "bihar-kanya-utthan",
+      "url": "https://state.bihar.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifi)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "bihar-student-credit-card",
+      "url": "https://state.bihar.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='state.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifi)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "chhattisgarh-mahtari-vandan",
+      "url": "https://cgstate.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy re)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "e-nam",
+      "url": "https://www.enam.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.enam.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificat)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "fit-india-movement",
+      "url": "https://yas.nic.in/",
+      "verification_status": "timeout",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed timeout (Timeout after 10s: ConnectTimeout)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "himachal-himcare",
+      "url": "https://himachal.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": 404,
+      "error": "Skipped download: live verification confirmed unreachable (None)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "khelo-india",
+      "url": "https://yas.nic.in/",
+      "verification_status": "timeout",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed timeout (Timeout after 10s: ConnectTimeout)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "kisan-credit-card",
+      "url": "https://agricoop.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "maharashtra-agri-loan",
+      "url": "https://mahadbtmahait.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='mahadbtmahait.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certi)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "maharashtra-mpjay",
+      "url": "https://arogya.maharashtra.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='arogya.maharashtra.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='arogya.maharashtra.gov.in', )",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "mahila-samman-certificate",
+      "url": "https://dea.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "mp-ladli-behna",
+      "url": "https://mp.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='mp.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegot)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "mp-sambal-yojana",
+      "url": "https://mp.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='mp.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegot)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "national-handloom-dev",
+      "url": "https://texmin.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='texmin.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='texmin.nic.in', port=443): Failed to res)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "url": "https://rural.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "url": "https://rural.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "url": "https://rural.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pkvy",
+      "url": "https://agricoop.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-gram-sadak-yojana",
+      "url": "https://rural.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-janman",
+      "url": "https://tribal.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='tribal.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate )",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-kisan",
+      "url": "https://pmkisan.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkisan.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-kmy",
+      "url": "https://pmkmy.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmkmy.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate v)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-mudra-yojana",
+      "url": "https://www.mudra.org.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='www.mudra.org.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifica)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-poshan",
+      "url": "https://pmposhan.education.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='pmposhan.education.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] )",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pm-vishwakarma",
+      "url": "https://pmvishwakarma.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": 404,
+      "error": "Skipped download: live verification confirmed unreachable (None)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pmay-gramin",
+      "url": "https://rural.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='rural.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rural.nic.in', port=443): Failed to resol)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pmksy-per-drop-more-crop",
+      "url": "https://agricoop.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "pmmvy",
+      "url": "https://wcd.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='wcd.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "post-matric-st",
+      "url": "https://tribal.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='tribal.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate )",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "punjab-ashirwad-scheme",
+      "url": "https://punjab.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy ren)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "rashtriya-gokul-mission",
+      "url": "https://dahd.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='dahd.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='dahd.nic.in', port=443): Failed to resolve)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "samarth-textiles",
+      "url": "https://texmin.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='texmin.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='texmin.nic.in', port=443): Failed to res)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "senior-citizen-savings",
+      "url": "https://dea.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "stand-up-india",
+      "url": "https://www.standupmitra.in/",
+      "verification_status": "unreachable",
+      "http_status": 404,
+      "error": "Skipped download: live verification confirmed unreachable (None)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "sub-mission-agri-mechanization",
+      "url": "https://agricoop.nic.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (Connection / DNS Resolution Failure: HTTPSConnectionPool(host='agricoop.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='agricoop.nic.in', port=443): Failed to)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "sukanya-samriddhi",
+      "url": "https://dea.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='dea.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ver)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "uttarakhand-gaura-devi",
+      "url": "https://uk.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='uk.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegot)",
+      "recommendation": "Manual source portal inspection required"
+    },
+    {
+      "scheme_id": "van-dhan-yojana",
+      "url": "https://trifed.tribal.gov.in/",
+      "verification_status": "unreachable",
+      "http_status": null,
+      "error": "Skipped download: live verification confirmed unreachable (SSL / Certificate Verification Error: HTTPSConnectionPool(host='trifed.tribal.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certi)",
+      "recommendation": "Manual source portal inspection required"
+    }
+  ],
+  "methodology_notes": [
+    "HTTP 200 reachability confirms live server availability, not factual verification of scheme rules.",
+    "Evidence snapshots in data/raw/evidence/ are hashed with SHA-256 to anchor baseline text for subsequent Phase 3 evaluation.",
+    "Schemes with SSL certificate expiration, geoblocking, or portal redesign are categorized honestly as requiring manual review."
+  ]
+}

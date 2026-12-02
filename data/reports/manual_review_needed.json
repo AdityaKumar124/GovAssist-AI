@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tamil-nadu-health-insurance",
+    "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+    "warnings": [
+      "Application URL 'https://www.cmchistn.com' is not hosted on an official .gov.in / .nic.in domain"
+    ],
+    "scheme": {
+      "id": "tamil-nadu-health-insurance",
+      "name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme",
+      "description": "Provides health insurance coverage to families in Tamil Nadu. Covers hospitalization expenses up to Rs. 4 lakh per family per year.",
+      "category": "health",
+      "eligibility": {
+        "minAge": 0,
+        "occupations": []
+      },
+      "benefits": "Health insurance coverage up to Rs. 4 lakh per family per year.",
+      "applicationUrl": "https://www.cmchistn.com",
+      "documents": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Bank account details"
+      ],
+      "keywords": [
+        "health",
+        "tamil nadu",
+        "insurance",
+        "hospital",
+        "medical"
+      ],
+      "state": "tamil nadu",
+      "level": "state"
+    }
+  }
+]

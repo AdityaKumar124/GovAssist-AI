@@ -1,0 +1,317 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "description": "Central Sector scheme providing income support of Rs. 6,000 per year in three equal installments to all land-holding farmer families to meet domestic and agricultural requirements.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": 200000,
+      "occupations": [
+        "farmer",
+        "agriculture",
+        "cultivator"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Financial benefit of Rs. 6,000 per annum credited directly into bank accounts via Direct Benefit Transfer (DBT) in 4-monthly cycles of Rs. 2,000.",
+    "applicationUrl": "https://pmkisan.gov.in/",
+    "source_url": "https://pmkisan.gov.in/",
+    "source_domain": "pmkisan.gov.in",
+    "documents": [
+      "Aadhaar Card",
+      "Landholding Records / Khasra-Khatauni",
+      "Bank Account Passbook"
+    ],
+    "keywords": [
+      "farmer",
+      "kisan",
+      "agriculture",
+      "crop",
+      "land",
+      "dbt",
+      "pmkisan",
+      "farming income"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "pm-fby",
+    "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+    "description": "Comprehensive crop insurance scheme providing financial support and risk cover to farmers against crop loss or damage due to non-preventable natural risks from pre-sowing to post-harvest.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "sharecropper",
+        "tenant farmer"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Subsidized crop insurance: Farmers pay nominal premium of 2% for Kharif crops, 1.5% for Rabi food and oilseed crops, and 5% for annual commercial/horticultural crops with remaining premium subsidized by government.",
+    "applicationUrl": "https://pmfby.gov.in/",
+    "source_url": "https://pmfby.gov.in/",
+    "source_domain": "pmfby.gov.in",
+    "documents": [
+      "Aadhaar Card",
+      "Land Possession Certificate / Sowing Certificate",
+      "Bank Account Passbook"
+    ],
+    "keywords": [
+      "crop insurance",
+      "fasal bima",
+      "drought",
+      "flood",
+      "hailstorm",
+      "farmer",
+      "agriculture",
+      "pmfby"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "kisan-credit-card",
+    "name": "Kisan Credit Card (KCC) Scheme",
+    "description": "Credit facility scheme designed to ensure farmers have timely and adequate access to institutional short-term credit for cultivation, post-harvest expenses, and farm asset maintenance at affordable interest rates.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 75,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "dairy farmer",
+        "poultry farmer",
+        "fisherman"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Collateral-free institutional credit up to Rs. 1.6 lakh (and up to Rs. 3 lakh with simplified process) at an effective interest rate of 4% per annum upon prompt repayment.",
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/kcc",
+    "source_url": "https://agricoop.nic.in/",
+    "source_domain": "agricoop.nic.in",
+    "documents": [
+      "Aadhaar Card",
+      "Land Title / Record of Rights",
+      "Passport Photograph",
+      "Bank Account Details"
+    ],
+    "keywords": [
+      "kcc",
+      "kisan credit card",
+      "agri loan",
+      "farm credit",
+      "crop loan",
+      "subsidized interest",
+      "farmer"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "pm-kmy",
+    "name": "PM-KMY (Pradhan Mantri Kisan Maan Dhan Yojana)",
+    "description": "Voluntary and contributory old-age pension scheme for Small and Marginal Farmers (SMF) to provide social security and dignity in their senior years.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "small farmer",
+        "marginal farmer"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Assured monthly pension of Rs. 3,000 upon reaching 60 years of age, with equal matching contribution deposited by the Central Government into the pension fund.",
+    "applicationUrl": "https://maandhan.in/",
+    "source_url": "https://pmkmy.gov.in/",
+    "source_domain": "pmkmy.gov.in",
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank Account / Jan Dhan Account",
+      "Land Ownership Record"
+    ],
+    "keywords": [
+      "pension",
+      "farmer pension",
+      "maan dhan",
+      "kmy",
+      "social security",
+      "retirement",
+      "rural"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card Scheme",
+    "description": "National initiative to help farmers optimize agricultural productivity by assessing soil nutrient status and recommending customized chemical and organic fertilizer dosages.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "agriculturist"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Free testing of 12 critical chemical and physical soil parameters once every 3 years with precise crop-wise fertilizer dosage recommendations to reduce input costs.",
+    "applicationUrl": "https://soilhealth.dac.gov.in/",
+    "source_url": "https://soilhealth.dac.gov.in/",
+    "source_domain": "dac.gov.in",
+    "documents": [
+      "Farmer Identification",
+      "Land Sample Information",
+      "Aadhaar Card"
+    ],
+    "keywords": [
+      "soil health",
+      "soil test",
+      "fertilizer subsidy",
+      "npk",
+      "farming",
+      "crop yield"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "e-nam",
+    "name": "e-NAM (National Agriculture Market)",
+    "description": "Pan-India electronic trading portal that networks physical APMC mandis to create a unified national digital marketplace for agricultural commodities.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "trader",
+        "commission agent",
+        "fpo"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Transparent electronic bidding, nationwide buyer access, fair price discovery, assaying facilities, and direct online payment settlement to farmers' bank accounts.",
+    "applicationUrl": "https://www.enam.gov.in/",
+    "source_url": "https://www.enam.gov.in/",
+    "source_domain": "enam.gov.in",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Mandi Registration Slip"
+    ],
+    "keywords": [
+      "enam",
+      "agri market",
+      "mandi",
+      "apmc",
+      "crop trading",
+      "online bidding",
+      "farmer price"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+    "description": "Clean energy scheme enabling farmers to install solar water pumps and grid-connected renewable energy power plants on barren or cultivable agricultural lands.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "panchayat",
+        "fpo",
+        "cooperative"
+      ],
+      "gender": "any"
+    },
+    "benefits": "60% government subsidy (30% Central + 30% State) for standalone solar agriculture pumps, plus 30% bank loan support, requiring farmers to pay only 10% upfront cost.",
+    "applicationUrl": "https://pmkusum.mnre.gov.in/",
+    "source_url": "https://mnre.gov.in/",
+    "source_domain": "mnre.gov.in",
+    "documents": [
+      "Aadhaar Card",
+      "Land Ownership Record",
+      "Bank Account Details",
+      "Electricity Bill (for grid pumps)"
+    ],
+    "keywords": [
+      "kusum",
+      "solar pump",
+      "solar farming",
+      "irrigation",
+      "clean energy",
+      "electricity subsidy",
+      "farmer"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "pkvy",
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "description": "Sub-component of Soil Health Management supporting traditional organic farming practices through cluster approaches and Participatory Guarantee System (PGS) certification.",
+    "category": "agriculture",
+    "level": "central",
+    "state": null,
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "maxIncome": null,
+      "occupations": [
+        "farmer",
+        "organic farmer"
+      ],
+      "gender": "any"
+    },
+    "benefits": "Financial assistance of Rs. 50,000 per hectare over 3 years, of which Rs. 31,000 is directly provided for organic inputs, seeds, bio-fertilizers, and bio-pesticides.",
+    "applicationUrl": "https://pgsindia-ncof.gov.in/",
+    "source_url": "https://agricoop.nic.in/",
+    "source_domain": "agricoop.nic.in",
+    "documents": [
+      "Aadhaar Card",
+      "Cluster Group Registration",
+      "Land Record"
+    ],
+    "keywords": [
+      "organic farming",
+      "pkvy",
+      "bio fertilizer",
+      "natural farming",
+      "certification",
+      "farmer cluster"
+    ],
+    "collected_at": "2026-11-27T17:42:30.420236",
+    "verification_status": "unverified"
+  }
+]

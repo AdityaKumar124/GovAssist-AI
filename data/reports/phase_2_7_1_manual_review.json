@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-27T14:29:02.872641+00:00",
+    "phase": "Phase 2.7.1 Remaining Open Review Items",
+    "open_review_items_count": 1
+  },
+  "review_notes": [
+    "All flat scalar contradictions have been successfully resolved into structured policy rules.",
+    "The remaining items in this review inventory reflect nuances where local state implementation or lender discretion governs specific edge cases."
+  ],
+  "manual_review_items": [
+    {
+      "scheme_id": "ayushman-bharat",
+      "scheme_name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+      "claim_category": "rural_and_urban_secc_criteria",
+      "existing_dataset_value": {
+        "minAge": 0,
+        "occupations": []
+      },
+      "verified_official_value": {
+        "rural_deprivation_categories": [
+          "D1: Only one room with kucha walls and kucha roof",
+          "D2: No adult member between age 16 to 59",
+          "D3: Female-headed households with no adult male member between 16 to 59",
+          "D4: Disabled member and no able-bodied adult member",
+          "D5: SC/ST households",
+          "D7: Landless households deriving major part of their income from manual casual labour"
+        ],
+        "rural_automatically_included": [
+          "Destitute living on alms",
+          "Manual scavengers",
+          "Primitive tribal groups",
+          "Legally released bonded labourers"
+        ],
+        "urban_occupational_categories": [
+          "Ragpicker",
+          "Beggar",
+          "Domestic worker",
+          "Street vendor / Cobbler / Hawker",
+          "Construction worker / Plumber / Mason / Painter / Welder / Security guard",
+          "Transport worker / Driver / Conductor / Helper",
+          "Shop attendant / Waiter / Assistant",
+          "Electrician / Mechanic / Repair worker",
+          "Washerman / Sanitation worker / Sweeper",
+          "Craftsman / Tailor / Artisan",
+          "Other informal casual service workers"
+        ]
+      },
+      "rule_type": "scheme_wide_statutory_rule",
+      "verification_status": "partially_verified",
+      "confidence_level": "high",
+      "official_source_url": "https://pmjay.gov.in/",
+      "supporting_source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2053742",
+      "source_publication_date": "2018-09-23 (Senior citizen 70+ expansion approved 2024-09-11)",
+      "statutory_reference": "NHA Operational Guidelines for PM-JAY & Union Cabinet Resolution dated 11/09/2024",
+      "exact_supporting_excerpt": "Under rural SECC 2011, beneficiary families belong to at least one of 6 deprivation criteria (D1 to D5, D7) or automatic inclusion categories. Under urban SECC 2011, beneficiary families belong to 11 occupational criteria.",
+      "explanation": "Dataset listed occupations as empty, missing the 11 defined urban occupational worker categories.",
+      "remediation_action": "Document SECC deprivation and 11 urban worker categories in eligibility notes."
+    }
+  ]
+}

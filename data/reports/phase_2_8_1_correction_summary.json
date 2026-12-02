@@ -1,0 +1,324 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-28T14:35:38.334009+00:00",
+    "phase": "Phase 2.8.1 Batch 1 Policy Correction Register",
+    "total_corrections_logged": 41,
+    "schemes_corrected_count": 25
+  },
+  "correction_categories_breakdown": {
+    "income_restrictions_contradictions_overridden": 12,
+    "outdated_financial_assistance_updated": 4,
+    "missing_statutory_exclusions_ingested": 25,
+    "total_corrections": 41
+  },
+  "contradicted_income_caps_detail": [
+    {
+      "scheme_id": "pmay-gramin",
+      "original_dataset_cap": 150000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "original_dataset_cap": 600000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹600,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nrega",
+      "original_dataset_cap": 150000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "original_dataset_cap": 200000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹200,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "original_dataset_cap": 150000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "original_dataset_cap": 150000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "original_dataset_cap": 100000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "original_dataset_cap": 100000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "original_dataset_cap": 100000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹100,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "original_dataset_cap": 300000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹300,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "pmmvy",
+      "original_dataset_cap": 250000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹250,000, but official statutory guidelines enforce no such flat ceiling."
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "original_dataset_cap": 150000,
+      "corrected_value": null,
+      "statutory_justification": "CONTRADICTED: Dataset asserted an artificial flat income ceiling of ₹150,000, but official statutory guidelines enforce no such flat ceiling."
+    }
+  ],
+  "outdated_assistance_updates_detail": [
+    {
+      "scheme_id": "pm-awas-yojana",
+      "original_dataset_value": "Subsidy on home loans up to Rs. 2.67 lakh. Direct financial assistance for house construction/renovation.",
+      "corrected_value": {
+        "blc_assistance": 150000,
+        "ahp_assistance": 150000,
+        "interest_subsidy_percentage": "4.0% for loan up to ₹25 Lakh (house value up to ₹35 Lakh)",
+        "max_interest_subsidy": 180000
+      },
+      "statutory_justification": "OUTDATED: Dataset only listed legacy PMAY-U assistance without incorporating PMAY-U 2.0 (Cabinet approved August 2024) with ₹1.80L interest subsidy across EWS/LIG/MIG."
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "original_dataset_value": "Free deposit-free LPG cylinder connection, free first cylinder refill, free hotplate stove, and targeted subsidy of Rs. 300 per cylinder for up to 12 refills per year.",
+      "corrected_value": {
+        "connection_subsidy": 1600,
+        "first_refill_and_stove": "100% Free of cost under Ujjwala 2.0",
+        "targeted_cylinder_subsidy": "₹300 per 14.2 kg cylinder for up to 12 refills per year"
+      },
+      "statutory_justification": "OUTDATED: Dataset omitted Ujjwala 2.0 benefits (free first refill, free stove, and targeted ₹300/cylinder subsidy)."
+    },
+    {
+      "scheme_id": "pmjjby",
+      "original_dataset_value": "Life insurance payout of Rs. 2 lakh payable to nominee upon insured person's death due to any cause, for an annual premium of just Rs. 436.",
+      "corrected_value": {
+        "sum_insured": 200000,
+        "annual_premium": 436,
+        "auto_debit_date": "Between 25th May and 31st May annually"
+      },
+      "statutory_justification": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+    },
+    {
+      "scheme_id": "pmsby",
+      "original_dataset_value": "Risk cover of Rs. 2 lakh for accidental death and permanent total disability (Rs. 1 lakh for permanent partial disability) at a nominal premium of Rs. 20 per year.",
+      "corrected_value": {
+        "accidental_death_cover": 200000,
+        "permanent_total_disability_cover": 200000,
+        "permanent_partial_disability_cover": 100000,
+        "annual_premium": 20
+      },
+      "statutory_justification": "OUTDATED: Dataset listed legacy premium rates. DFS revised premiums in June 2022 to ₹436/yr for PMJJBY and ₹20/yr for PMSBY."
+    }
+  ],
+  "missing_statutory_exclusions_ingested_detail": [
+    {
+      "scheme_id": "pmay-gramin",
+      "exclusions_ingested": [
+        "Households owning motorized 2/3/4 wheeler or agricultural equipment",
+        "Households with mechanized 3/4 wheeler agricultural equipment",
+        "Households holding Kisan Credit Card with credit limit of ₹50,000 or above",
+        "Households with any government employee member",
+        "Households paying income tax or professional tax",
+        "Households owning pucca roof and pucca wall house"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-awas-yojana",
+      "exclusions_ingested": [
+        "Beneficiary family should not own a pucca house in their name anywhere in India",
+        "Families that have previously availed central housing assistance under any scheme"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "nrega",
+      "exclusions_ingested": [
+        "Urban municipal households (applicable strictly to rural areas)",
+        "Work restricted to unskilled manual labour (contractors and machinery statutorily banned)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "jan-dhan",
+      "exclusions_ingested": [
+        "Individuals already maintaining functional active savings accounts (can convert existing account to PMJDY)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-fby",
+      "exclusions_ingested": [
+        "Non-notified crops or sowing outside notified geographical units",
+        "Losses caused by war, nuclear risks, or preventable post-harvest theft"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-poshan",
+      "exclusions_ingested": [
+        "Private unaided school students"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-ujjwala-yojana",
+      "exclusions_ingested": [
+        "Households already having an active LPG connection from any Oil Marketing Company (OMC)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-gkay-food-security",
+      "exclusions_ingested": [
+        "Households not designated as AAY or PHH under state NFSA ceiling quotas"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "nsap-ignops",
+      "exclusions_ingested": [
+        "Senior citizens not classified under BPL roster",
+        "Persons receiving regular government pension"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "nsap-ignwps",
+      "exclusions_ingested": [
+        "Remarriage of the widow",
+        "Household not classified under BPL roster"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "nsap-igndps",
+      "exclusions_ingested": [
+        "Disability level certified below 80%",
+        "Non-BPL households"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "atal-pension-yojana",
+      "exclusions_ingested": [
+        "Any citizen who is or has been an Income Tax payer under the Income-tax Act, 1961 (Effective 01/10/2022)",
+        "Individuals aged below 18 or above 40 years at entry"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pmjjby",
+      "exclusions_ingested": [
+        "Individuals aged below 18 or above 50 at enrollment (cover terminates at age 55)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pmsby",
+      "exclusions_ingested": [
+        "Individuals aged below 18 or above 70 at enrollment (cover terminates at age 70)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-svanidhi",
+      "exclusions_ingested": [
+        "Non-vendors or vendors operating without ULB verification"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "stand-up-india",
+      "exclusions_ingested": [
+        "Borrower must not be in default to any bank or financial institution",
+        "Non-greenfield expansion projects (must be first-time venture)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "kisan-credit-card",
+      "exclusions_ingested": [
+        "Defaulters with non-performing loans in banking system"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-kmy",
+      "exclusions_ingested": [
+        "Small and marginal farmers holding cultivable land exceeding 2 hectares",
+        "Farmers covered under any other social security scheme (NPS, ESIC, EPFO)",
+        "Income Tax payers and institutional landholders"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pmmvy",
+      "exclusions_ingested": [
+        "Women in regular employment with Central or State Government, PSUs, or statutory bodies receiving paid maternity leave"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "soil-health-card",
+      "exclusions_ingested": [
+        "Non-agricultural lands"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "e-nam",
+      "exclusions_ingested": [
+        "Traders operating without APMC unified license"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-kusum",
+      "exclusions_ingested": [
+        "Entities without valid land ownership or lease agreement for solar installation"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "pm-matsya-sampada",
+      "exclusions_ingested": [
+        "Defaulting commercial aquaculture entities without statutory environmental clearance"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "jal-jeevan-mission",
+      "exclusions_ingested": [
+        "Urban municipal areas (covered under AMRUT 2.0)"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    },
+    {
+      "scheme_id": "swachh-bharat-gramin",
+      "exclusions_ingested": [
+        "Households already having functional toilets or previously received IHHL incentive under SBM-G"
+      ],
+      "statutory_source": "SBM-G Phase II Guidelines (2020-21 to 2024-25)"
+    }
+  ]
+}

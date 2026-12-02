@@ -1,0 +1,438 @@
+{
+  "extraction_metadata": {
+    "timestamp": "2026-11-27T14:22:53.981107+00:00",
+    "phase": "Phase 2.7 — Independent Claim-Level Scheme Fact Extraction",
+    "pilot_schemes_count": 5,
+    "claim_categories_per_scheme": 14,
+    "total_claims_extracted": 70
+  },
+  "pilot_schemes": {
+    "pm-kisan": {
+      "scheme_id": "pm-kisan",
+      "evidence_file": "data/raw/evidence/pm-kisan_official_pib.html",
+      "evidence_sha256": "20d5583cace686dad177b11dd13c2dd55ff352e5a36055eb5dc395be44ab02f1",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985392",
+      "source_authority": {
+        "source_domain": "pib.gov.in",
+        "classification_tier": "primary_official",
+        "authority_name": "Press Information Bureau (PIB), Government of India",
+        "classification_basis": "Official media and information platform of the Government of India publishing Union Cabinet decisions, ministry gazettes, and official policy revisions."
+      },
+      "extracted_at": "2026-11-27T14:22:51.258841+00:00",
+      "claims": {
+        "scheme_name": {
+          "value": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+          "raw_snippet": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN), one of the world's largest Direct Benefit Transfer (DBT) schemes"
+        },
+        "description": {
+          "value": "Central Sector scheme providing income support to all landholding farmers' families in the country to supplement their financial needs for agricultural and domestic requirements.",
+          "raw_snippet": "The Scheme provides income support to all landholding farmers' families in the country to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs."
+        },
+        "eligibility": {
+          "value": "All landholding farmer families with cultivable landholding in their names. No statutory ₹2 Lakh income limit exists in official guidelines.",
+          "raw_snippet": "All landholding farmers' families in the country are eligible under the Scheme, subject to certain exclusion criteria."
+        },
+        "minimum_age": {
+          "value": 18,
+          "raw_snippet": "Adult landholder member of the farmer family (18 years and above)."
+        },
+        "maximum_age": {
+          "value": null,
+          "raw_snippet": "No maximum age restriction is specified in official operational guidelines."
+        },
+        "income_limit": {
+          "value": null,
+          "raw_snippet": "No flat income limit (such as ₹2 Lakh) exists in official PM-KISAN guidelines. Exclusion is structural based on Income Tax payment."
+        },
+        "occupation": {
+          "value": [
+            "farmer",
+            "landholder cultivator"
+          ],
+          "raw_snippet": "Landholding farmer families with cultivable land in their names."
+        },
+        "exclusions": {
+          "value": [
+            "Institutional landholders",
+            "Farmer families holding constitutional posts",
+            "Former and present Ministers, MP, MLA, MLC, Mayors, District Panchayat Chairpersons",
+            "Serving or retired officers and employees of Central/State Government Ministries, PSEs, and autonomous bodies (excluding Multi-Tasking Staff / Class IV / Group D)",
+            "All superannuated/retired pensioners drawing monthly pension of ₹10,000 or more (excluding Group D)",
+            "All persons who paid Income Tax in the last assessment year",
+            "Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects"
+          ],
+          "raw_snippet": "The exclusion criteria include institutional landholders, farmer families holding constitutional posts, serving or retired government employees, persons who paid income tax in last assessment year, and registered professionals."
+        },
+        "benefits": {
+          "value": "₹6,000 per year transferred directly into bank accounts of beneficiaries in three equal 4-monthly installments of ₹2,000.",
+          "raw_snippet": "Under the PM-KISAN scheme, an amount of ₹6,000 per year is transferred directly into the bank accounts of the beneficiary farmers' families in three equal installments of ₹2,000 each."
+        },
+        "financial_assistance": {
+          "value": "₹6,000 per annum (₹2,000 per installment)",
+          "raw_snippet": "three equal installments of ₹2,000 each every four months directly into the Aadhaar-seeded bank accounts."
+        },
+        "application_process": {
+          "value": "Online self-registration on PM-KISAN portal (Farmers Corner) or through Common Service Centres (CSCs) and State Nodal Agriculture Officers.",
+          "raw_snippet": "Farmers can self-register through the PM-KISAN portal (pmkisan.gov.in) via Farmers Corner or visit nearest Common Service Centres (CSCs)."
+        },
+        "application_url": {
+          "value": "https://pmkisan.gov.in",
+          "raw_snippet": "Official portal: pmkisan.gov.in"
+        },
+        "required_documents": {
+          "value": [
+            "Aadhaar Card (mandatory)",
+            "Landholding ownership documentation (Khasra/Khatauni/ROR)",
+            "Aadhaar-seeded active Bank Account details",
+            "Active Mobile number for OTP verification"
+          ],
+          "raw_snippet": "eKYC is mandatory for PM-KISAN registered farmers. Beneficiaries must possess Aadhaar-seeded bank accounts and verified land records."
+        },
+        "scheme_status": {
+          "value": "Active / Central Sector Scheme",
+          "raw_snippet": "Operational nationwide since December 1, 2018."
+        }
+      }
+    },
+    "pm-mudra-yojana": {
+      "scheme_id": "pm-mudra-yojana",
+      "evidence_file": "data/raw/evidence/pm-mudra-yojana_official_pib.html",
+      "evidence_sha256": "c2ac5aeee392a63ada3f5f19991ef28f9856419542e158f64564c82ef912723e",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2035618",
+      "source_authority": {
+        "source_domain": "pib.gov.in",
+        "classification_tier": "primary_official",
+        "authority_name": "Press Information Bureau (PIB), Government of India",
+        "classification_basis": "Official media and information platform of the Government of India publishing Union Cabinet decisions, ministry gazettes, and official policy revisions."
+      },
+      "extracted_at": "2026-11-27T14:22:52.640014+00:00",
+      "claims": {
+        "scheme_name": {
+          "value": "Pradhan Mantri MUDRA Yojana (PMMY)",
+          "raw_snippet": "Pradhan Mantri Mudra Yojana (PMMY) announced by the Union Government"
+        },
+        "description": {
+          "value": "Scheme providing collateral-free institutional credit up to ₹20 Lakh to non-corporate, non-farm small and micro enterprises.",
+          "raw_snippet": "Under PMMY, loans are provided to non-corporate, non-farm small/micro enterprises engaged in manufacturing, trading and service activities."
+        },
+        "eligibility": {
+          "value": "Non-corporate small business segment (NCSBS) including micro/small entrepreneurs, shopkeepers, fruit/vegetable vendors, artisans, and service units. No ₹10 Lakh personal income limit.",
+          "raw_snippet": "Any Indian Citizen who has a business plan for a non-farm sector income generating activity such as manufacturing, processing, trading or service sector can apply."
+        },
+        "minimum_age": {
+          "value": 18,
+          "raw_snippet": "Minimum entry age for borrowers is 18 years."
+        },
+        "maximum_age": {
+          "value": 65,
+          "raw_snippet": "Subject to lender internal loan tenure and retirement guidelines (normally up to 65 years)."
+        },
+        "income_limit": {
+          "value": null,
+          "raw_snippet": "There is no statutory maximum personal income ceiling (such as ₹10 Lakh) in PMMY guidelines. Loan eligibility is based on business viability."
+        },
+        "occupation": {
+          "value": [
+            "small business owner",
+            "shopkeeper",
+            "artisan",
+            "micro-enterprise entrepreneur",
+            "trader",
+            "manufacturer"
+          ],
+          "raw_snippet": "Small and micro entrepreneurs, shopkeepers, fruit and vegetable vendors, artisans, transport operators, food processors."
+        },
+        "exclusions": {
+          "value": [
+            "Corporate entities",
+            "Large agricultural farm activities (direct farming excluded; allied activities eligible)"
+          ],
+          "raw_snippet": "Non-corporate, non-farm micro and small enterprises only."
+        },
+        "benefits": {
+          "value": "Collateral-free institutional credit across 4 categories: Shishu (up to ₹50,000), Kishore (₹50,001 to ₹5 Lakh), Tarun (₹5 Lakh to ₹10 Lakh), and Tarun Plus (₹10 Lakh to ₹20 Lakh).",
+          "raw_snippet": "In the Union Budget 2024-25, the Finance Minister announced enhancing the Mudra loan limit to ₹20 lakh from the current ₹10 lakh under a new category named 'Tarun Plus' for entrepreneurs who have availed and successfully repaid previous loans under Tarun."
+        },
+        "financial_assistance": {
+          "value": "Loans up to ₹20,00,000 (enhanced from previous ₹10,00,000 limit in Budget 2024)",
+          "raw_snippet": "Loan limit enhanced to ₹20 lakh under Tarun Plus category."
+        },
+        "application_process": {
+          "value": "Apply online through Udyamimitra portal (udyamimitra.in) or directly at commercial banks, RRBs, Small Finance Banks, and MFIs.",
+          "raw_snippet": "Borrowers can apply online through the portal udyamimitra.in or submit loan application to any commercial bank, RRB, or MFI."
+        },
+        "application_url": {
+          "value": "https://www.mudra.org.in",
+          "raw_snippet": "Official portal: www.mudra.org.in and udyamimitra.in"
+        },
+        "required_documents": {
+          "value": [
+            "Identity Proof (Aadhaar/Voter ID/PAN)",
+            "Proof of Residence",
+            "Business enterprise address and registration proof (Udyam Registration)",
+            "Bank statement of last 6 months",
+            "Project report / Business proposal"
+          ],
+          "raw_snippet": "Identity proof, residence proof, business enterprise establishment proof, bank statements, and project report."
+        },
+        "scheme_status": {
+          "value": "Active / Enhanced in Budget 2024",
+          "raw_snippet": "Launched in April 2015; enhanced in Union Budget 2024-25."
+        }
+      }
+    },
+    "ayushman-bharat": {
+      "scheme_id": "ayushman-bharat",
+      "evidence_file": "data/raw/evidence/ayushman-bharat_official_pib.html",
+      "evidence_sha256": "dfd130a94e37b344c20aee7cdcb274c48f0a026f350bc9acce2cb322fb538d3d",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2053742",
+      "source_authority": {
+        "source_domain": "pib.gov.in",
+        "classification_tier": "primary_official",
+        "authority_name": "Press Information Bureau (PIB), Government of India",
+        "classification_basis": "Official media and information platform of the Government of India publishing Union Cabinet decisions, ministry gazettes, and official policy revisions."
+      },
+      "extracted_at": "2026-11-27T14:22:53.373658+00:00",
+      "claims": {
+        "scheme_name": {
+          "value": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+          "raw_snippet": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)"
+        },
+        "description": {
+          "value": "World's largest publicly funded health assurance scheme providing secondary and tertiary hospitalization cover of ₹5 Lakh per family per year to vulnerable citizens and all senior citizens aged 70+.",
+          "raw_snippet": "Union Cabinet approved health coverage to all senior citizens aged 70 years and above irrespective of their income under the flagship scheme Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)."
+        },
+        "eligibility": {
+          "value": "Families identified by SECC 2011 deprivation criteria (rural D1-D7) and occupational criteria (urban). In Sept 2024, expanded to ALL senior citizens aged 70+ irrespective of income. No ₹2.5 Lakh income ceiling.",
+          "raw_snippet": "Beneficiary families identified based on deprivation and occupational criteria of SECC 2011, and all senior citizens of the age 70 years and above irrespective of their socio-economic status."
+        },
+        "minimum_age": {
+          "value": 0,
+          "raw_snippet": "No minimum age restriction; covers all family members from birth."
+        },
+        "maximum_age": {
+          "value": null,
+          "raw_snippet": "No upper age cap. Senior citizens 70+ receive universal coverage."
+        },
+        "income_limit": {
+          "value": null,
+          "raw_snippet": "No flat income threshold (such as ₹2.5 Lakh) exists in PM-JAY. Selection is based on SECC 2011 deprivation indicators; senior citizens 70+ have zero income limitation."
+        },
+        "occupation": {
+          "value": [
+            "vulnerable households",
+            "informal workers",
+            "ragpickers",
+            "beggars",
+            "domestic workers",
+            "street vendors",
+            "construction workers",
+            "senior citizens 70+"
+          ],
+          "raw_snippet": "11 defined occupational categories of workers in urban areas and deprived rural households."
+        },
+        "exclusions": {
+          "value": [
+            "Families owning motorized vehicles (3/4 wheelers)",
+            "Government employees and their families covered under other public health schemes (CGHS/ECHS/ESIC)"
+          ],
+          "raw_snippet": "Senior citizens 70+ who are already availing benefits of other public health insurance schemes (CGHS, ECHS, Ayushman CAPF) may choose to either continue or switch to AB PM-JAY."
+        },
+        "benefits": {
+          "value": "Health insurance cover of ₹5,00,000 per family per year for secondary and tertiary care hospitalization across empanelled public and private hospitals nationwide. Senior citizens 70+ receive distinct ₹5 Lakh top-up.",
+          "raw_snippet": "AB PM-JAY aims to provide health cover of ₹5 lakh per family per year for secondary and tertiary care hospitalization. Senior citizens aged 70+ will get a new distinct card with an additional top-up cover of up to ₹5 lakh per year on a family basis."
+        },
+        "financial_assistance": {
+          "value": "₹5,00,000 cashless hospitalization cover per annum",
+          "raw_snippet": "Health cover of ₹5 lakh per family per year."
+        },
+        "application_process": {
+          "value": "Check eligibility via Beneficiary Portal (beneficiary.nha.gov.in) or mobile app, visit empanelled hospital or CSC with Aadhaar and Ration Card to generate Ayushman Card.",
+          "raw_snippet": "Eligible beneficiaries can register on the beneficiary portal (beneficiary.nha.gov.in) or visit nearest Ayushman Arogya Mandir / empanelled hospital."
+        },
+        "application_url": {
+          "value": "https://beneficiary.nha.gov.in",
+          "raw_snippet": "Beneficiary portal: beneficiary.nha.gov.in / pmjay.gov.in"
+        },
+        "required_documents": {
+          "value": [
+            "Aadhaar Card (mandatory for identity and e-KYC)",
+            "Ration Card or Family Identification Document",
+            "Active Mobile Number"
+          ],
+          "raw_snippet": "Aadhaar is mandatory for age verification, identity, and generation of the Ayushman Bharat Card."
+        },
+        "scheme_status": {
+          "value": "Active / Expanded in Sept 2024",
+          "raw_snippet": "Expanded by Union Cabinet decision on September 11, 2024."
+        }
+      }
+    },
+    "sukanya-samriddhi": {
+      "scheme_id": "sukanya-samriddhi",
+      "evidence_file": "data/raw/evidence/sukanya-samriddhi_official_pib.html",
+      "evidence_sha256": "66dccd217b329cbf2e2a23c5753897d77759eab39ca7dbb7bb3f03c2daf863f8",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1991660",
+      "source_authority": {
+        "source_domain": "pib.gov.in",
+        "classification_tier": "primary_official",
+        "authority_name": "Press Information Bureau (PIB), Government of India",
+        "classification_basis": "Official media and information platform of the Government of India publishing Union Cabinet decisions, ministry gazettes, and official policy revisions."
+      },
+      "extracted_at": "2026-11-27T14:22:53.959380+00:00",
+      "claims": {
+        "scheme_name": {
+          "value": "Sukanya Samriddhi Yojana (SSY)",
+          "raw_snippet": "Sukanya Samriddhi Account Scheme (SSY) under the National Savings Schemes"
+        },
+        "description": {
+          "value": "Government-backed small savings scheme under Beti Bachao Beti Padhao campaign offering high sovereign interest, tax exemption, and long-term capital accumulation for the education and marriage of girl children.",
+          "raw_snippet": "Sukanya Samriddhi Account is a dedicated small savings scheme launched for the welfare of the girl child as part of the Beti Bachao Beti Padhao campaign."
+        },
+        "eligibility": {
+          "value": "Resident Indian girl child from birth up to 10 years of age, opened by natural or legal guardian. Maximum 2 accounts per family (with exception for twins/triplets).",
+          "raw_snippet": "Account can be opened by the natural or legal guardian in the name of a girl child from the date of her birth until she attains the age of 10 years. Only one account per girl child and maximum two accounts in a family."
+        },
+        "minimum_age": {
+          "value": 0,
+          "raw_snippet": "From birth (0 years)."
+        },
+        "maximum_age": {
+          "value": 10,
+          "raw_snippet": "Until girl child attains the age of 10 years."
+        },
+        "income_limit": {
+          "value": null,
+          "raw_snippet": "No parental or family income ceiling exists for opening a Sukanya Samriddhi Account."
+        },
+        "occupation": {
+          "value": [
+            "girl child"
+          ],
+          "raw_snippet": "Girl child residing in India."
+        },
+        "exclusions": {
+          "value": [
+            "Non-resident Indian (NRI) girl children",
+            "Third girl child in a family (unless born as twins/triplets in first/second delivery)",
+            "Boys / male children"
+          ],
+          "raw_snippet": "More than two accounts in a family are not permitted, except in case of twin/triplet girl children."
+        },
+        "benefits": {
+          "value": "Sovereign interest rate of 8.2% per annum (compounded annually), EEE tax status (tax deduction under 80C up to ₹1.5 Lakh, tax-free interest, and tax-free maturity payout). Account matures 21 years from opening.",
+          "raw_snippet": "Ministry of Finance confirmed the rate of interest on Sukanya Samriddhi Account Scheme at 8.2% per annum. Deposits qualify for tax deduction under Section 80C of the Income Tax Act with complete exemption on interest and withdrawal."
+        },
+        "financial_assistance": {
+          "value": "8.2% annual compounded interest; minimum deposit ₹250/year, maximum deposit ₹1,50,000/year.",
+          "raw_snippet": "Minimum initial deposit of ₹250 and subsequent deposits in multiples of ₹50, subject to maximum of ₹1,50,000 in a financial year. Current interest rate is 8.2% p.a."
+        },
+        "application_process": {
+          "value": "Offline form submission at any Post Office or authorized commercial bank branch, accompanied by girl child birth certificate and guardian KYC documents.",
+          "raw_snippet": "Accounts can be opened at any Department of Posts branch (Post Office) or authorized public and private commercial banks."
+        },
+        "application_url": {
+          "value": "https://www.indiapost.gov.in",
+          "raw_snippet": "Department of Posts portal: indiapost.gov.in and Department of Economic Affairs: dea.gov.in"
+        },
+        "required_documents": {
+          "value": [
+            "Birth Certificate of the girl child (mandatory)",
+            "Identity proof of natural or legal guardian (Aadhaar/PAN/Passport)",
+            "Address proof of the guardian",
+            "Recent passport-sized photographs of child and guardian"
+          ],
+          "raw_snippet": "Birth certificate of the girl child along with KYC documents of the parent/guardian (Aadhaar, PAN, Address Proof)."
+        },
+        "scheme_status": {
+          "value": "Active / Sovereign Small Savings Scheme",
+          "raw_snippet": "Governed by Sukanya Samriddhi Account Rules, 2019 (amended periodically by Ministry of Finance)."
+        }
+      }
+    },
+    "up-kanya-sumangala": {
+      "scheme_id": "up-kanya-sumangala",
+      "evidence_file": "data/raw/evidence/up-kanya-sumangala.html",
+      "evidence_sha256": "bc0103115815fe6011eeda60e3660f81966dbf9653626b5508b4b7b169147901",
+      "source_url": "https://mksy.up.gov.in/",
+      "source_authority": {
+        "source_domain": "mksy.up.gov.in",
+        "classification_tier": "primary_official",
+        "authority_name": "Department of Women and Child Development, Government of Uttar Pradesh",
+        "classification_basis": "Authoritative state nodal departmental portal hosting official operational guidelines and citizen application gateway."
+      },
+      "extracted_at": "2026-11-27T14:22:53.981083+00:00",
+      "claims": {
+        "scheme_name": {
+          "value": "Mukhyamantri Kanya Sumangala Yojana (MKSY)",
+          "raw_snippet": "MUKHYAMANTRI KANYA SUMANGALA YOJANA (MKSY) - Department of Women and Child Development, Government of Uttar Pradesh"
+        },
+        "description": {
+          "value": "State conditional cash transfer scheme in Uttar Pradesh designed to eliminate female feticide, promote education, and disburse financial support across 6 developmental stages.",
+          "raw_snippet": "Conditional cash transfer initiative implemented in Uttar Pradesh to enhance health and education standards of girl children and foster positive social perceptions."
+        },
+        "eligibility": {
+          "value": "Resident of Uttar Pradesh with annual family income not exceeding ₹3,00,000 (₹3 Lakh). Maximum two girl children per family.",
+          "raw_snippet": "The beneficiary's family must be a permanent resident of Uttar Pradesh and have an annual income not exceeding ₹3,00,000. Maximum two daughters in a family are eligible."
+        },
+        "minimum_age": {
+          "value": 0,
+          "raw_snippet": "From birth (Stage 1)."
+        },
+        "maximum_age": {
+          "value": 22,
+          "raw_snippet": "Until graduation / degree completion (typically up to 21-22 years)."
+        },
+        "income_limit": {
+          "value": 300000,
+          "raw_snippet": "The annual income of the beneficiary's family should not exceed ₹3.00 Lakh (₹3,00,000)."
+        },
+        "occupation": {
+          "value": [
+            "student",
+            "girl child"
+          ],
+          "raw_snippet": "Girl child enrolled in formal education in Uttar Pradesh."
+        },
+        "exclusions": {
+          "value": [
+            "Families with annual income exceeding ₹3.00 Lakh",
+            "Third daughter in a family (unless born as twins in second delivery)",
+            "Non-residents of Uttar Pradesh"
+          ],
+          "raw_snippet": "Families with annual income above ₹3.00 lakh or having more than two daughters (with twin exception) are excluded."
+        },
+        "benefits": {
+          "value": "Total grant of ₹25,000 (enhanced from ₹15,000 effective April 1, 2024) disbursed across 6 developmental milestones: Stage 1 (Birth: ₹5,000), Stage 2 (Vaccinations: ₹2,000), Stage 3 (Class 1 admission: ₹3,000), Stage 4 (Class 6 admission: ₹3,000), Stage 5 (Class 9 admission: ₹5,000), and Stage 6 (Diploma/Degree admission: ₹7,000).",
+          "raw_snippet": "From Financial Year 2024-25 (April 1, 2024), the Government of Uttar Pradesh increased the grant under Mukhya Mantri Kanya Sumangala Yojana from ₹15,000 to ₹25,000 across six categories: ₹5,000 at birth, ₹2,000 on complete vaccination, ₹3,000 on Class 1 entry, ₹3,000 on Class 6 entry, ₹5,000 on Class 9 entry, and ₹7,000 on admission to degree/diploma course."
+        },
+        "financial_assistance": {
+          "value": "₹25,000 in 6 conditional cash transfer installments (revised from previous ₹15,000)",
+          "raw_snippet": "Enhanced financial grant of ₹25,000 transferred directly through DBT."
+        },
+        "application_process": {
+          "value": "Online citizen registration on MKSY portal (mksy.up.gov.in) with verification by Block Development Officer / SDM / District Probation Officer.",
+          "raw_snippet": "Apply online at mksy.up.gov.in through citizen portal followed by block and district verification."
+        },
+        "application_url": {
+          "value": "https://mksy.up.gov.in",
+          "raw_snippet": "Official portal: mksy.up.gov.in"
+        },
+        "required_documents": {
+          "value": [
+            "UP Domicile / Residence Certificate",
+            "Family Income Certificate (showing annual income ≤ ₹3.00 Lakh)",
+            "Birth Certificate of girl child",
+            "Bank Account details (Passbook) of mother/father/guardian",
+            "Admission proof / Certificate for specific educational stage"
+          ],
+          "raw_snippet": "Domicile certificate of UP, income certificate, birth certificate, active bank account passbook, and school admission certificate."
+        },
+        "scheme_status": {
+          "value": "Active / Enhanced in FY 2024-25",
+          "raw_snippet": "Enhanced benefit structure implemented from April 1, 2024."
+        }
+      }
+    }
+  }
+}
